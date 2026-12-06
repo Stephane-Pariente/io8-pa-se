@@ -1,0 +1,9 @@
+@se_hassleholm|55.9|13.6|se|Hässleholm
+Hotell City|h||16|Goodtemplaregatan 13B|281 31||1zd|1a6|o
+Almaån Bed and Breakfast|mh||3||||248|15p|o
+Byskolans Vandrarhem|mh||||||1eb|s0|o
+Hotel Göingehof Hässleholm|h|||Frykholmsgatan 23|281 31||1z6|19t|o
+Hotell Statt Hässleholm|h|4|||||1zl|1a1|o
+Hässleholmsgården|ah||||||1y3|14w|o
+Rallarhustruns Hotell & Bistro|mh||||||1d5|11m|o
+Hôtel (nom non renseigné)|h||||||1z5|19t|mo

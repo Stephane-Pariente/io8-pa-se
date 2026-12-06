@@ -1,0 +1,18 @@
+@se_granna|57.7|14.2|se|Gränna
+Amalias Hus|h|4|||||2gj|212|o
+BauerGården|h||||56393||1tl|290|o
+Grenna Hotell|h|||Ribbagårdsgränd 11|||2hr|21l|o
+Grännagården|h||||||2i4|228|o
+Gyllene Uttern|h||||||2aa|1up|o
+Mattsagården|mh||||||2pm|2ad|o
+Motel Vätterleden|mo||||||1qe|x9|o
+Smålandsgården|h|||Gamla Brunnsvägen 8|56391||2d5|2w3|o
+Vandrarhem Visingsö|ah||||||2po|13e|o
+Vandrarhem Åsens by|ah||||||1i2|2fp|o
+Vandrarhemmet i Bunn|ah|||Fågelkärr 8|563 93||1qx|294|o
+Västanå Slott|h||||||28l|1pg|o
+Wisingsö hotell & konferens|h||||||2pw|14p|o
+Örserumsbrunn gestgifveri & konferens|h|||Gamla Brunnsvägen 10|56391||2d4|2w8|o
+Chalet (nom non renseigné)|ch||||||2kh|154|mo
+Ingeryd 74|ap||||||1v4|20g|mo
+Von Otterska Villan|ap|||Brahegatan 22|||2gt|21f|mo

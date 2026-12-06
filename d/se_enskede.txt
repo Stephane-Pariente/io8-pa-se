@@ -1,0 +1,4 @@
+@se_enskede|59.1|17.9|se|Enskede
+Helens Bed and Breakfast|mh|||Östrandsvägen 15|12243||1e8|170|o
+Maudes hotel|h|||Svedmyraplan 3|||1de|1ba|o
+Ta Inn|mo||||||195|1ju|o

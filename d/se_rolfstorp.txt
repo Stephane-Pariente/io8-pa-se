@@ -1,0 +1,22 @@
+@se_rolfstorp|56.9|12.4|se|Rolfstorp
+Ästad Kvarnbäcken|h||22||||19x|180|o
+Bråtadal|ah||||||1i0|1mr|o
+Villa Stenhuset Conference|h|||Hallandsleden|||1qy|u5|o
+Ästad Vingård Reception|h||||||19t|17p|o
+Åkulla Outdoor Resort|h||||||1qj|19f|o
+Cabin 171|ch||||||19y|187|mo
+Cabin 172|ch||||||19z|189|mo
+Cabin 173|ch||||||1a0|18a|mo
+Cabin 174|ch||||||1a1|18a|mo
+Cabin 175|ch||||||1a2|189|mo
+Cabin 176|ch||||||1a4|183|mo
+Sjöparken 311-314|ch||||||19r|181|mo
+Sjöparken 321-324|ch||||||19q|181|mo
+Sjöparken 331-334|ch||||||19n|181|mo
+Sjöparken 341-344|ch||||||19m|181|mo
+Sjöparken 351-354|ch||||||19o|17w|mo
+Sjöparken 361-364|ch||||||19m|17w|mo
+Sjöparken 371-374|ch||||||19l|17x|mo
+Stenbacka 111-118|ch||||||19q|188|mo
+Stenbacka 121-128|ch||||||19n|188|mo
+Stenbacka 131-138|ch||||||19k|186|mo

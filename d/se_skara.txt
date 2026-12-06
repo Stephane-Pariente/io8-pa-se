@@ -1,0 +1,7 @@
+@se_skara|58.2|13.3|se|Skara
+Marielund B&B|h||4||||1d6|17k|o
+Brunsbo Gästgifveri & Hotell|h||||||1ht|1ib|o
+Järnvägshotellet|h|||Järnvägsgatan 11|532 39||1f0|12t|o
+Skara Konsthotell|h||||||1gp|18y|o
+Skara Stadshotell|h||||||1f8|12s|o
+Skara vandrarhem|ah||||||1ga|zd|o

@@ -1,0 +1,4 @@
+@se_sjotorp|58.7|13.8|se|Sjötorp
+Kajutan|mh|||Slussvägen 105|54266||11s|1e3|o
+Sjötorps Hostel|ah||||||12j|1dw|o
+Sjötorps Vandrarhem & Rum|ah||||||12j|1do|o

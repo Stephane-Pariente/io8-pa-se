@@ -1,0 +1,7 @@
+@se_skarholmen|59.1|17.8|se|Skärholmen
+Scandic Skärholmen|h||208|Oxholmsgränd 2|127 48||1c4|u9|o
+Bredängs Vandrarhem|ah|||Stora Sällskapets Väg 51|127 31||1i2|yq|o
+Danshe Hostel|ah||||||1fi|xd|o
+Hotel Dialog|h||||||1a2|w2|o
+Hotell Månen|h||||||19g|ti|o
+Sätra Hotel|mh||||||1fj|xe|o

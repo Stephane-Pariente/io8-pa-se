@@ -1,0 +1,8 @@
+@se_kalix|65.7|22.5|se|Kalix
+Filipsborgs Herrgård|h||21|Nyborgsvägen 195|95291||138|52i|o
+Motell Töre|mo||5||||1mm|17r|o
+Hotell Gamla Staden|h|||Köpmannagatan 4|952 34||171|4wb|o
+Hotell Valhall|h|||Strandgatan 21|952 33||178|4yr|o
+Nils Hotel|h|||Strandgatan 10|952 33||175|4y1|o
+Chalet (nom non renseigné)|ch|||Brattland 130|95292||1t8|2vw|mo
+Maison d'hôtes (nom non renseigné)|mh||||||148|1e3|mo

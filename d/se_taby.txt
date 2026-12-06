@@ -1,0 +1,6 @@
+@se_taby|59.3|17.9|se|Täby
+Scandic Hotel Täby|h||122|Näsbyvägen 4|183 30||11d|19r|o
+Hotell Norrort|h|||Fågelsångsvägen 1|||1nk|1h0|o
+Part-Time Hotel Täby|h|||Hägerneholmsvägen 2|187 68||1br|1op|o
+Såstaholm|h|||Såstaholms allé 12|187 70||1er|12g|o
+Vallentuna Sporthotell|h||||||1t6|1hq|o

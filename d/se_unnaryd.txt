@@ -1,0 +1,4 @@
+@se_unnaryd|56.8|13.2|se|Unnaryd
+Alebo Pensionat|h||||310 83||14e|2hp|o
+Charlottenlunds vandrarhem|ah||||||1sm|16a|o
+Appartement touristique (nom non renseigné)|ap||||||1sa|2ko|mo

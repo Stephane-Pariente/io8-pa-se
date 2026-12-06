@@ -1,0 +1,8 @@
+@se_oskarshamn|57.1|16.3|se|Oskarshamn
+Adels hotell|h|||Adelsgatan 4|57235||18u|18q|o
+Best Western Corallen|h|||Grondalsgatan 35|57235||18w|1e8|o
+Best Western Sjöfartshotellet|h||||||1ar|15z|o
+Home Hotel Post|h|3||Östra Torggatan|572 33||19r|15h|o
+Logi Tuppen|ah||||||1at|139|o
+STF Vandrarhem Oskarshamn/Oscar|ah||||||19b|14f|o
+Chalet (nom non renseigné)|ch||||||1nt|1x6|mo

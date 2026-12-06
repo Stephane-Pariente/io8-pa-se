@@ -1,0 +1,18 @@
+@se_sunne|59.6|12.8|se|Sunne
+Adventure Guesthouse Sweden|mh||3|Stöpafors 481|686 93||2wt|24v|o
+Gamla Affären|mh||2|Gettjärn 67|68693||23b|1g8|o
+Berga gård|ah||||||39y|2hx|o
+Björnidet|h||||||44a|1li|o
+Broby Gästgivaregård|h||||||1uk|2n1|o
+Gröna Lena|mh|||Skäggebergsvägen 7|686 30||1tp|2lz|o
+Hotell Frykenstrand|h||||||27l|2mq|o
+Hotell Örnen|h||||||44i|1l3|o
+Ominne Hide A Way Exclusive|h||||||1em|2j4|o
+Sahlströmsgården|h||||||4cu|1qq|o
+Selma SPA|h||||||1re|2jd|o
+Sunne hembydgsgård B&B|mh||||||1wh|2lf|o
+Torsby sporthotell|h||||||489|1hx|o
+Ulvsby herrgård|h||||||21w|2ln|o
+Valbergsängen|h||||||46z|1g9|o
+Chalet (nom non renseigné)|ch|||Kälkerud 37|||4at|1vh|mo
+Lärarbostaden|ch||||||4o9|3hj|mo

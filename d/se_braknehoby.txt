@@ -1,0 +1,15 @@
+@se_braknehoby|56.0|14.9|se|Bräkne-Hoby
+3 små hus B&B|mh|||Väbynäsvägen 8|372 63||1al|1us|o
+Den gungande gåsen|ah|||Järnaviksvägen 49|372 63||1fe|1cy|o
+Gunnar Svensson B&B|mh|||Väbyvägen 34|372 63||1fx|1m9|o
+Hans-Werner Bauss B&B|h|||Snickareliden 12|||1kq|1sf|o
+Hoby Gård Bed And Breakfast|mh|||Ronnebyvägen 1|372 63||1qn|1p2|o
+Hoby Kulle Herrgård B&B|mh|||Hobykullsvägen 7|372 62||1om|1nt|o
+Magasinet Järnavik|h|||Järnaviksvägen 70|372 63||1ip|1f4|o
+Villa Mimosa|ah|||Järnaviksvägen 80|372 63||1eg|1cd|o
+Ängholma B&B och Stugor|mh|||Väbynäs 1|372 63||1b9|1vn|o
+Chalet (nom non renseigné)|ch|||Järnaviksvägen 39|372 63||1fu|1d2|mo
+Chalet (nom non renseigné)|ch|||Bastuviksvägen 2|372 63||1ef|1d7|mo
+Garnanäs Sportfiskecamp|ch|||Garnanäsvägen 22|372 63||188|1g5|mo
+Hôtel (nom non renseigné)|h||||||1ol|1nk|mo
+Magasinet|ch||||||1ik|1f1|mo

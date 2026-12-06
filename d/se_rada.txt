@@ -1,0 +1,7 @@
+@se_rada|59.9|13.3|se|Råda
+Björnbyn|mh||||68393||w8|2b1|o
+Hotell Monica|h||||||13e|31b|o
+Råda hotel|h|||Rådavägen 11|683 93||u2|29n|o
+Värmland Hotel|h||||||yl|2g6|o
+Värmlandsgården|ah||||||165|4d1|o
+Wärdshuset Pilgrimen|h||||||254|1ic|o

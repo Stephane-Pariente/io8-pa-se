@@ -1,0 +1,14 @@
+@se_bruksvallarna|62.5|12.2|se|Bruksvallarna
+Bruksvallarnas fjällhotell|h|||Stationsvägen 11|||134|1q2|o
+Fjällbäcken Lodge|h|||Rockvallen 70|84097||123|1i2|o
+Fjällgården|h||||||1jy|1gj|o
+Hotell Bruksvallsliden|h|||Myhrsvängen 12|||12t|1oj|o
+Walles fjällhotell|h|||Wallesvägen 43|||15m|1hm|o
+1|ch||||||12z|1ot|mo
+10|ch|||Wallesvägen 2A|||13d|1og|mo
+11|ch|||Wallesvägen 2B|||13g|1of|mo
+Bruksvallarnas stugby|ch|||Libacken 200|||13s|1q8|mo
+Chalet (nom non renseigné)|ch||||||130|1ou|mo
+Chalet (nom non renseigné)|ch||||||12l|1of|mo
+Doff|ch||||||149|1ne|mo
+Dole|ch||||||147|1n6|mo

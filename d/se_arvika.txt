@@ -1,0 +1,10 @@
+@se_arvika|59.5|12.2|se|Arvika
+Bristol|h||||||171|319|o
+Guesthouse Eleven|h|||Jösseforsvägen 34|67160||1b5|25a|o
+Home Hotel Bristol|h||||||172|319|o
+Hotel Arkaden|h||||||16z|323|o
+Jennys Hotell och restaurang|h||||||17m|2z2|o
+Scandic Arvika|h||||||179|311|o
+Vita Älgen|h||||||22q|1a2|o
+Hôtel (nom non renseigné)|h||||||17a|30z|mo
+Maison d'hôtes (nom non renseigné)|mh||||||17d|30w|mo

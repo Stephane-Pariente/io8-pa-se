@@ -1,0 +1,4 @@
+@se_gotene|58.4|13.3|se|Götene
+Hotell Gustaf|h||19|Järnvägsgatan 2|53330||zt|1hg|o
+Brännebrona Gästis|h||||||1d6|2cw|o
+Motel (nom non renseigné)|mo||||||1d8|2d0|mo

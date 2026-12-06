@@ -1,0 +1,15 @@
+@se_saffle|58.8|12.6|se|Säffle
+Buda Gård|mh||||||3k0|3sh|o
+Krokstad Herrgård|h||||||2dk|2cu|o
+Mellanbrons B&B|mh||||||1y3|sz|o
+Nordgrenska gården|mh||||||1xh|ty|o
+Royal Hotel|h|3||Olof Trätäljagatan 2|66130||2js|2hk|o
+Solhagen|ah||||||2zu|28q|o
+Sunds Bed & Breakfast|mh||||||2ia|2ko|o
+Valdersrud Stenröset|mh||||66191||187|4fd|o
+Villa Billerud B&B|mh||||||2np|2fw|o
+Villa Örnäs Bed & Breakfast|mh||||||1wx|w5|o
+Åmåls statshotell|h||||||1xv|tg|o
+Byrestugan|ch||||||19t|4cj|mo
+Kilazweden|ch||||||32p|1h0|mo
+Rävgården|ch||||||32s|1hk|mo

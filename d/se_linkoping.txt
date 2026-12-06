@@ -1,0 +1,27 @@
+@se_linkoping|58.1|15.3|se|Linköping
+Quality Hotel Ekoxen|h||208|Klostergatan 68|582 23||2cw|2hx|o
+Quality Hotel The Box|h|3|176|Aspögatan 1|582 78||2gj|2rl|o
+Home Hotel Slottsparken|h||146|Storgatan 76|582 28||2dv|2fo|o
+Comfort Hotel Linköping City|h||75|Hantverkaregatan 1|582 23||2ei|2hg|o
+ApartDirect|h||43|Kallerstads allé 1|582 78||2g7|2pi|o
+ApartDirect Linköping Vasastaden|h|||Krouthéns gata 3|582 55||2gi|2ev|o
+Elite Stora Hotellet|h|||Stora torget 9|58219||2ee|2hg|o
+Hilma Winblands|mh||||||2cs|28g|o
+Idingstad säteri|mh||||||2yh|37s|o
+Linköpings Cityhotell och Vandrarhem|h|||Klostergatan 52 A|||2dp|2hv|o
+Livgrenadjärmässen|h||||||2ai|2f5|o
+Ljungsbro vandrarhem|ah|||Hanorpsvägen|||34s|1hq|o
+Mjellerumsgården|ah||||||2bf|27a|o
+Motell Filbyter|mo|||Gränsliden 1B|582 74||2ik|2wb|o
+Park Hotel|h|||Järnvägsgatan 6|582 22||2ft|2i0|o
+Scandic Frimurarehotellet|h|||Sankt Larsgatan 14|58224||2fa|2hr|o
+Scandic Linköping City|h|4||Gamla Tanneforsvägen 51|||2es|2kg|o
+Scandic Linköping Väst|h|||Mårdtorpsgatan 4|584 33||2d1|20i|o
+Sky Executive Apartments|h|||Stora Badstugatan 6|582 23||2dy|2hn|o
+Sky Hotel Apartments|h|||Kungsgatan 16|||2f0|2i9|o
+Sky Hotel Apartments Linköping|h||||||2hf|2fu|o
+Sundsmåla Gård AB|h|||Sundsmåla 1|58596||12t|2nt|o
+TeoTess Vandrarhem|ah|||Fogdegatan 33|586 47||2j9|23v|o
+VICI Hotels|h|||Tullgränd 4|582 22||2fb|2jb|o
+and hotel|h|||Storgatan 49|58228||2du|2ey|o
+Karlebo 104|ch|||Karlebo 104|585 93||1y8|4dr|mo

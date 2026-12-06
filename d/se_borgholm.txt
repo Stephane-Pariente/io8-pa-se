@@ -1,0 +1,13 @@
+@se_borgholm|56.7|16.5|se|Borgholm
+Strand Borgholm|h||111|Villagatan 2|387 32||1dl|155|o
+Ebbas Vandrarhem|ah||9|Storgatan 12|387 31||1dv|16s|o
+Gamla Televerket Bed & Breakfast|mh|||Västra Kyrkogatan 20A|387 31||1dy|176|o
+Guntorps Herrgård|h|||Guntorpsgatan 2|38736||1bv|1bt|o
+Hotell Borgholm|h|||Trädgårdsgatan 15|387 31||1dp|17s|o
+Pension Persson|mh|||Skepparegatan 1|||1cq|190|o
+STF Vandrarhem Borgholm Rosenfors|ah||||||1bp|1a6|o
+Villa Ingrid|h|3||Hantverkaregatan 6|387 31||1eg|16z|o
+Villa Verdi|h|||Verdandi Gränd 3|387 32||1dm|164|o
+tullgatan24.se|ah|||Tullgatan 24|387 34||1df|189|o
+Ölands Ro|mh|||Vässbylundsvägen 19|38791||2hr|2sz|o
+Kapelludden Camping o Stugor|ch||||||1et|17m|mo

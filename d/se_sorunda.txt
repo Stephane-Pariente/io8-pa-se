@@ -1,0 +1,10 @@
+@se_sorunda|58.7|17.4|se|Sorunda
+Hotell Vega|h||||||1i4|15z|o
+Körunda Golf & Konferenshotel|h||||||2e2|3qa|o
+STF Trosa Lagnö Studio|ah||||||1b5|146|o
+STF Vandrarhem Trosa/Lagnö Studio|ah||||||1ai|14r|o
+Trosa Stadshotell|h||||||1if|14q|o
+Trosa Vandrarhem|ah||||||1hm|15g|o
+Chalet (nom non renseigné)|ch|||Grönviks sjöväg 62|148 97||2c2|2r4|mo
+Chalet (nom non renseigné)|ch|||Nöckna Hage 30|||28b|1rw|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ny|17m|mo

@@ -1,0 +1,15 @@
+@se_karlshamn|56.0|14.7|se|Karlshamn
+Best Western|h|||Jannebergsvägen 2|37432||1gv|14s|o
+City Hotel Apartment|ap|||Rådhusgatan|374 36||1b1|18s|o
+First Hotel Carlshamn|h|||Varvsgatan 6|374 35||1aq|192|o
+Hotel Carlshamn|h|||Varvsgatan 1|374 35||1as|19c|o
+Hotell Bode|mh|||Södra Fogdelyckegatan 28|374 36||1bt|18g|o
+Innergårdens Bed & Breakfast|mh|||Regeringsgatan 111|374 38||1cg|197|o
+Karlshamns Vandrarhem|ah|||Surbrunnsvägen 1C|37439||1c6|1al|o
+Port Hotell|h|||Drottninggatan 102-104|374 38||1cx|17x|o
+Tjäro Hotell och Vandrarhem|ah|||Järnaviks Brygga|372 63||1bo|2oe|o
+22|ch||||||18g|1gx|mo
+23|ch||||||18g|1h1|mo
+Chalet (nom non renseigné)|ch||||||18j|1gu|mo
+Chalet (nom non renseigné)|ch||||||18f|1g7|mo
+Chalet (nom non renseigné)|ch||||||18m|1hp|mo

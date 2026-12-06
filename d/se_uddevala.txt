@@ -1,0 +1,7 @@
+@se_uddevala|58.2|11.8|se|Uddevala
+Carlia|h|||Norra Drottninggatan 26|451 31||164|11g|o
+Hotel Riverside|h|||Museigatan 2|451 50||15c|yv|o
+Hotell Uddewalla|h||||||16i|za|o
+Hotell Viking|h||||||16d|yl|o
+Örtagården|mh|||Kyrkebyn 118|451 93||1i2|200|o
+Chalet (nom non renseigné)|ch||||||22m|se|mo

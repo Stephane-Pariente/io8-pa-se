@@ -1,0 +1,9 @@
+@se_soderkoping|58.1|16.0|se|Söderköping
+Johannas Guest House|mh||||||2xj|2iq|o
+Kanalmagasinet Mem|ah||||||2xb|36y|o
+Lapphem|h||||||1d4|1ek|o
+Mangelgården|ah||||||2x1|2kr|o
+Slussen rum|h||||||2y4|2i8|o
+Söderköpings Brunn|h|||Skönbergagatan 35|614 30||2xe|2jv|o
+Söderköpings Camping & Vandrarhem|ah||||||30q|2d6|o
+Yxnerum hotel & conference|h||||||1e5|1nd|o

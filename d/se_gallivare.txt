@@ -1,0 +1,9 @@
+@se_gallivare|67.0|20.5|se|Gällivare
+Bed & Breakfast|mh|||Laestadiusvägen 18|982 36||13h|17h|o
+Grand Hotel Lapland|h|||Lasarettsgatan 1|||117|16j|o
+Hotell Björnfällan|h||||||vg|zt|o
+Hotell Dundret|h||||||11f|175|o
+Scandic hotel|h|||Klockljungsvägen 2|98235||127|1a2|o
+Skogshotellet|h||||||1fl|20t|o
+Vandrarhem Youth Hostel|ah||||||zj|1c5|o
+Chalet (nom non renseigné)|ch|||43|||za|1cq|mo

@@ -1,0 +1,8 @@
+@se_hoganas|56.0|12.4|se|Höganäs
+Fridas Hotell|h||15|Småbåtshamnen 18E|263 39||1j7|15h|o
+Hotellet & co|h||10|Köpmansgatan 7|263 38||1ju|16e|o
+Destination Strandbaden|ah|||Kullagatan 135B|26339||1o0|153|o
+Solgården|mh||||||1c2|18t|o
+The Pale Pink Villa|ah|||Hamngatan 11|26339||1js|15f|o
+The Photographer's House|mh||||||1kd|15v|o
+Örestrand|h||||||1ql|13f|o

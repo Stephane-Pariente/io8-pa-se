@@ -1,0 +1,13 @@
+@se_enkoping|59.4|16.9|se|Enköping
+Anno 1799|mh|||Kryddgårdsgatan 6|||1tj|1f0|o
+Bryggholmens gård|ah||||||10z|1sr|o
+Chiefland|mo||||||20m|39c|o
+Enköpings Vandrarhem Bredsand|ah||||||1r8|1h0|o
+Fagerudd Hotell & Konferans|h|||Bredsandsvägen 63|74948||1fp|1ax|o
+First Hotel Park Astoria|h||||||1tx|1e3|o
+Haga Slott|h||||||1kq|15m|o
+Jädra Gårdshotel|h|||Vårfrukyrka|745 95||23d|17m|o
+Kompassen|h|||Kaptensgatan 4|749 35||1sd|1f0|o
+Marieberg|h||||||1wj|1l6|o
+Sycklinge Rum och Frukost|mh||||||1ar|1nb|o
+Chalet (nom non renseigné)|ch||||||2ho|1w3|mo

@@ -1,0 +1,9 @@
+@se_halleviksstrand|58.0|11.2|se|Hälleviksstrand
+Handelshuset|h||||||vf|1ad|o
+Hotell Käringön|h||||||vi|1ae|o
+Hotell Strana|h|||100|47494||wr|1zh|o
+Käringön Logi & Bastu|h||||||v1|1b8|o
+Käringöns Logi & Bastu|h||||||v4|1ba|o
+Stephans Käring Hotell|h||||||va|1ah|o
+Tofta Gård|ah||||||16q|1s4|o
+Vandrarhem Trollhummern|ah||||||vd|1af|o

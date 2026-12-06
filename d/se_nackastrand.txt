@@ -1,0 +1,5 @@
+@se_nackastrand|59.2|18.0|se|Nacka Strand
+Hobbit Stockholm|mh|||Lillängsvägen 91|||t6|1cn|o
+Hotel J|h||||||wy|19u|o
+Hotell J|h|||Augustendalsvägen 36|131 52||wx|19u|o
+Njuta Spa & Klinik|h|||Fabrikörvägen 16|131 52||wj|174|o

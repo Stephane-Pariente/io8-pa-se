@@ -1,0 +1,13 @@
+@se_falkenberg|56.6|12.3|se|Falkenberg
+Falkenberg Strandbad|h||||||28b|1i4|o
+Getinge Restaurang & Pizzeria & Motell|mo||||||1pj|3ee|o
+Grand Hotel|h||||||2cb|1hp|o
+Hallands kustvandrarhem|ah||||||24h|1r7|o
+Hotel Steria|h||||||2dq|1fh|o
+Hotell Hamngatan 27|h|||Hamngatan 27|31174||2bb|1if|o
+Hotell Vesterhavet|h||||||2av|1qe|o
+Pallas hotell|h|||Åke Tottsgatan 5|311 74||2bi|1g3|o
+Steninge Kuststation|ah|||Kustvägen 30|||1al|2jg|o
+Stopover Falkenberg|h|||Mellangårdsvägen 10|||2jz|1p0|o
+Stugebo|mh||||||1ak|2k1|o
+Värdshuset Hwitan|h||||||2cl|1hu|o

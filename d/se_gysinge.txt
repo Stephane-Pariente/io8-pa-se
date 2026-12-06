@@ -1,0 +1,9 @@
+@se_gysinge|60.0|16.5|se|Gysinge
+Gysinge Herrgård|h|||Benedicks väg 4|81197||280|2xz|o
+Gysinge Vandrarhem|ah|||Kölnavägen 27|81197||289|32d|o
+Gysinge Wärdshus & Hotell|h|||Värdshusvägen 8|81197||28g|2xv|o
+Hus Balans|mh|||Färjuddsvägen 2|81197||26u|2v9|o
+Chalet (nom non renseigné)|ch||1||||1go|14w|mo
+Chalet (nom non renseigné)|ch||||||2pp|417|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1is|3yu|mo
+Östa Stugby|ch||||||1bv|29w|mo

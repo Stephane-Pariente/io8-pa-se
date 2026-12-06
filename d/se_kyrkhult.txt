@@ -1,0 +1,6 @@
+@se_kyrkhult|56.2|14.4|se|Kyrkhult
+Ebbamåla Bruk B&B|mh|||Hovmansbygdsvägen|293 94||1bg|264|o
+Hälsokällan i Kyrkhult|ah|||Torgvägen 5|293 74||17o|1fo|o
+Tillfälligt boende för asylsökande|h||||||173|11e|o
+Fornebodastugan|ch|||Hovmansbygdsvägen 47|293 74||182|1kf|mo
+Svarta huset|ch|||Björkefallsvägen 21-22|290 60||1gz|1bq|mo

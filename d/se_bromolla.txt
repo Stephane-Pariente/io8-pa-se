@@ -1,0 +1,5 @@
+@se_bromolla|55.9|14.2|se|Bromölla
+Bäckaskog slott|h||||||1fe|157|o
+Hotell Iföhus|h|||Ivögatan 3|29531||1cr|22g|o
+Rasta|mo||||||19g|2ax|o
+Tiny House in Sävedal|ch||||||17h|1ae|mo

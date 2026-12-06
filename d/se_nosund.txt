@@ -1,0 +1,4 @@
+@se_nosund|58.0|11.4|se|Nösund
+Nösunds Havshotell|h|||Boxviksvägen 3|47496||tb|u1|o
+Nösundsgården Hotell & Vandrarhem|h||||||td|up|o
+Tavlebords Honungsgård|mh||||||156|1dk|o

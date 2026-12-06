@@ -1,0 +1,15 @@
+@se_vimmerby|57.4|15.6|se|Vimmerby
+Björkbackens karaktärshotell|h|||Traktorgatan 3|598 23||20u|24z|o
+Fredenborgs Herrgärd|h||||||1cy|1l9|o
+Gullringens vandrarhem|ah||||||339|vy|o
+Hotell Ronja|h||||||21c|1xj|o
+Hörestadshults vandrarhem|ah||||||22r|2fb|o
+Oxgården|h|||Bullerbygatan 2|||24x|1y7|o
+Smålandsbyn|h|||Hultsfredsvägen 34|59840||1zm|1vj|o
+Söderhult|mh||||||2rm|10q|o
+Vimmerby Stadshotell Carl IX|h||||||21z|1yu|o
+Vimmerby Vandrarhem|ah|||12|||217|204|o
+Chalet (nom non renseigné)|ch||||||1q8|2vi|mo
+Chalet (nom non renseigné)|ch||||||1ok|2ti|mo
+Chalet (nom non renseigné)|ch|||2|||256|1ut|mo
+Chalet (nom non renseigné)|ch||||||24n|1v3|mo

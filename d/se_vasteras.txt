@@ -1,0 +1,18 @@
+@se_vasteras|59.4|16.3|se|Västerås
+Best Western Plus Hotel Plaza|h||203|Kopparbergsvägen 10|721 09||1ml|1xe|o
+Albrins Hotell|h||||||1ov|1ym|o
+Best Western Hotel Esplanade|h||||||1n3|1wy|o
+Café Björnen|ah||||||1dz|2d3|o
+Comfort Hotel|h|||Sigurdsgatan 23|721 30||1lf|1y9|o
+Elite Stadshotellet|h|||Stora Torget 7|721 03||1mq|1vb|o
+Good Morning Västerås|h|||Slånbärsgatan 1|72223||1tu|1t0|o
+Hem till gården|h||||||1tn|1u3|o
+Home Hotel Etage|h|||Stora gatan 32|72212||1ma|1wa|o
+Hotell Arkad|h|||Östermalmsgatan 25|722 14||1mx|1x9|o
+Hässlö Hotell|h||||||1gr|2gv|o
+Noah longstay|h||||||1of|1xj|o
+Scandic Västerås|h||||||1nm|22j|o
+Skultuna brukshotell|h||||||2gb|xl|o
+Steam Hotel|h||||||1lj|22e|o
+Ta Inn Hotel|h|||Ängsgårdsgatan 19|721 30||1nm|219|o
+Utter Inn|h||||||1ic|21a|o

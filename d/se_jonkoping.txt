@@ -1,0 +1,24 @@
+@se_jonkoping|57.6|13.9|se|Jönköping
+Good Morning Jönköping|h||67||||19e|1xx|o
+A6 Hotell & Vandrarhem|ah|||Rekrytvägen 5|55305||1cv|2ag|o
+Best Western RC Hotel|h||||||1gr|2l1|o
+City Hotel|h||||||1f1|1zz|o
+Elite Stora Hotellet|h|||Hotellplan 3|||1ex|22w|o
+First Hotel Eurostop|h||||||18t|28l|o
+Grand Hotel|h||||||1eh|24x|o
+Home Hotel Victoria|h||||||1eq|20e|o
+Horstorps Gård|ah||||||1zr|1lh|o
+Hotel Best Western John Bauer|h|||Sodra Strandgatan 15|||1ef|23e|o
+Huskvarna Hotel|h||||||1i8|2uz|o
+Jönköpings Hotell & Konferens|h||||||19e|2ea|o
+Paviljongen|mh||||||1nl|1es|o
+ProfilHotels Savoy|h|||Brunnsgatan 13-15|553 17||1ee|209|o
+Quality Hotel Match|h||||||1f5|20f|o
+STF Vandrarhem Jönköping/Huskvarna|ah|||Odengatan 10|||1i1|2v4|o
+Sand hotel|h||||||1xp|12o|o
+Scandic Elmia|h|||Elmiavägen 8|554 54||1fx|2jh|o
+Scandic Go|h|||Kungsgatan 14|553 17||1dq|1z8|o
+Scandic Portalen|h||||||1ew|215|o
+Tokeryds herrgård|h||||||1om|1ly|o
+Vox hotel|h|||Lantmätargränd 2|553 20||1es|245|o
+Appartement touristique (nom non renseigné)|ap||||||1e7|1zj|mo

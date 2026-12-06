@@ -1,0 +1,24 @@
+@se_stromstad|58.7|11.0|se|Strömstad
+Anita's Bed and Breakfast|mh|||Lilla Vatulandsgatan 12|||1t3|1c2|o
+Apelsäter|h||||||vt|26z|o
+Hällestrand Semesterby och Vandrarhem|h|||Dynekilsvägen 36|45290||28l|19u|o
+Hällestrand Vandrarhem|ah||||||28g|1a3|o
+Hämmens Gård|mh|||1|452 94||1ah|2t4|o
+Krabban|h||||||1uf|1cb|o
+Källviken Semesterby|ah||||||21n|ya|o
+Laholmen Hotell|h||||||1u5|1as|o
+Nordby Hotell|h||||||2su|1np|o
+Pirathotellet|h||||||1ky|1jt|o
+Radhus 1 och 2|mh||||||28p|1a7|o
+Rasta Nordby|mo||||||2sp|1ni|o
+Roddaren Vårt Vandrarhem|ah|||Fredrikshaldsvägen 26|452 35||1vf|1e9|o
+STYRSÖ vandrarhem|ah||||||1ma|uh|o
+Strömstad Spa|h||||||1vv|188|o
+The Buar Cabin|mh||||||21d|33z|o
+Chalet (nom non renseigné)|ch||||||28a|1ag|mo
+Chalet (nom non renseigné)|ch|||Dynekilsvägen 89|45290||28b|1bz|mo
+Chalet (nom non renseigné)|ch||||||1lc|1jf|mo
+Hällestrand Resort|ch|||Dynekilsvägen 36|45290||28m|19v|mo
+Maison d'hôtes (nom non renseigné)|mh|||Dynekilsvägen 36|45290||28q|1aw|mo
+Makrillen|ch||||||287|1ab|mo
+Spättan|ch||||||28b|1a8|mo

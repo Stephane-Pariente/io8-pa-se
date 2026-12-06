@@ -1,0 +1,5 @@
+@se_vikbolandet|58.3|16.8|se|Vikbolandet
+Arkösund Sköldviks Vandrarhem|ah||14|Världens Ände 107|61025||1cs|131|o
+Arkösund vandrarhem|ah||||||1cs|131|o
+Arkösunds Hotell|h|||Världens Ände 3|61025||1gj|12u|o
+Maison d'hôtes (nom non renseigné)|mh||||||1g6|12f|mo

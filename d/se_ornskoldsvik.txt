@@ -1,0 +1,13 @@
+@se_ornskoldsvik|63.0|18.3|se|Örnsköldsvik
+Elite Plaza Hotel|h|||Hotellgatan 9|891 39||27u|36v|o
+First Hotel Statt|h||||||280|379|o
+Hotell Focus|h||||||28d|36r|o
+Hotell Veckefjärden|h||||||283|2x4|o
+Högsnäsgården|ah|||Högsnäs 99|||287|22u|o
+Park Hotell|h||||||293|35r|o
+Rättargården|mh|||Molidenvägen 26|||2x4|17q|o
+STF Vandrarhem Köpmanholmen|ah||||||1bc|29d|o
+Scandic Hotel|h||||||2c0|3by|o
+Strand City Hotel|h||||||27t|38k|o
+Örnsköldsviks vandrarhem|ah|||Viktoriaesplanaden 32|||29r|385|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1zf|3y1|mo

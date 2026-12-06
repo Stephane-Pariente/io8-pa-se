@@ -1,0 +1,13 @@
+@se_simrishamn|55.4|14.2|se|Simrishamn
+Baskemölla Vandrarhem|ah||26|Tjörnedalavägen 31|272 94||1is|sj|o
+Apotekarns Bed & Breakfast|mh||||||17g|15e|o
+Aurora Bed & Breakfast|mh||||||16k|13f|o
+Branteviks Viste Rum|mh||||||wn|13s|o
+Hotel Svea|h|3||Strandvägen 3|||184|16e|o
+Kockska Gården|h||||||179|14v|o
+Maritim|h|||Hamngatan 31|272 31||17l|16m|o
+Pizza House|mh|||Storgatan 44|||17b|13n|o
+STF Brantevik Vandrarhem|ah||||||va|14r|o
+Sköllen Gårdshotell|h||||||zb|10c|o
+Turistgården|h||||||17b|155|o
+Auberge de jeunesse (nom non renseigné)|ah||||||16a|13p|mo

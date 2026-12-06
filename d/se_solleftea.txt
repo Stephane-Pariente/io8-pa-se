@@ -1,0 +1,6 @@
+@se_solleftea|62.9|16.8|se|Sollefteå
+City Hotell|h||||||22k|3lu|o
+Hotell Appelberg|h|||Storgatan 51|88130||22g|3ly|o
+Hotell Hallstaberget|h|||Hallsta|88135||203|3du|o
+Schweden-Ferien|mh||||||1b6|1dr|o
+Strömsborg|ah||||||22y|3lz|o

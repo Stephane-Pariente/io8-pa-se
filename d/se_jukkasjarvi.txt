@@ -1,0 +1,4 @@
+@se_jukkasjarvi|67.7|20.4|se|Jukkasjärvi
+Ice Hotel|h|3|72|Marknadsvägen 63|981 91||15q|1ia|o
+Icehotel|h|||Marknadsvägen 63|981 91||15w|1ic|o
+Chalet (nom non renseigné)|ch||||||15t|1ia|mo

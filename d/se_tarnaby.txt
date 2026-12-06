@@ -1,0 +1,5 @@
+@se_tarnaby|65.6|15.1|se|Tärnaby
+Tärnaby Rooms & Apartments|ah||5|Blå Vägen 18|92064||uq|1cr|o
+Tärnaby Fjällby|h||||||v2|15t|o
+Tärnaby Fjällhotell|h||||||vr|1i0|o
+Vandrarhem Tärnaby|ah||||||vs|1hb|o

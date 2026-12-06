@@ -1,0 +1,6 @@
+@se_almhult|56.4|13.8|se|Älmhult
+IKEA Hotell|h|||IKEAgatan 1|34336||16a|2kb|o
+Sjöstugans Hotel|h||||||1ay|2ka|o
+Sjöstugans Vandrarhem|ah||||||1ao|2ke|o
+Sofia Lägenhetshotel|h||||||14u|2m4|o
+Chalet (nom non renseigné)|ch||||||1rh|un|mo

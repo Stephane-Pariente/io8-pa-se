@@ -1,0 +1,4 @@
+@se_savsjo|57.2|14.5|se|Sävsjö
+Wonderful Home|mo||3||||2d4|1hq|o
+Sävsjö Vandrarhem|ah||||||1ic|1gu|o
+Chalet (nom non renseigné)|ch|||Sjöberg 10|||1d4|1fr|mo

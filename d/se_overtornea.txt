@@ -1,0 +1,7 @@
+@se_overtornea|66.2|23.5|se|Övertorneå
+Hotell Prästgården|h|||Matarengivägen 58|957 32||1i3|149|o
+Matarengi Lodge|h|||Sockenvägen 1|957 31||1er|15a|o
+Norrsken Lodge|h||||||1id|13z|o
+The Friendly Moose|mh||||||1hi|189|o
+Tornedalens Bed & Breakfast|mo|||Matarengivägen 24|||1gv|18t|o
+Appartement touristique (nom non renseigné)|ap||||||1i9|155|mo

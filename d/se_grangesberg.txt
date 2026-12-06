@@ -1,0 +1,4 @@
+@se_grangesberg|59.9|14.8|se|Grängesberg
+Disponentvillan|h|||Bergsmansvägen|||1dv|1fu|o
+Fridhem Forest Relax|mh|||Silverhyttan 103|772 94||xu|16u|o
+Stopet|h||||||1d0|1lp|o

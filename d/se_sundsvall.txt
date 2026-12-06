@@ -1,0 +1,24 @@
+@se_sundsvall|62.2|17.1|se|Sundsvall
+Hotell Södra Berget|h||184||||1b0|1pc|o
+Gaffelbyn Vandrarhem Sundsvall|ah||54|Gustav Adolfsvägen 11|85640||1j2|1kd|o
+Best Western Hotel Baltic|h||||||1h2|1n9|o
+Clarion Hotel|h|||Skepparegatan 9|85234||1hn|1kr|o
+Comfort Hotel|h||||||1go|1nb|o
+Home Hotel Grand|h|||Nybrogatan 13|852 35||1go|1mo|o
+Hotel Continental|ap||||||1gn|1mj|o
+Hotel Knaust|h||||||1gw|1mn|o
+Huli Morgonsol|mh|||Huli 174|857 51||1sa|16y|o
+Idyllen|ah||||||1sd|4ef|o
+Lilla Hotellet|h||||||1gn|1mg|o
+Lodge 605|mh||||||1sc|4ey|o
+Quality Hotel Sundsvall|h||||||1fr|1li|o
+Scandic Sundsvall City|h|||Trädgårdsgatan 31-33|85232||1gn|1kv|o
+Scandic Sundsvall Nord|h||||||1ni|1we|o
+Sidsjö Hotell & Konferens|h|||Arthur Engbergs väg 11|||1dg|1g3|o
+Sleep In Stenstadens Vandrarhem|ah||||||1gr|1k0|o
+Slädagården|ah||||||1te|2v1|o
+Sundsvall City Hotel|h||||||1h6|1mj|o
+Södra Bergets vandrarhem|ah||||||1d1|1m1|o
+Söråkers herrgård|h|||Rigstavägen 15|||2dy|340|o
+Tynderö Gård|mh||||||1xm|48g|o
+Vandrarhemmet Skräddaren|ah|||Skönsmogatan 40|85462||1dm|1xr|o

@@ -1,0 +1,6 @@
+@se_smogen|58.2|11.1|se|Smögen
+Hotell Kungshamn|h|||Hotellgatan 6|45631||18r|15o|o
+Pensionat Bryggan|mo||||||16m|yj|o
+Sea Lodge|h|||Nordmandshuvud 1|45043||170|108|o
+Smögens Hafvsbad|h|||Hotellgatan 26|456 51||17p|xo|o
+Auberge de jeunesse (nom non renseigné)|ah||||||119|w8|mo

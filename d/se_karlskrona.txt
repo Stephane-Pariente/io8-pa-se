@@ -1,0 +1,65 @@
+@se_karlskrona|55.9|15.4|se|Karlskrona
+Scandic Hotel Karlskrona|h|4|180|Skeppsgossegatan 2|37136||20w|1de|o
+4:ans Villa Södra Strand B&B|mh|||Södra Strandgatan 4|371 38||23z|1eb|o
+Allans på Ytterön|mh|||Ytterön|371 91||1if|2vq|o
+Birgittas B&B|mh|||Kapellgatan 11|371 38||24b|1e5|o
+Boråkra B&B|mh|||Boråkravägen 12|371 91||2hr|1dx|o
+Brewery Hotel|h|3||Alamedan 10|371 31||1zz|1h3|o
+Drottninggatans Vandrarhem - Karlskrona|ah|||Drottninggatan 39|371 32||212|1h5|o
+Fregatten Bed & Breakfast|mh|||Fregattgatan 27|371 36||214|1c9|o
+Gula Huset - Nicklastorp GK|ah|||Nicklastorp 1|371 91||2ik|14v|o
+Home Hotel Carlscrona|h|||Skeppsbrokajen 2|371 33||226|1gx|o
+Hotell Angöringen|h|||August Palmgrens väg 3|371 49||2d5|1vv|o
+Hotell Aston|h|3||Landbrog 1|371 34||20v|1fa|o
+Hotell Conrad|h|||Västra Köpmansgatan 12|371 34||21h|1ex|o
+Hotell Conrad företagslägenheter|h||||||20g|1ek|o
+Hotell Siesta|h|||Borgmästaregatan 5|371 31||20e|1fa|o
+Hotell på hörnet|h|||Nya Skeppsbrogatan 1|371 14||21p|1gf|o
+JA Hotell|h|||Borgmästaregatan 13|371 35||20n|1f0|o
+Karlskrona Hostel|ah|||Borgmästaregatan 5|371 31||20d|1fa|o
+Karlskrona Stadshotell|h|||Ronnebygatan 37-39|371 31||20s|1ga|o
+Logi Gärskullen|ah|||Aklejavägen|37154||298|1t0|o
+På Hörnet Vandrarhem|ah|||Nya Skeppsbrogatan 1|371 33||21q|1gd|o
+STF Kronohäktet Hostel|ah|||Bastionsgatan 14|371 32||20c|1j1|o
+Skärva Herrgård B&B|mh|||Skärva 2|371 91||2bq|1c0|o
+Stay Hotel|h|||Ronnebygatan 26|371 33||20u|1gq|o
+Studio Living - Lägenhetshotell|ap|||Kilströmskajen 3|37136||216|1bp|o
+Werstorp B&B|mh|||Verstorp 1|371 91||2by|191|o
+Artillerist|ch|||Dragsövägen 32|||24l|1a3|mo
+Chalet (nom non renseigné)|ch|||1|||240|1al|mo
+Chalet (nom non renseigné)|ch|||Dragsövägen 26|||24h|1a2|mo
+Korvetten|ch|||Dragsövägen 37|||24q|1a2|mo
+Kustartilleristen|ch|||Dragsövägen 38|||24r|1a2|mo
+Kålö Sjösport&stugförenings klubbstuga|ch||||||25y|1d9|mo
+Maskinisten|ch|||Dragsövägen 35|||24o|1a2|mo
+Minören|ch|||Dragsövägen 36|||24p|1a2|mo
+Navigatören|ch|||Dragsövägen 33|||24m|1a3|mo
+Signalisten|ch|||Dragsövägen 34|||24n|1a2|mo
+Stuga 1|ch||||||250|1cq|mo
+Stuga 10|ch||||||25r|1cs|mo
+Stuga 11|ch||||||25t|1cv|mo
+Stuga 12|ch||||||25x|1cw|mo
+Stuga 13|ch||||||25u|1d2|mo
+Stuga 14|ch||||||25u|1de|mo
+Stuga 15|ch||||||25x|1di|mo
+Stuga 16|ch||||||25x|1dc|mo
+Stuga 17|ch||||||25v|1dd|mo
+Stuga 19|ch||||||25t|1d2|mo
+Stuga 2|ch||||||253|1cw|mo
+Stuga 20|ch||||||25v|1db|mo
+Stuga 21|ch||||||25t|1d9|mo
+Stuga 22|ch||||||25u|1cz|mo
+Stuga 23|ch||||||25x|1d2|mo
+Stuga 25|ch||||||25p|1d9|mo
+Stuga 26 Blåsut|ch||||||25f|1cw|mo
+Stuga 27|ch||||||24z|1cz|mo
+Stuga 3|ch||||||253|1ct|mo
+Stuga 4|ch||||||257|1cu|mo
+Stuga 5|ch||||||253|1d3|mo
+Stuga 6|ch||||||25q|1cr|mo
+Stuga 7|ch||||||25b|1ct|mo
+Stuga 8|ch||||||25m|1cu|mo
+Stuga 9|ch||||||25s|1cu|mo
+Stuga18|ch||||||25y|1dh|mo
+Stuga24|ch||||||25u|1d7|mo
+Ubåten|ch|||Dragsövägen 39|||24s|1a2|mo

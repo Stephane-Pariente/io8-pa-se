@@ -1,0 +1,13 @@
+@se_vaxjo|56.7|14.6|se|Växjö
+Scandic Växjö|h||123|Hejaragatan 19|||1f2|18o|o
+Nattvilan|ah||4||||zp|1z2|o
+Elite Park Hotel|h||||||1e6|1k7|o
+Elite Stadshotellet|h|||Kungsgatan 6A|351 04||1dg|1m1|o
+Home Hotel Cardinal|h|||Bäckgatan 10|352 30||1dl|1l0|o
+Hotel Esplanad|h||||||1ee|1l9|o
+Hotell Värend|h||||||1er|1m0|o
+Royal Corner|h||||||1dx|1ja|o
+STF Vandrarhem Växjö/Evedal|ah|||L J Brandts väg 11|35263||1ph|1pj|o
+Villa Vik|h|||Lenhovdavägen 72|35249||1pi|20i|o
+Öjaby Herrgård|h|||Öjabyvägen 113|352 50||1nd|11u|o
+Easy livin´apartment|ap||||||15p|1qu|mo

@@ -1,0 +1,10 @@
+@se_lidkoping|58.3|13.0|se|Lidköping
+Hotel Rådhuset|h||33|Nya Stadens torg 8|531 31||1ku|17r|o
+Best Western Edward Hotel|h||||||1k7|19l|o
+Broholm Bed & Breakfast|mh||||||1i5|15c|o
+De la Gardie Park vandrarhem|ah||||||1jv|1d3|o
+Lidköpings vandrarhem|ah||||||1k9|18u|o
+Park hotell|h|||Mellbygatan 24|531 51||1jj|16a|o
+Stadt|h||||||1kh|18r|o
+Vandrarhem Tändstickan/MyHostel Lidköping|ah|||Kinnegatan 15|||1kc|1ax|o
+Hôtel (nom non renseigné)|h||||||1kd|194|mo

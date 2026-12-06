@@ -1,0 +1,4 @@
+@se_ulricehamn|57.6|13.3|se|Ulricehamn
+Hotell Bogesund|h|||Sturegatan 7|523 30||1i4|v7|o
+Hotell Lassalyckan|h|||Sanatoriebacken 10A|52333||1et|12k|o
+Nyboholm Hotell & Vandrarhem|ah||||||1l1|xr|o

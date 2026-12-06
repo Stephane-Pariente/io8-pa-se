@@ -1,0 +1,11 @@
+@se_hallefors|59.5|14.3|se|Hällefors
+Herrgården Grythyttan|h||||||1kw|1xb|o
+Hällefors Herrgård|h|||Svedbergsvägen 2|712 34||278|1m5|o
+Hällefors Vandrarhem Kanot & Kajakcenter|ah|||Saxhyttevägen 2|71234||27j|1kv|o
+Källebacken|ah||||||td|1di|o
+Loka brunn - Reception|h||||||t3|1dr|o
+Nyhyttan Eatates AB|h||||||1c5|3xn|o
+Nyhyttans Kurort Vandrarhem|ah||||||1c8|3xw|o
+Sävenfors Lodge & Vineri|h||||||2xu|1tl|o
+Sävsjön Bönde|ah||||||34v|1xl|o
+Vandrarhem Loka Brunn|ah||||||t4|1dj|o

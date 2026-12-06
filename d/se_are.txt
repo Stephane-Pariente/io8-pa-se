@@ -1,0 +1,24 @@
+@se_are|63.2|12.8|se|Åre
+Hotel Åregården|h|4|57|Årevägen 81|83752||1jf|25i|o
+Parkvillan|h||5|Parkvägen 6|83752||1ji|254|o
+AGO Mitt i Åre|h|||Kabinbanevägen 22|83752||1jx|24y|o
+Copperhill Mountain lodge|h|5||Copperhill 62|83797||1et|2wu|o
+Fjällgården|h|||Fjällgårdsvägen 35|837 52||1ku|28p|o
+Fresks Pensionat|h||||||1k4|27k|o
+Granen Residence|h||||||1jy|26h|o
+Holiday Club|h||||||1j6|24a|o
+Hotell Granen|h||||||1k0|26l|o
+Karolinen|h||||||1dp|2p0|o
+Köjagården|h||||||vz|27t|o
+Åre Bed & Breakfast|mh|||Tottvägen 12|83751||1it|28x|o
+Åre Torg Hotell|h|||Kabinbanevägen 22|83013||1jv|253|o
+Brunkulla 3|ap||||||1k9|22m|mo
+Brunkulla 4|ap||||||1k7|22s|mo
+Chalet (nom non renseigné)|ch|||Nedre Alpen 1|830 13||1jj|1ch|mo
+Chalet (nom non renseigné)|ch|||Nedre Alpen 14|830 13||1je|1bg|mo
+Chalet (nom non renseigné)|ch|||Alprosen|||1k5|1br|mo
+Chalet (nom non renseigné)|ch|||Canyonvägen|||1j6|1cl|mo
+Hôtel (nom non renseigné)|h||||||vz|27y|mo
+Tottbacken|ch|||Tottbacken 10|83751||1jq|28e|mo
+Åre Village 1|ap||||||1ka|229|mo
+Åre Village 2|ap|||Årevägen 150|830 13||1ka|22g|mo

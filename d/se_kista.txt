@@ -1,0 +1,10 @@
+@se_kista|59.2|17.8|se|Kista
+Scandic Victoria Tower|h||299|Arne Beurlings Torg 3A|||1li|17r|o
+Comfort Hotel Kista|h||194||||1ka|15l|o
+The Studio Hotel|h||160|Skalholtsgatan 2|||1jj|16i|o
+Connect Hotel Kista|h||112||||1jy|161|o
+Aiden Hotel|h||||||1k0|161|o
+Memory Hotel|h|||Borgarfjordsgatan 3|164 40||1lh|153|o
+Scandic Kista|h|||Färögatan 9|16440||1k3|158|o
+StayAt Kista|h||||||1kl|13p|o
+Ирма|ah|||143|||1jm|103|o

@@ -1,0 +1,17 @@
+@se_kivik|55.5|14.0|se|Kivik
+Svabesholms Kungsgård|h||9|Svabesholm|27735||18a|1sp|o
+Agada Lund B&B|mh|||Kiviks Stora Väg 59|27732||1g3|1ne|o
+Eternellgården|mh||||||18f|1y7|o
+Hotell Hanöbris|h|||Eliselundsvägen 6|277 30||1eo|1re|o
+Järnvägshotellet B&B|h||||||1ff|16w|o
+Kaptenshuset|h|||Kiviks stora väg 46|277 30||1dv|1s8|o
+Kiviks hotell|h||||||1ga|1ot|o
+Kivikstrand|h|||Stengatan 32|27730||1ga|1q2|o
+Rörums Gårdshotell|h||||||10j|1ws|o
+STF Vandarhem Haväng|ah|||Haväng|27737||1q6|1h2|o
+Svabesholms Kungsgård Pensionat|h||||||18p|1sh|o
+Systrarna på Kivik|ah||||||1gs|1mt|o
+Vitemölla badhotell|h|||Lejegatan 60|27732||1ip|1mm|o
+Ängdala Camping på Österlen|ah||||||1mb|1b3|o
+Hôtel (nom non renseigné)|h||5|Kungsgårdsvägen 17|277 35||18b|1sn|mo
+Kivikås / Östersken|ch|||Karakåsvägen 16|27735||1ck|1zn|mo

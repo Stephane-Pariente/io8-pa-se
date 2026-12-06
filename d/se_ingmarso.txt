@@ -1,0 +1,36 @@
+@se_ingmarso|59.3|18.5|se|Ingmarsö
+STF Finnhamns Vandrarhem|ah||28|Finnhamns Brygga|130 25||1dv|2hw|o
+Gula huset - Ingmarsö B&B|mh||5||||1c9|1ys|o
+Röda huset|mh||3||||1ca|1yv|o
+Ingmarsö B&B|mh||||||1ca|1yw|o
+Möja Värdshus|mh||||||tn|2yy|o
+Rydströmsvarv|ah||||||tg|24o|o
+STF Siaröfortet Vandrarhem|ah||||||1yp|y8|o
+STF Vandrarhem|ah||||||16n|2i0|o
+Sommargården Finnhamn|ah||||||1dj|2fn|o
+Svartsö Skärgårdshotell & Vandrarhem|ah||||||17r|1dc|o
+Särsö  - Ingmarsö B&B|mh||||||1c9|1z1|o
+Äpplarö - Ingmarsö B&B|mh||||||1c9|1z0|o
+18 Skötkobben|ch||2|18|||1em|2ex|mo
+1|ch||||||1ez|2fb|mo
+11|ch|||11|||1el|2e3|mo
+13|ch|||13|||1ej|2e5|mo
+14|ch|||14|||1ei|2e9|mo
+15|ch|||15|||1em|2ee|mo
+17 Fjärdhällan|ch|||17|||1eo|2ev|mo
+21 Ägglösen|ch|||21|||1eg|2ec|mo
+23 Storskär|ch|||23|||1ei|2ef|mo
+24|ch|||24|||1ej|2ek|mo
+25 Klippingen|ch|||25|||1ei|2ep|mo
+26 Ekholmen|ch|||26|||1eh|2ei|mo
+27 Byholmen|ch|||27|||1ef|2ek|mo
+28 Lokholmen|ch|||28|||1ef|2eo|mo
+29 Finnkobben|ch|||29|||1ee|2er|mo
+30 Korskobben|ch|||30|||1ed|2et|mo
+4|ch||||||1f0|2f8|mo
+5|ch||||||1ey|2f3|mo
+Chalet (nom non renseigné)|ch||||||1dw|2hc|mo
+Chalet (nom non renseigné)|ch||||||1ef|2e9|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1lu|2rv|mo
+Prickgrund|ch||||||1ek|2em|mo
+Svartsö sjöbodar|ch||||||12c|17f|mo

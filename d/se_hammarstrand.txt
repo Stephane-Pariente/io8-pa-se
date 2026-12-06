@@ -1,0 +1,6 @@
+@se_hammarstrand|62.8|16.1|se|Hammarstrand
+Hotell Hammarstrand|h||33|Gullbacksvägen 16|84432||2f8|1pu|o
+Ammeråns Fiskecamp AB Camping Hammarstrand Ammer|h|||Ammer 322|||2sg|w0|o
+Lergodset|ah||||||2dk|1vz|o
+Älggårdsberget Konferens|h||||||1m1|4er|o
+Si9am|ch||||||16t|4f1|mo

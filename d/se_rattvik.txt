@@ -1,0 +1,18 @@
+@se_rattvik|60.7|14.9|se|Rättvik
+Bruntegården|h||12|Vålsvedsvägen 51|79535||1dw|1se|o
+Jöns Andersgården Bed and Breakfast|h||8|Bygatan 16|79535||1cs|1oh|o
+Augustas Bed & Breakfast|mh|||Skolgatan 10|79531||1fg|1q4|o
+Best Western Hotell Lerdalshöjden|h|||Mickelsgatan|79535||1di|1qs|o
+DalaWärdshus Hantverksbyn|h||||||18v|1kz|o
+Hotell Gärdebygården|h||||||1ah|1k0|o
+Hotell Rättvik|h|||Riksvägen 32|79532||1fp|1nr|o
+Lustigsgården Boutique Hotel|h|||Mårsåkersvägen 2|79536||1by|1oc|o
+Motell Fyra Hästar|ah|||Nyåkersvägen 5|79532||1hb|1m8|o
+Rättviks Stiftsgård|h|||Kyrkvägen 2|79532||1hk|1ii|o
+Rättviksgårdens Vandrarhem|ah|||Enåbadsvägen 1|79532||1gf|1ro|o
+Storgatans pensionat|mh||||||1ek|1p5|o
+Vandrarhemmet Kullan|ah|||Kullavägen 8-10|79532||1hd|1kz|o
+Vikarbyns Bed & Breakfast|mh||||||1m4|vw|o
+Vikarbyns Bed and Breakfast|ah||||||1l4|yb|o
+Kajsas Värdshus|ch||||||1lx|um|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1pf|2aw|mo

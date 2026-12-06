@@ -1,0 +1,44 @@
+@se_malmo|55.4|12.8|se|Malmö
+Malmö Arena Hotel|h|3|395|Hyllie boulevard 2|||1a0|1cu|o
+Quality Hotel View|h||302|Hyllie stationstorg 29|21532||18z|1cy|o
+Story Hotel Studio Malmo, Part of JDV by Hyatt|h|4|95|1|21119||1mu|1i8|o
+Best Western Hotel Jägersro|h|||Jägersrovägen 160|||1b0|20q|o
+Best Western Hotel Royal|h||||||1le|1ia|o
+Best Western Plus Park City|h|||Sjömansgatan 2|21119||1ma|1e2|o
+Clarion Hotel Malmö Live|h|||Dag Hammarskjölds torg 2|||1ll|1i0|o
+Comfort Hotel Malmö|h|||Carlsgatan 10C|211 20||1mn|1ju|o
+Continental Hotel|h|||Hospitalsgatan 2|211 33||1kr|1ic|o
+Elite Hotel Esplanade|h||||||1l3|1ix|o
+Elite Hotel Plaza|h|||Gustav Adolfs torg 49|201 80||1kg|1jd|o
+Elite Hotel Savoy Malmö|h|||Norra Vallgatan 62|21122||1lp|1jm|o
+First Hotel Garden|h||||||1ku|1km|o
+First Hotel Jörgen Kock|h|||Jörgen Kocksgatan 3|||1mq|1jf|o
+Goodmorning+ Hotel Malmö|h|||Stadiongatan 21|217 62||1eb|1hr|o
+Grand Circus Hotel|h|||Södra Bulltoftavägen 51|||1kl|1vu|o
+Henrik Smith Residence|ah||||||1jc|1nh|o
+Home Hotel Baltzar|h|||Baltzarsgatan 45|||1kv|1k2|o
+Home Hotel Temperance|h|||Engelbrektsgatan 16|211 33||1kn|1j4|o
+Hotel Kramer|h||||||1lh|1je|o
+Hotel Noble House|h|||Per Weijersgatan 6|211 34||1kk|1jh|o
+Hotel Scandic Triangeln|h|||Triangeln 2|21143||1ik|1jy|o
+Hotell Norrvalla|h||||||1lt|1ky|o
+MJs|h|||Mäster Johansgatan 13|||1l7|1iy|o
+Moment Hotels|h|||Norra Vallgatan 54|||1lq|1k0|o
+Mäster Johan|h||||||1l7|1ix|o
+Ohboy Hotell|h|||Lilla Varvsgatan 24|21175||1ni|1ex|o
+Quality Hotel The Mill|h|||Amiralsgatan 19|||1jg|1lm|o
+Radisson Blu|h|||Östergatan 10|||1lp|1lp|o
+Rut & Ragnars Vandrarhem AB|ah|||Nobelvägen 113|214 33||1hz|1po|o
+Scandic Sankt Jörgen|h|||Stora Nygatan 35|211 37||1kj|1k2|o
+Scandic Stortorget|h|||Stortorget 15|||1l5|1ja|o
+Sky Hotel Malmö City|h||||||1ju|1ko|o
+Teaterhotellet|h|3||Fersens väg 20|||1iv|1io|o
+The Bishop’s Arms|h|||Adelgatan 7|||1ln|1jx|o
+The Mayfair Hotel tunneln|h||||||1lk|1jz|o
+The More Hotel|h||||||1hz|1ld|o
+The More Hotel|h|||Lilla Varvsgatan 26|21175||1nk|1f8|o
+The Nooq Malmö|h|||Stora Varvsgatan 10|21119||1mx|1gj|o
+Unity Malmö|h|||Nobelvägen 127A|21214||1j0|1qe|o
+Chalet (nom non renseigné)|ch||||||1a3|34r|mo
+Maison d'hôtes (nom non renseigné)|mh|||41|||1ev|1db|mo
+Rönnen International Housing|ap|||Rönnblomsgatan 6A|212 16||1jv|1rw|mo

@@ -1,0 +1,8 @@
+@se_marstrand|57.7|11.3|se|Marstrand
+Grand Hotel Marstrand|h||23|Rådhusgatan 2|44267||1g1|26n|o
+Båtellet|h||||||1gf|25e|o
+Carlstens Soldathotell|mh||||||1fm|25i|o
+Hotell Nautic|h|||Långgatan 6|44267||1g9|25z|o
+Marstrands Havshotell|h|||Varvskajen 2|44266||1fq|28q|o
+Pater Noster|h||||||1id|1a8|o
+Villa Marstrand|h|||Hamngatan 35|44030||1ff|272|o

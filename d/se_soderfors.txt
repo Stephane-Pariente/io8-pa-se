@@ -1,0 +1,6 @@
+@se_soderfors|60.2|17.1|se|Söderfors
+Dragon Gate|h||||||212|2fp|o
+Söderfors Herrgård|h|||Söderfors Herrgård|815 76||1ex|127|o
+Villa Granvik|mh|||Strömgatan 16|||1fo|13m|o
+Älvkarlebö Herrgård|h||||||2l2|2d8|o
+Åskarbygården|mh||||||157|3a2|o

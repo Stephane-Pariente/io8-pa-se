@@ -1,0 +1,10 @@
+@se_trelleborg|55.2|13.0|se|Trelleborg
+Palm Tree Hotel|h|3|42|Corfitz-Beck-Friisgatan 3|231 42||1cb|17b|o
+Cronia Living Bed & Breakfast|mh|||Järnvägsgatan 29|231 44||1bj|19t|o
+Home Hotel Magasinet|h|||Hamngatan 9|||1c2|16t|o
+Night Stop|h||||||1bi|1aq|o
+Smygehuk Vandrarhem|ah||||||12i|2pz|o
+Smygehus|h||||||155|2yk|o
+Systrar & Bönor|mh|||Algatan 28|23142||1cd|17l|o
+Willow Hotel|h||||||1c5|17f|o
+Äspögarden|mh||||||1cp|31t|o

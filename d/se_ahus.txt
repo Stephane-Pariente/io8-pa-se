@@ -1,0 +1,6 @@
+@se_ahus|55.8|14.1|se|Åhus
+Hotell Briggen|h||14|Lotsgatan 46|296 32||zf|1kx|o
+B&B Åvägen|mh|||Åvägen 71|296 38||vk|1et|o
+Sandsnäckan Bed and Breakfast|mh|||Knottvägen 20|||12o|1l2|o
+Åhus Gästgivargård|h||||||xt|1i7|o
+Åhus Vandrarhem|ah||||||z0|1k8|o

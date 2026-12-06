@@ -1,0 +1,35 @@
+@se_norrkoping|58.4|15.8|se|Norrköping
+Hotel President|h||78|Vattengränden 11|602 22||1hw|2xy|o
+Abborrebergs Veranda|ah||||||1m3|3nc|o
+Best Western Princess Hotel|h|||Skomakaregatan 8|||1fw|2zj|o
+Borgs Villahotell|h|||Odensgatan 27|603 37||1ei|2s4|o
+Brådtom Sluss slusscafé & stugor|ah||||||u3|1sk|o
+Centralstationens Hotell & Vandrarhem|ah||||||1ij|2ye|o
+Comfort Hotell Norrköping|h|||Saltängsgatan 29|||1i9|312|o
+Elite Grand Hotell|h||||||1hm|2zd|o
+First Hotel Central|h||||||1hg|2zy|o
+Getå turisthotell|h||||||226|3t8|o
+Hotel Best Guest|h||||||1fp|2zt|o
+Hotel Centric|h|3||Gamla Rådstugugatan 18-20|||1h3|2z0|o
+Hotel Drott|h||||||1h8|2xf|o
+Hotell Kneippen|h|||Kneippgatan 7|||1fp|2sd|o
+Hotell Nordic|h||||||1io|2ve|o
+Kolmården Apartments|ah||||||2i4|4r5|o
+Kolmårdens vandrarhem|ah||||||24g|4cs|o
+Marmorbrukets herrgård|h||||||20j|4tp|o
+Pronova Hotell & Vandrarhem|ah||||||1gd|2vp|o
+STF Vandrarhem Norsholm/Kapten Billes|ah||||||ts|1cj|o
+Sandvik Gård|h||||||36y|21h|o
+Scandic Norrköping Nord|h|||Järngatan 17|||1or|2sd|o
+Scandic Strömmen|h|||Slottsgatan 99|||1i5|2z7|o
+Strand hotell|h||||||1hm|2z5|o
+Södra hotellet|h|||Södra Promenaden 142|602 31||1fg|32v|o
+Tallbackens Gård vandrarhem|ah|||Finspångsvägen|60580||1w9|1zk|o
+The Lamp Hotel|h||||||1h1|2zp|o
+Turistgården|ah|||Ingelstagatan 31|||1jr|2w9|o
+VANDER Inre Hamnen|h||||||1ia|33l|o
+Vattengrändens Vanderhem&Hotel|ah||||||1hq|2xz|o
+Vildmarkshotellet|h||||||1zt|511|o
+Villa Fridhem|h||||||22y|3j5|o
+Chalet (nom non renseigné)|ch|||Oscarshällsbacken (Mona)|||23c|42d|mo
+Ljuragatan 123|ap|||Ljuragatan 123|||1du|346|mo

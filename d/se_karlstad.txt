@@ -1,0 +1,27 @@
+@se_karlstad|59.2|13.3|se|Karlstad
+Anettes Bed & Breakfast|mh||||||1dc|1s5|o
+Bergsgården vandrarhem & ridanläggning|ah|||Bergsgårdsvägen 10|66734||2g6|16x|o
+Berling Apartments|h||||||1dq|1lo|o
+Carlstad City Hostel|h||||||1dv|1jg|o
+Carlstad Hostel|ah|||Kasernhöjden 19|||1fw|1ge|o
+First Hotel River C|h|||Tage Erlandergatan 10|||1f0|1m0|o
+Gustaf Fröding Hotell|h|||Höjdgatan 3|654 68||1jp|1tb|o
+Hammarö vandrarhem|ah|||Aspstigen 114|||uf|1vm|o
+Home Hotel Bilan|h||||||1dv|1lz|o
+Home Hotel Drott|h||||||1dm|1ja|o
+Home Hotel Plaza|h||||||1dl|1k2|o
+Hotel Ibis - Good Morning Karlstad City|h||||||1eo|1k5|o
+Hotell Savoy|h||||||1dm|1jz|o
+Hotell Solsta|h||||||1dr|1k9|o
+Kroppkärrs Bed & Breakfast|mh||||||1j5|1ws|o
+Patienthotellet|h||||||1cl|1ea|o
+Scandic City|h||||||1dt|1l4|o
+Scandic Klarälven|h||||||1h4|1it|o
+Scandic Winn|h||||||1eu|1ky|o
+Solakoop B&B|h||||||1gn|1i3|o
+Stadshotellet|h|4|||||1ed|1jp|o
+Strandgården|mh||||||1el|1dz|o
+Villa Gräsdalen|ah||||||1d9|16r|o
+Auberge de jeunesse (nom non renseigné)|ah||||||2ph|1gd|mo
+Hôtel (nom non renseigné)|h|||Järnvägsgatan 1|652 25||1dm|1j8|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2pm|1g8|mo

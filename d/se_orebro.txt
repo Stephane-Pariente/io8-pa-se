@@ -1,0 +1,33 @@
+@se_orebro|58.9|14.9|se|Örebro
+Clarion Hotel|h|4|136|Kungsgatan 14|702 11||2ux|2f6|o
+City Central|h|||Järnvägsgatan 22|703 62||2wq|2gl|o
+City Hostel|ah|||Drottninggatan 46|702 22||2u1|2d4|o
+Elite Stora Hotellet|h||||||2vp|2f2|o
+Elite city hotel|h||||||2uf|2er|o
+Eurostop|h|||Boglundsgatan 2|701 19||324|2cj|o
+First Hotel Örebro|h||||||2ws|2fv|o
+Frövi Hotel|h||||||4dk|3ki|o
+Good Morning Örebro|h|||Stenbackevägen 2|702 25||2s2|2aa|o
+Göta|h||||||2wd|2ey|o
+Hagastrand 10|ah||||||2v9|2b7|o
+Hagbackens gård bed & breakfast|mh||||||2e4|1nm|o
+Home Hotel Borgen|h|||Klostergatan 1|703 61||2vz|2eo|o
+Hotel Stinsen|h||||||1a4|1mu|o
+Hotell Hjalmar|h||||||2wu|2fr|o
+Härbärget Gnistan|ah|||Sturegatan 56|702 14||2ue|2m8|o
+Kumla Stationshotell|h||||||1r6|1uk|o
+Livin Station Hotel|h||||||2xb|2eq|o
+Mojo|h||||||2v4|2fl|o
+Morris|h||||||2wp|2ff|o
+Porten: Örebro Stadsmission|mh|||Köping-Hultgatan 6|703 63||2xk|2g2|o
+Sannakroa Motell & restaurang|mo||||||2mm|zm|o
+Scandic Grand Hotel|h|||Fabriksgatan 21-23|||2uj|2d4|o
+Scandic Örebro Central|h|||Östra Bangatan 9|703 62||2xm|2fb|o
+Scandic Örebro Väst|h||||||2w2|251|o
+Sollidens kurs- och konferensgård|mh|||217|705 91||3qr|2c2|o
+Sörby säteri|mh||||||2ab|3sa|o
+Vandrarhem Hvilsten|ah||||||2e4|4ml|o
+Vandrarhem Oden|ah||||||20z|4u6|o
+Örebro city vandrarhem|ah||||||2yx|2gt|o
+Maison d'hôtes (nom non renseigné)|mh||||||3li|2i6|mo
+Åstugan|ch||||||430|43u|mo

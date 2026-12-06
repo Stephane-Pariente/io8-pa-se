@@ -1,0 +1,4 @@
+@se_hagersten|59.1|17.9|se|Hägersten
+Avanti Hotel|h|||Cedergrensvägen 16|126 36||1kd|s9|o
+Hotel Metro Stockholm AB|h|||Vretensborgsvägen 14|||1jf|wl|o
+Liljeholmens Stadshotell|h||||||1m4|w9|o

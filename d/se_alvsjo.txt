@@ -1,0 +1,8 @@
+@se_alvsjo|59.1|17.9|se|Älvsjö
+Motel L Älvsjö|h||169|Götalandsvägen 209|12544||1e5|vp|o
+Best Western Royal Star Hotel|h|||Mässvägen 1|125 30||1d2|uu|o
+Hotel Expo|h|||Johan Skyttes Väg 190|12534||1dn|u0|o
+Quality Office|h||||||1bq|ts|o
+Scandic Talk Hotel|h|||Mässvägen 2|||1d5|w7|o
+Stockholm Best Residence|mh|||Herr Stens Väg 13|||1cz|tc|o
+Sure Hotel by Best Western|h|||Götalandsvägen 218|125 44||1e8|vj|o

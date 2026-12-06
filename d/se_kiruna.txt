@@ -1,0 +1,17 @@
+@se_kiruna|67.7|20.0|se|Kiruna
+Scandic Kiruna|h||231||||15b|2cm|o
+Elite Hotel Frost|h||154||||15k|2d1|o
+Arctic Eden|h|||Föraregatan 18|98139||18j|1q5|o
+Camp Ripan|h|4||Campingvägen 5|98135||18n|1ut|o
+Hotel E10|h||||||14n|1zf|o
+Hotell Samegård|h|||Brytaregatan 14|98134||18o|1p2|o
+Husky Lodge|ah|||Karhuniemi Djurgården 446|981 34||1ed|1hd|o
+Lägenhetshotell|h|||Reenstiernagatan|||18m|1qg|o
+Mushers Lodge|ah||||||170|3y2|o
+STF Hotel & Hostel Kiruna|ah||||||18u|1t9|o
+SkyVillage Sweden SkyArk tours|mh|||Kurravaaravägen 50|||1rk|2ny|o
+White Trail Adventures|mh|||Kauppinen 163|98192||14k|3qx|o
+point north hostel|ah|||Hermelinsgatan 31|||18z|1qj|o
+Appartement touristique (nom non renseigné)|ap||||||16q|26i|mo
+Hôtel (nom non renseigné)|h||||||199|1ri|mo
+Hôtel (nom non renseigné)|h||||||14n|1zf|mo

@@ -1,0 +1,9 @@
+@se_lenhovda|56.7|15.0|se|Lenhovda
+Art Hotel|h||||||15g|31j|o
+Bergdala Wärdshus|ah||||||11x|1nz|o
+Cosi house|mh|||Östra vägen 24|36543||132|33f|o
+Hotel Kosta Lodge|h||||||113|33d|o
+Hotell Gästis & Restaurang|h|||Bäckgatan 4|36073||2ab|27t|o
+Lugna Rum|mh||||||3mg|2nk|o
+Olof Hotell & Restaurang|h||||||3mp|2nt|o
+STF Vandrarhem Klavreström|ah||||||3dm|12j|o

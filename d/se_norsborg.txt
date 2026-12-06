@@ -1,0 +1,5 @@
+@se_norsborg|59.1|17.5|se|Norsborg
+Skytteholm|h||||||1p1|1av|o
+Slagsta Gate Hotell|h|||Fågelviksvägen 1|14553||16n|2r5|o
+Slagsta Motell & Wärdshus|h|||Slagsta gårdsväg 1|145 74||166|2p6|o
+Hôtel (nom non renseigné)|h||||||16i|2u0|mo

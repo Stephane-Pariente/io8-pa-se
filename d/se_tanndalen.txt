@@ -1,0 +1,10 @@
+@se_tanndalen|62.4|12.0|se|Tänndalen
+Ski Lodge Tänndalen|h||65|Fäbodvägen 12|84698||1c4|1qb|o
+Fjällnäs Högfjällshotell|h||||||1j3|1d2|o
+Siljeströms stugby|h|||Rörosvägen 532|840 98||14y|2hu|o
+Strandgården|h||||||1i4|1eo|o
+Tänndalen Högfjällshotell - Röstavallen|h||||||190|212|o
+Tänndalen/ Skarvruet|ah||||||12o|359|o
+Björkhöjden|ch|||Björkstigen 3|840 98||148|2kk|mo
+Skarven|ch|||Tänndalsvallen 625|||133|2d9|mo
+Storstugan|ch|||Tänndalsvallen 646|||12r|2cz|mo

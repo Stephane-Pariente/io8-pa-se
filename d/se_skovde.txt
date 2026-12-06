@@ -1,0 +1,11 @@
+@se_skovde|58.0|13.7|se|Skövde
+Quality Hotel Prisma|ah||114|Ekedalsgatan 2|54138||2zs|17o|o
+Knistad Hotell och Konferens|h||79||54192||390|1w9|o
+Billingehus|h||||||341|xq|o
+Hasslum Studenthem|ah|||Kylarvägen 2C|54937||326|1da|o
+Home Hotel Majoren|h||||||30j|15u|o
+Hotel Skövde|h||||||303|15t|o
+Scandic Billingen|h||||||309|15m|o
+Skövde Vandrarhem|ah|||Kaplansgatan 10|54934||318|18o|o
+Tidaholms stadshotell|h||||||1e2|20g|o
+Öhns gård|ah||||||430|1d4|o

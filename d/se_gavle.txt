@@ -1,0 +1,18 @@
+@se_gavle|60.4|16.9|se|Gävle
+Engeltofta Sea Lodge Hotel|h||24||||2cq|2m1|o
+2Home Hotel Gävle|h||||||259|1w9|o
+Clarion Hotel Winn|h|||Norra Slottsgatan 9|80138||24j|1ur|o
+Furuvik havshotell|h||||||1y6|3fe|o
+Gefle Vandrarhem|ah|||Södra Rådmansgatan 1|80251||23g|1x3|o
+Grand Hotel|h||||||24e|1x9|o
+Gävle Bed & Breakfast|mh||||||25f|1ry|o
+Hotel Boulogne|h|||Byggmästargatan 1|80324||247|1sw|o
+Hotell Alderholmen|h|||Norra Skeppsbron 3C|80310||24s|1yx|o
+Hotell Aveny|h|||Södra Kungsgatan 31|80251||22y|1xa|o
+Järnvägs Hotellet|h|||Centralplan 3|80311||24l|1xg|o
+Scandic CH|h|||Nygatan 45|80311||24y|1x0|o
+Scandic Gävle Väst|h|||Johanneslötsvägen 6|806 28||23s|1gh|o
+Tre stockar|h||||||268|2qa|o
+Älvkarleby Vandrarhem|ah||||||19c|44z|o
+Chalet (nom non renseigné)|ch||||||1uq|4gr|mo
+Gävle Apartments|ap||||||25k|1s9|mo

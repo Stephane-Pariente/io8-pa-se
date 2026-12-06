@@ -1,0 +1,35 @@
+@se_visby|57.2|18.0|se|Visby
+Hotell S:t Clemens|h||30|Smedjegatan 3|||3f2|2a6|o
+Kalk Hotel|h||21|Strandgatan 13|62156||3e9|298|o
+Kallenbergs Villa|h||9||||365|1wn|o
+Best Western Solhem|h|||Solhemsgatan 3|621 58||3cs|27m|o
+Best Western Strand Hotel|h||||||3eo|29a|o
+Björkhaga strandby|mh||||||1kx|1bo|o
+Clarion Hotel|h||||||3du|28t|o
+Donners Hotel|h||||||3dv|28z|o
+First Hotel Kokoloko|h|||Söderväg 56A|621 58||3ad|263|o
+Fridhems pensionat|h|||Högklint Fridhemsvägen 54|622 61||337|1o8|o
+Gannarve Hotel Och Restaurang|h||||||159|1h5|o
+Gutestugan/Stenkumla vandrarhem|ah||||||2o9|1s3|o
+Hotel Slottsbacken|h||||||3d7|28e|o
+Hotel Stelor|h|||Västergarn Stelor 117|62230||1wt|13g|o
+Hotel Villa Alma|h||||||3el|28m|o
+Hotell Breda Blick|h||||||3fh|2ad|o
+Hotell Repet|h||||||3dx|2ak|o
+Hotell Stenugnen|h||||||3dq|28g|o
+Hotell Villa Borgen|h||||||3d6|29g|o
+Jernvägshostel|ah|||Adelsgatan 9|||3d7|29g|o
+Lindgården|h|||Mellangatan 29|621 56||3eh|29n|o
+NOVI Ressort Visby|h|||Sankt Göransgatan 31|62155||3hu|2d6|o
+Pensionat Warfsholm|ah||||||1gu|1gz|o
+Quality Hotel Visby|h|3||Färjeleden 3|621 58||3by|25w|o
+STF Vandrarhem Visby/Rävhagen|ah||||||3af|2k0|o
+STF Visby Lägenhetshotell|h||||||3by|2cq|o
+Scandic Hotels|h||||||3ce|26e|o
+Tofta Strandpensionat|h|||Solbacksvägen 19|||28r|104|o
+Uncle Joe's|ah|||Langs väg 2|621 50||37e|26x|o
+Visby fängelse|ah|||Skeppsbron 1|621 57||3d4|27c|o
+Wisby hotell|h|||Strandgatan 6|621 57||3dt|28u|o
+Hôtel (nom non renseigné)|h||29||||35q|1wc|mo
+Chalet (nom non renseigné)|ch||||||3kg|2hu|mo
+The Greathouse Project|ap||||||1pb|15x|mo

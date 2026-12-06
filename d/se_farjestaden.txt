@@ -1,0 +1,9 @@
+@se_farjestaden|56.5|16.3|se|Färjestaden
+Hotell Skansen|h|4|172|Tingshusgatan 1|38630||15d|1ah|o
+Mormors pensionat Strandhagen|h||||||1xx|1rc|o
+STF/HI Vandrarhem i Ölands Skogsby|ah||||||yo|1lz|o
+skansen|h||||||15i|1ac|o
+Chalet (nom non renseigné)|ch||||386 95||1g0|1eq|mo
+Chalet (nom non renseigné)|ch||||||14w|19c|mo
+Hôtel (nom non renseigné)|h||||||15c|1ad|mo
+Möllstorps Camping o Stugor|ch|||Turistvägen 14|386 33||19f|1cp|mo

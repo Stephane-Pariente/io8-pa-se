@@ -1,0 +1,15 @@
+@se_sandoverken|62.5|17.6|se|Sandöverken
+Hotell Höga Kusten|h||28|Hornöberget 101|87294||2c7|2pn|o
+Bed & Breakfast|mh||||||10d|2mh|o
+Björkuddens Hotell & Restaurang|h|||Nyadal 179|87294||2du|2mp|o
+First Hotel Stadt|h||||||118|2m3|o
+Hamn stuga|ah|||Sandöverken|||2ec|2pe|o
+Highway Hotell och Restaurang|h||||||13u|2do|o
+Hotel City|h||||||10o|2mg|o
+Hotell Kramm|h||||||3c4|1cn|o
+Hotell Royal|h||||||11n|2k3|o
+STF Hotel och Vandrarhem Mitt i Härnösand|ah|||Köpmangatan 7|||110|2m0|o
+Sjögården Bed & Breakfast|mh||||||yb|2hk|o
+Vårsta hotell & vandrarhem|mh||||||ya|2gq|o
+Östanbäcken Bed & Breakfast|mh||||||102|2mn|o
+Auberge de jeunesse (nom non renseigné)|ah||||||3xm|1im|mo

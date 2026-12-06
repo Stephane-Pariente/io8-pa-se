@@ -1,0 +1,90 @@
+@se_goteborg|57.5|11.6|se|Göteborg
+Gothia Towers|h||1200|Mässans Gata 24|412 51||1iv|303|o
+Clarion Hotel Post|h|5|540|Drottningtorget 10|411 03||1lt|2w7|o
+Clarion Hotel Draken|h||474|2|413 04||1jw|2py|o
+Liseberg Grand Curiosa Hotel|h||457|1|41263||1ha|31f|o
+Scandic Europa|h||456|Nils Ericsonsgatan 21|||1lu|2uy|o
+Scandic Göteborg Central|h||451|Vikingsgatan 7|411 04||1na|2v9|o
+Radisson Blu Scandinavia|h||355|Södra Hamngatan 59-65|41106||1li|2vk|o
+Scandic Opalen|h||354|Engelbrektsgatan 73|412 52||1jy|2yx|o
+Scandic Crown|h||338|Polhemsplatsen 3|411 11||1lu|2x0|o
+Comfort Hotel Panorama|h||336|Eklandagatan 51,53|412 61||1go|2zo|o
+Elite Park Avenue|h||326||||1j4|2x3|o
+Clarion Hotel Karlatornet|h||300||||1me|2m9|o
+Hyatt Place Gothenburg Central|h|4|300|Nils Ericsonsgatan 4|411 03||1m3|2vh|o
+Scandic Rubinen|h||292||||1ji|2wj|o
+Comfort Hotel Göteborg|h||289|1|411 21||1l7|2ro|o
+Radisson Blu Riverside Hotel|h||265|Lindholmspiren 4|417 56||1lr|2mp|o
+Quality Hotel 11|h||259||||1jv|2f7|o
+The Pier|h||254|Pumpgatan 5|41755||1mi|2ot|o
+Spar Hotel Majorna|h|3|212|Karl Johansgatan 66-70|414 55||1i9|2he|o
+Hotel Riverton|h|4|210|Stora Badhusgatan 26|||1km|2r1|o
+Hotel Opera|h||198|Nils Ericsonsgatan 23|41103||1lq|2v3|o
+Home Hotel Odin|h||180|Odinsgatan 8|||1m2|2xb|o
+Hotel Liseberg Heden|h||179|Sten Sturegatan 1|411 39||1k0|2xx|o
+Spar Hotel Gårda|h|3|170|Norra Kustbanegatan 15|416 64||1md|320|o
+Quality Hotel Waterfront|h||151|Klippan 1|41451||1gx|2dh|o
+Arken Hotel & Art Garden Spa|h||149|Oljevägen 100|||1ij|1r8|o
+Home Hotel Mektagonen|h||149|Falkenbergsgatan 3|41285||1ed|33d|o
+Elite Plaza|h||127|Västra Hamngatan 3|||1kz|2ss|o
+First Hotel Kviberg|h||121|Krutvägen 2|||1u6|3ce|o
+Quality Hotel Winn|h||121||||1s0|2xr|o
+Apple Hotel|h||116|Torpavallsgatan 6|416 73||1qh|3cd|o
+Scandic No. 25|h||112||||1m9|2xw|o
+Hotel Lorensberg|h||110|Berzeliigatan 15|412 53||1j8|2yi|o
+Comfort Hotel City|h||102|Drottninggatan 63-65|411 07||1lb|2va|o
+Avalon Hotel|h||101||||1ko|2ua|o
+Hotel Bellora|h|4|97|Kungsportsavenyen 6|411 36||1jz|2vu|o
+Hotel Royal|h||76||||1lc|2ve|o
+Hotel Eggers|h||70|Drottningtorget 2,4|41103||1lt|2ve|o
+Hotel Flora|h||65||||1kc|2tk|o
+Hotel Pigalle|h||60||||1li|2v0|o
+Hotel Örgryte|h|3|59|Danska Vägen 70|41659||1m5|353|o
+Hotell Arena|h|3|58|Baldersgatan 4|41102||1m4|2z7|o
+Hotell Göta Avenyn|h||58|Lorensbergsgatan 8|41136||1jq|2wj|o
+Hotel Center|h|3|55|Stora Badhusgatan 28|411 21||1kj|2qx|o
+Hotel Poseidon|h||48|Storgatan 33|411 38||1jl|2ur|o
+Hotel Vasa|h||48|Viktoriagatan 6|411 25||1j9|2th|o
+Göteborgs Vandrarhem|ah||47|Mölndalsvägen 23|412 63||1gj|31k|o
+Best Western Tidbloms Hotel|h||42|Olskroksgatan 23|416 66||1oi|33c|o
+Hotell Barken Viking|h|3|36|Lilla Bommens Torg 10|411 04||1n4|2tj|o
+Hotell Onyxen|h||34|Sten Sturegatan 23|412 52||1jd|2z3|o
+Hotel Vanilla|h||32||||1kz|2tx|o
+Göteborgs Mini-Hotel|ah||30|Tredje Långgatan 31|413 27||1j3|2o2|o
+Hotell Kusten|h||28||||1ht|2g9|o
+Hotell Villan|h||28|Sjöportsgatan 2|41764||1jw|2fk|o
+Hostel Snoozemoore|ah||18||||1ou|2ou|o
+Ewa & Maude Hotel|h||16|Askimsgatan 10|41319||1ex|2ql|o
+Hotell Maria Eriksson|h||12||||1j5|2w1|o
+Annes Hus|h|||Hjulmakaregatan 35|412 61||1g2|304|o
+Aprikosen B&B|mh|||Muraregatan 5|41128||1hp|2so|o
+Backa|ah||||||1r5|2p7|o
+City Lägenhetshotell|h||||||1gn|31e|o
+Design Apartments|h||||||1l8|2vb|o
+Dorsia|h||||||1ku|2v9|o
+Eklinds Rum och Trädgård|mh|||Kopparslagaregatan 4|||1gb|2zy|o
+Good Morning+ Göteborg City|h|||Gullbergs Strandgata 15B|||1o2|2vl|o
+Gothenburg City B&B|mh||||||1ki|2tq|o
+Hotel Torslanda Studios|h||||||1m2|1e1|o
+Hotell & Vandrarhem 10|ah|||Göteborgsvägen 64|||1sh|3mq|o
+Hotell Allén|h|||Parkgatan 10|41138||1kl|2wl|o
+Jacy'z|h|||Drakegatan 10|||1l5|31a|o
+Kastanjebacken|mh|||Härlandavägen 27|||1p3|39u|o
+Kfum|ah||||||1n8|30w|o
+Kvibergs vandrarhem & stugby|ah||||||1tr|3ba|o
+La Mare Resort|h||||||1ph|2wh|o
+Le Mat B&B|h||||||1jl|2wq|o
+Linné Hostel|ah|||Vegagatan 22|41309||1hz|2os|o
+Linnéplatsens Hotell & Vandrarhem|ah|||Linnéplatsen 8|41310||1gz|2px|o
+Lisebergsbyn vandrarhem|ah||||||1kj|3bo|o
+Masthuggsterrassens Vandrarhem|ah|||Andra Långgatan 44|413 27||1j2|2n4|o
+SGS Veckobostäder|h||||||1g2|30w|o
+STF Vandrarhem|ah|||Stigbergsliden 10|414 63||1jc|2lr|o
+Scandic Go, Lilla Bommen 5|h|||Lilla Bommen 5|||1mz|2u6|o
+Slottsskogens Vandrahem & Hotell|ah|||Vegagatan 21|41311||1hh|2on|o
+Spoton|ah||||||1h2|30z|o
+Torpet Mon|mh||||||1jp|3d1|o
+Torslanda Hotel Apartment|h||||||1ng|1ep|o
+WOW Apartments|mh|||Föreningsgatan 9|41127||1i0|2su|o
+Waterfront Cabins|h|||Kvillepiren 12|417 79||1nt|2qg|o
+Appartement touristique (nom non renseigné)|ap|||Lagmansgatan 17F|41653||1nm|3aw|mo

@@ -1,0 +1,27 @@
+@se_solvesborg|55.9|14.4|se|Sölvesborg
+Stadshotellet|h||13|Järnvägsgatan 8|294 34||15v|1ed|o
+B&B Villa Orion|mh|||Överlyckevägen|294 31||175|1gd|o
+Barnakälla|ah||||||1rs|w6|o
+Bokeslätts B&B och Stugor|mh|||Sandviksvägen 14-9|294 91||18q|1ad|o
+Hotell Edgar|h|||Ungersgatan 149|294 34||15v|1dx|o
+Hotell Hanöhus - semesterlägenheter|ap|||Hanöhusvägen 8-10|294 72||vo|2cn|o
+Hotell Humbla|h|||Bredgatan|294 34||15g|1du|o
+Hus med 4 bäddar i Siretorp|mh|||Sandviksvägen 99-16|294 91||111|1nv|o
+Hälleviks Havsbad|h|||Semestervägen 8|294 72||vu|2dl|o
+Inseglets vandrarhem|ah|||Hamnplan 5|294 95||t5|2lx|o
+Lilla Gården Bed & Breakfast|mh|||Markasträtet 8|294 94||102|2j7|o
+Mjällbyhus Pensionat och Stugby|mh|||Hälleviksvägen 8|294 71||12f|24c|o
+Vandrarhemmet Hanö|ah|||Fyrvägen 84|294 07||uv|3e9|o
+Vita Huset B&B SÖLVESBORG Aktiebolag|mh|||Järnvägsgatan 4|294 34||16n|1d7|o
+Ängabackens B&B|mh|||Örlyckevägen 15|294 93||221|1si|o
+B&B Gästhus La Casa|ch|||Listervägen|294 71||13a|27x|mo
+Brygghusets stuga - Krokås|ap|||Mjällbyåsavägen 59|294 94||15l|2oh|mo
+Börjessongården Stugby|ch|||Äskemovägen 26|294 93||2hh|1v9|mo
+Chalet (nom non renseigné)|ch|||Hägervägen 6425|||t8|1vc|mo
+Fyrvaktaren Hanö|ch|||Fyrvägen 20|294 07||vi|3g0|mo
+Maison d'hôtes (nom non renseigné)|mh||||||165|1er|mo
+Ryssbergsstugan|ch||||||1eh|1gc|mo
+Stuga i Gammalstorp - Bortalaget|ap|||Ringaslättsvägen 95-11|294 92||1ku|1m7|mo
+Stuga med 6 bäddar - Norje|ap|||Norjevägen 30|294 76||1p0|23d|mo
+Sölve Rums- och Gäststugor|ch|||Hälleviksvägen 43|294 92||19e|1rd|mo
+Sölvesborgs Golfklubb - stugor|ap|||Ljunganabbevägen 149|294 92||141|1jr|mo

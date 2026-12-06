@@ -1,0 +1,5 @@
+@se_mollosund|57.9|11.3|se|Mollösund
+Emmas Kök & Boende|ah||||||1ca|1b1|o
+Kvarnstugan|mh|||Kvarnvägen 11|47470||1bj|1db|o
+Mollösunds Hotell & Wärdshus|h|||Kyrkvägen 9|47470||1c7|1bs|o
+Prästgårdens Pensionat|h|||Kyrkvägen 1|47470||1c9|1d8|o

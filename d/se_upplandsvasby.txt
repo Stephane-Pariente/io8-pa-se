@@ -1,0 +1,5 @@
+@se_upplandsvasby|59.3|17.7|se|Upplands Väsby
+Scandic Hotel|h||156|Hotellvägen 1|||1ny|1pt|o
+First Hotel Stockholm North|h||152||||1ld|1pw|o
+Scandic Infra City|h||||||1jg|1rk|o
+stuguthyrning|ch||||||1kp|vd|mo

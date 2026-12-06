@@ -1,0 +1,19 @@
+@se_orsa|60.9|14.3|se|Orsa
+Vandrarhem|ah||16||||2e5|1ul|o
+Bäcka Herrgård|h||||||1sc|1uk|o
+Fredshammar Vandrarhem|ah||||||281|3my|o
+Fryksås Hotell & Gestgiveri|h||||||29g|1s7|o
+Hotell Strandvillan|h|||Älvgatan 6|79430||1px|2gn|o
+Kungshaga|h|||Lindängsvägen 11|79492||1hq|2i9|o
+Orsa Stadshotell|h|||Järnvägsgatan 4|||1on|2h4|o
+Orsa Station Bed & Breakfast|ah||||||1ou|2h5|o
+Orsa Vandrarhem|ah|||Gillevägen 3|79433||1n5|2ml|o
+Trunna Vandrarhem|ah||||||1mt|2jm|o
+Brudtallen|ch|||Fryksås 183|||29r|1rn|mo
+Chalet (nom non renseigné)|ch||||||1o5|1i8|mo
+Chalet (nom non renseigné)|ch||||||1q8|29n|mo
+Chalet (nom non renseigné)|ch||||||1py|2ap|mo
+Ripan|ch||||||1q7|2a4|mo
+Skatan|ch||||||1q8|29r|mo
+Tranan|ch||||||1q7|2a0|mo
+Villa Lowar - Lowargården|ch|||Våmhusvägen 43|79490||1u5|2ac|mo

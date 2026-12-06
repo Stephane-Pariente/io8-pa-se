@@ -1,0 +1,15 @@
+@se_mora|60.8|14.4|se|Mora
+Best Western Mora Hotell & Spa|h||140|Strandgatan 12|79230||1l4|13c|o
+HEIM Hotell|h||9|Kyrkogatan 33|79230||1kc|120|o
+Fridhemsgatan Hotel|h|||Fridhemsgatan 15|79230||1ka|11f|o
+Hotel Bishop Arms Mora|h|||Moragatan 6|792 30||1kz|12z|o
+Hotell Kung Gösta|h||||||1mj|18v|o
+Hotell Mora Parken|h||||||1me|yx|o
+Kristinebergs Bed & Breakfast|h|||Treffenbergsgatan 2|792 32||1md|17r|o
+Mora Vandrarhem & Gästhem|ah|||Bärsgardsvägen 5|79291||1ak|11w|o
+Moraklockan|mh||||||1i5|1z8|o
+Moraklockan Motell|mo||||||1ic|1zf|o
+Målkullorna Hostel|ah|||Björnramsgatan 2|79232||1lr|14h|o
+Saxvikens vandrarhem|mh|||Eldsläckarevägen 7|79236||1ji|12o|o
+Auberge de jeunesse (nom non renseigné)|ah|||Åmåsängsvägen 100|792 34||1e9|1a8|mo
+Vålbäckens stugby|ch||||||1f4|1qi|mo

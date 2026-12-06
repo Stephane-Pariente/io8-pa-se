@@ -1,0 +1,17 @@
+@se_bolso|56.7|13.4|se|Bolsö
+Bed & Breakfast Strandhem|ah||||||193|1n4|o
+Best Western BW Hotel Ljungby|mo|4||Ringvågen 1|||vi|3wi|o
+Bolmem Bed|ah||||||v1|2ap|o
+Hotel Garvaren|h||||||10o|444|o
+Hotel Terraza|h|4|||||112|45z|o
+Hotell Linnéa|h||||||11d|451|o
+Hägern Bed and Nature Rum & Camping|mh||||||2dg|2gq|o
+Vandrarhem Ljungby|ah||||||13p|49e|o
+Chalet (nom non renseigné)|ch||||||ur|1lg|mo
+Chalet (nom non renseigné)|ch||||||v0|1m4|mo
+Chalet (nom non renseigné)|ch||||||uw|1mu|mo
+Chalet (nom non renseigné)|ch||||||uj|1mh|mo
+Chalet (nom non renseigné)|ch||||||u7|1lr|mo
+Chalet (nom non renseigné)|ch||||||v1|1nn|mo
+Chalet (nom non renseigné)|ch||||||u6|1is|mo
+pinewood Lodge|ch|||1|34193||1kd|2hj|mo

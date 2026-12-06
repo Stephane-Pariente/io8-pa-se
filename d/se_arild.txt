@@ -1,0 +1,11 @@
+@se_arild|56.1|12.3|se|Arild
+Grand Hôtel Mölle|h||||||1fk|1hm|o
+Hotel Kullaberg|h||||||1er|1i2|o
+Kullagårdens Wärdshus|h||||||1ja|1az|o
+Pensionat Krukan|h||||||1eq|1jl|o
+Pensionat Strandgården|h|||Norra Strandvägen 52|||1fk|1h9|o
+Rusthållargården|h|||Stora Vägen 26|263 73||1ch|23c|o
+Skogvaktaregården|ah||||||2kx|21q|o
+Chalet (nom non renseigné)|ch|||Lilla vägen 58|||1a4|24i|mo
+Fyrplatsen|ch||||||2p2|1wc|mo
+SCA Personalstiftelserna|ch||||||1fe|1k2|mo

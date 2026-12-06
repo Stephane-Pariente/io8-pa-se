@@ -1,0 +1,11 @@
+@se_mariestad|58.5|13.6|se|Mariestad
+Hotel Wictoria|h|3|14|Drottninggatan 7|54234||1l9|1r1|o
+Hotel Wi|h||||||1l9|1r2|o
+Rattugglan|h||||||1hl|201|o
+Rumsuthyrning Finska föreningen|ah||||||1ne|1pb|o
+STF Vandrarhem Mariestad|ah||||||1ml|1p7|o
+STF vandrarhem Lugnåsberget|ah||||||w1|vg|o
+Stadshotellet|h||||||1m6|1qb|o
+Vänerport|h||||||1my|1p5|o
+Waterside Mariestad|ah||||||1m2|1nv|o
+Hôtel (nom non renseigné)|h||||||1me|1r6|mo

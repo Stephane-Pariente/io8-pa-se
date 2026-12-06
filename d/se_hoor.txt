@@ -1,0 +1,16 @@
+@se_hoor|55.7|13.2|se|Höör
+Elisefarm|h||||||zn|2pl|o
+Hörby Ringsjöstrand|h|3|||||15y|2zq|o
+Jularps Gård|h|||Jularps Gård|24393||1zb|2nt|o
+Lilla Råkeholm|mh||||||1z0|140|o
+Nyrups Naturhotell|h||||||244|25g|o
+Ringsjö Krog & Wärdshus|h|||Gamla Bo Stenlycke 201|||1ak|2aw|o
+STF Vandrarhem Höör/Frostavallen|ah|||360|24393||23d|2gd|o
+Stiftsgården Åkersberg|h||||||1ub|2ly|o
+Villa Grandilen Bed & Breakfast|mh|||Fulltoftavägen|||1ki|32q|o
+Auberge de jeunesse (nom non renseigné)|ah||||||200|2l2|mo
+Barncancerfondens Fritidsby|ch||||||2bc|36m|mo
+Creek Cabin|ch|||Höörsvägen 19|24392||2fm|2eu|mo
+Grona Huset|ch|||Ullstorp|243 93||24g|2p5|mo
+Maison d'hôtes (nom non renseigné)|mh|||Nils Johans väg 3|||1b0|285|mo
+Roda Huset|ch|||Ullstorp|243 93||24j|2p8|mo

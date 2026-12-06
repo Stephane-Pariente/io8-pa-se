@@ -1,0 +1,9 @@
+@se_vaxholm|59.2|18.1|se|Vaxholm
+Grinda Wärdshus|h||||||1nc|3jg|o
+Kastellets Bed & Breakfast|ah||||||1km|1zt|o
+Ljungbergsgården|ah||||||1ac|2d2|o
+STF Bogesunds Vandrarhem|ah||||||1i3|1g6|o
+Skeviks gård|h|3|||||15d|25p|o
+Vaxholm Bed&Breakfast|mh|||Drottninggatan 7|||1k7|1vf|o
+Väsby Gård|h||||||2cs|3mn|o
+Waxholms Hotell|h|||Hamngatan 2|||1k6|1yt|o

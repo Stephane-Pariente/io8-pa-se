@@ -1,0 +1,26 @@
+@se_helsingborg|55.9|12.5|se|Helsingborg
+Clarion Hotel Sea U|h||250|Kungsgatan 1|252 21||14l|1gp|o
+Radisson Blu Metropol Hotel|h||205||||133|1jl|o
+The Vault Hotel|h||56|Stortorget 20|252 23||14v|1ih|o
+Comfort Hotel Nouveau|h|||Gasverksgatan 11|||137|1jg|o
+Dream Luxury Hostel|ah||||||138|1j4|o
+Elite Hotel Marina Plaza|h|||Kungstorget 6|||143|1hi|o
+Elite Hotel Mollberg|h||||||14t|1id|o
+Fleninge Classic Motel|mo||||||1m3|29e|o
+Good morning hotels|h|||Gustav Adolfs gata 45|252 27||11v|1n0|o
+Helsingborgs Vandrarhem Centrum|ah||||||12w|1kj|o
+Home Hotel Grand Helsingborg|h|||Stortorget 8-12|||14p|1i2|o
+Hotel Stadsparken|h|4||Bruksgatan 40|252 24||13u|1iv|o
+Hotel Tornet|h|3||Bergaliden 21|252 23||15n|1jl|o
+Hotell H5|h|||Lilla Strandgatan|||14k|1i7|o
+Hotell Linnéa|h|4|||||140|1ii|o
+KFUM Nyckelbo Vandrarhem|ah|||Scoutstigen 4|252 84||1hf|15q|o
+Maria Inn|h||||||xp|1oo|o
+Miatorps Vandrarhem|ah||||||xw|1og|o
+Scandic Helsingborg Nord|h|||Florettgatan 41|254 67||1df|1rp|o
+Scandic Oceanhamnen|h|||Bröderna Pihls gränd 2|252 36||13j|1gt|o
+Staykvick Boutique Hostel|ah||||||14q|1gs|o
+V Hotel|h||||||15c|1hq|o
+Villa Thalassa|h||||||1bd|1cs|o
+Chalet (nom non renseigné)|ch||||||sw|1rj|mo
+Övernattningslägenhet|ap|||Herrgårdsvägen 67|252 84||1it|15d|mo

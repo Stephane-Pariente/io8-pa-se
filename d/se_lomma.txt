@@ -1,0 +1,4 @@
+@se_lomma|55.5|12.9|se|Lomma
+Brohuspark Bed & Breakfast|mh|||Brohusvägen 7|23440||1dp|1b0|o
+Gröna Fruns Bed & Breakfast|mh||||||1lq|11y|o
+Vragerup Bed and Breakfast|mh||||||1f5|1o7|o

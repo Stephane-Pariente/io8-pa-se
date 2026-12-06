@@ -1,0 +1,12 @@
+@se_kalmar|56.5|16.2|se|Kalmar
+Calmar Stadshotell|h||132|Stortorget 14|392 32||19m|1ab|o
+Slottshotellet|h||45|Slottsvägen 7|39233||18u|16w|o
+Best Western Hotell Kalmarsund|h||||||19n|18o|o
+First Hotel Witt|h||||||19h|1ag|o
+Frimurarehotellet|h||||||194|18n|o
+Home Hotel Tapto|h||||||18s|1a7|o
+Hotell Hilda|h|||Esplanaden|39234||1a2|175|o
+Rasta Kalmar|mo|||Ölandsleden 7|||1f0|y1|o
+Rockneby Bed & Breakfast|mh||||||2a7|18h|o
+Scandic Kalmar Väst|h|||Dragonvägen 7|392 39||1c0|xc|o
+Svanen|h|||Rappegatan 1|||1by|1am|o

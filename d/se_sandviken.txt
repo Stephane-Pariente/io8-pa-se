@@ -1,0 +1,15 @@
+@se_sandviken|60.4|16.6|se|Sandviken
+11 Rum & Kök|ah|||Odengatan 30|81132||1pv|1dw|o
+Best Western Hedåsen|h|||Årsundavägen 100|811 61||1h5|1aj|o
+Bruksgården|h|||Stensmovägen 6|81134||1op|1g4|o
+Home Hotel Smedjan|h|||Smedsgatan 19|81139||1pf|1db|o
+Hotell Lindängen|h|||Barrsätragatan 54|811 36||1og|19g|o
+Högbo Brukshotell|h|||Hans Hiertas väg 5|81192||23p|1n0|o
+Högbo Hotell Skommarsgården|h|||Jutbacksvägen 14|81192||22f|1k2|o
+Högbo Vandrarhem|ah|||Högbovägen 219|81192||22q|1li|o
+Lägenhetshotell|ap|||Dragarbacken 5|811 36||1o6|199|o
+Nordicbo|h|||Hamngatan 37|81161||1l0|1by|o
+Norrgården|ah|||Linggatan 11|81132||1qh|1df|o
+Sandvikens Företagsboende|h|||Sanderängsgatan 5|81134||1px|1gd|o
+Slätterne Gård B&B|mh|||Kvarnströmsvägen 18|811 92||1yz|1fb|o
+Chalet (nom non renseigné)|ch||1||||1z0|1ez|mo

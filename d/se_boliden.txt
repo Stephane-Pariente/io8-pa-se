@@ -1,0 +1,3 @@
+@se_boliden|64.7|20.2|se|Boliden
+Boliden Brukshotell|h|||Kullen 14|93632||19r|1hl|o
+Hotell Annexet|h|||Kullen 16|93632||19k|1hn|o

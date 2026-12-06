@@ -1,0 +1,9 @@
+@se_sigtuna|59.5|17.5|se|Sigtuna
+STF Sigtuna Hostel|ah||38|Manfred Björkquists allé 20|19322||wb|1j1|o
+32 rum & kök|h||||||vq|1n7|o
+Fågelsången|mh||||||wp|1ou|o
+Hotell Anstalten|h||||||15z|1p4|o
+Hotell Kristina|h||||||wx|1r4|o
+Sigtuna Stadshotell|h|||Stora Nygatan 3|193 30||vv|1p1|o
+Sigtunastiftelsen|h||||||w6|1mb|o
+Stora Brännbo konferenscenter|h|||Stora Brännbovägen 2-6|||x6|1mu|o

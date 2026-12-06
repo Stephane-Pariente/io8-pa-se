@@ -1,0 +1,26 @@
+@se_lulea|65.4|21.7|se|Luleå
+Citysleep Hostel|ah|||Skeppsbrogatan 18|972 32||1f9|3g6|o
+Clarion Hotel Sense|h|||Skeppsbrogatan 34|972 32||1fe|3hn|o
+Comfort Hotel Arctic|h|||Sandviksgatan 82|97234||1eu|3kt|o
+Elite Stadshotellet|h|4||Storgatan 15|972 32||1f1|3fv|o
+Forenom Apartments Luleå Västra Stranden|h|||Residensgatan 11|||1e8|3dg|o
+Gammelstads Gästhem|ah|||Gamla Bodenvägen 11|||1wt|2hf|o
+Hotell Amber|h|||Stationsgatan 67|97234||1f2|3kc|o
+Hotell Savoy|h|||Storgatan 59|972 31||1fe|3j7|o
+Luleå Bed & breakfast|ah|||Tullgatan 16|97238||1eq|3et|o
+Naran Hotell|h|||Hermelinsgatan 10|972 34||1f2|3jz|o
+Park Hotell|h|||Kungsgatan 10|97234||1ev|3ja|o
+Pine Bay Lodge|h|3|||||2o6|43t|o
+Quality Hotel|h|||Storgatan 17|||1f2|3g7|o
+Scandic Luleå|h|||Banvägen 3|97346||1kl|3c5|o
+Örnvik Hotell & Konferens|h|||Örnviksvägen 87|97594||1hq|2kl|o
+Altappen|ch||||||13k|4uq|mo
+Chalet (nom non renseigné)|ch||||||1ie|2wo|mo
+Chalet (nom non renseigné)|ch||||||1ik|2xm|mo
+Chalet (nom non renseigné)|ch||||||24y|53v|mo
+Inrefäbodarna|ch||||||1am|1ts|mo
+Kvarnvallens Fäbod|ch||||||1bj|1fs|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1g7|437|mo
+Mittivallens Fäbod|ch||||||1dv|1b9|mo
+Skärets fäbodar|ch||||||1ff|13i|mo
+Stugan Hertsölandet|ch||||||18q|4tv|mo

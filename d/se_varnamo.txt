@@ -1,0 +1,10 @@
+@se_varnamo|57.0|13.7|se|Värnamo
+Scandic Värnamo|h||121|Storgatsbacken 20 E|331 30||1fc|2mn|o
+Hotel Vidöstern|h||114|1|331 34||19l|2vt|o
+Best Western|h|3|70|Storgatan 28|33130||1f5|2nc|o
+Rasta|h|3|35|Bredastensvägen 3|331 44||18o|2wo|o
+Hotell Apladalen|mh||18|Växjövägen 5B|331 32||1er|2q6|o
+Smedtorps B&B|mh||9||||1eu|2kx|o
+Bäckaskogs bed & breakfast|ah||||||1ke|2w2|o
+Lövö|ah||||||20u|1do|o
+Värnamo Folkhögskolas vandrarhem|ah||||||1gu|2jq|o

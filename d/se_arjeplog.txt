@@ -1,0 +1,8 @@
+@se_arjeplog|65.9|17.7|se|Arjeplog
+Hornavan|h||||||178|1gc|o
+Hotell Silverhatten|h||||||12c|183|o
+Pensionat Fjellström|mh||||||169|1h5|o
+Silver Lodge|h||||||1oh|1rl|o
+Silverhatten|h|3|||||12c|181|o
+Simloc Hotell|h||||||168|1gz|o
+Vandrarhem Arjeplog|ah|||Lugnetvägen 4|||15w|1hg|o

@@ -1,0 +1,4 @@
+@se_charlottenberg|59.6|12.1|se|Charlottenberg
+Hotell Charlottenberg|h|4|150|Charlottebergsvägen 4|||26e|1g3|o
+Järnvägshotell|mh||||||26u|1j7|o
+Ånnebol B & B|mh||||||1d3|1hz|o

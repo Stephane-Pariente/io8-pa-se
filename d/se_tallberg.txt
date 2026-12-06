@@ -1,0 +1,11 @@
+@se_tallberg|60.7|14.8|se|Tällberg
+Dalecarlia Hotel & Spa|h|4|||||x0|1ge|o
+First Hotel Klockargården|h||||||yy|1hu|o
+First Hotel Tällberg|h||||||yr|1ju|o
+Green Hotel|h|||Ovabacksgattu 17|79370||xi|1ik|o
+Klockargården Hotell|h|||Siljansvägen 456|793 70||yr|1hm|o
+Sjugare B&B|mh|||Bergsängs backar 30|||sq|216|o
+Tällbergsgården|h|||Holgattu 1|793 70||yc|1i1|o
+Villa Klockarbo|mh||||||yo|1hf|o
+Villa Långbers|h|||Vår Herres gattu 28|||x9|1lc|o
+Åkerblads Hotell|h|||Sjögattu 2|||z5|1he|o

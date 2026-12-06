@@ -1,0 +1,4 @@
+@se_kittelfjall|65.1|15.3|se|kittelfjall
+Hotell Granen Kittelfjäll|h|||Vitterstigen 1|92395||167|219|o
+Hotell Kittelfjäll|h||||||15t|1g5|o
+STF - Kittelfjäll Värdhus - Vandrarhem|mh||||||15v|1ix|o

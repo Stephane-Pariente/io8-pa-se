@@ -1,0 +1,5 @@
+@se_osby|56.2|13.8|se|Osby
+Malmö Stads villa|mh||||||1fq|1sc|o
+Stora Hotellet Osby|h|||Västra Järnvägsgatan 17|28331||1e2|1hr|o
+Chalet (nom non renseigné)|ch||||||1a3|1jr|mo
+Hôtel (nom non renseigné)|h|||Västra Järnvägsgatan 17|||1e3|1hp|mo

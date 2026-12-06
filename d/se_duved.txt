@@ -1,0 +1,17 @@
+@se_duved|63.0|11.9|se|Duved
+Millestgården|h||22|Karolinervägen 187|837 71||311|7in|o
+Blåhammarens Fjällstation|ah||||||1fj|246|o
+Enaforsholm Fjällgård|h|||Enaforsholm 289|837 71||272|3by|o
+Fjällportens pensionat|h|||Karolinervägen 37|83015||31j|7z0|o
+Hotell Duvedsgården|h||||||30i|7uk|o
+Renen|h||||||312|7ui|o
+STF Storulvåns Fjällstation|ah||||||1b0|3kc|o
+Storliens Bed & Breakfast|h||||||2g5|1iy|o
+Storliens Fjällgård|ah|||Vackerlidsvägen 7-9|||27q|1p3|o
+Storliens Högfjällshotell|h||||||2fs|1lg|o
+Storvallens Fjällstugor|ah||||||27j|1ny|o
+Backs Semesterby|ch||2|7|||31x|7g4|mo
+Chalet (nom non renseigné)|ch||||||3sa|7co|mo
+Chalet (nom non renseigné)|ch|||Östra Hamrebacken 12C|||32b|7uw|mo
+Handöl Pensionat & Stugby|ch|||Handöl 555|830 15||1zw|47m|mo
+Offsjökojan|ch||||||28b|8c2|mo

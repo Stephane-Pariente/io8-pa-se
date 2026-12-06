@@ -1,0 +1,7 @@
+@se_arlandastad|59.5|17.7|se|Arlandastad
+Aiden by Best Western Stockholm Arlanda Airport|h|||Lindberghs gata 10|||v1|1gd|o
+Arlanda Hotellby|h|3||Bristagatan 22|195 60||xm|1c6|o
+First Hotel Arlanda-Airport|h|||Pionjärvägen 81|||up|1i8|o
+Park Inn|h||||||x1|1ch|o
+Quality Hotel Arlanda XPO|h|||Cederströms slinga|||tx|1j4|o
+Stockholm Hotel Apartments Arlanda XPO|ap||||||ty|1iq|o

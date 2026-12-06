@@ -1,0 +1,5 @@
+@se_sveg|61.9|14.2|se|Sveg
+Hotell Härjedalen|h||||||11e|1b3|o
+Lilla Hotellet|h||||||11i|19n|o
+Mysoxen|h|||Fjällvägen 12|84232||10t|17o|o
+Chalet (nom non renseigné)|ch||||||10l|199|mo

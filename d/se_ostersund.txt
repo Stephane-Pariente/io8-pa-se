@@ -1,0 +1,44 @@
+@se_ostersund|63.0|14.2|se|Östersund
+Quality Hotel Frösö Park|h|4|139||||1he|27p|o
+Clarion Hotel Grand|h|||Prästgatan 16|||1dz|3d7|o
+Gamla Teatern|h||||||1cm|3ee|o
+Hotel Emma|h||||||1di|3df|o
+Hotel Zäta|h||||||1dc|3dc|o
+Hotell Jemtlandia|h|||Storgatan 64|83133||1bu|3d4|o
+Hotell Jämteborg|h||||||1ce|3d0|o
+Hotell Stortorget|h|||Prästgatan 17|||1dy|3db|o
+Hotell ett|h|||Kärfältets centrum|83138||1d3|3n9|o
+Hotell Östersund|h|||Kyrkgata 70|||1cn|3dv|o
+Jamtli Vandrarhem|ah|||Museiplan|||1g0|3cw|o
+Nya Pensionatet|mh||||||1bt|3dn|o
+Pensionat Björnen|mh||||||1bv|3d4|o
+Pensionat Svea|mh||||||1ci|3d4|o
+STF Östersund Ledkrysset Vandrarhem|ah|||Biblioteksgatan 25|83141||1di|3ft|o
+Scandic Syd|h|||Krondikesvägen 97 B|83146||188|3n8|o
+Sure Hotel Älgen|h||||||1bz|3d7|o
+Verkö Slott|h||||||19s|vo|o
+Wilhelmsberg, kurs- och lägergård|ah||||||13q|15b|o
+Östbergsgården|h||||||1d0|34k|o
+Arctura Lodge & Konferens|ap||20|ÖSK-vägen 10|83143||1gq|3kj|mo
+1|ch||||||33j|611|mo
+2|ch||||||33k|611|mo
+3|ch||||||33l|611|mo
+4|ch||||||33m|60z|mo
+5|ch||||||33m|60x|mo
+501|ch||||||1bi|2lv|mo
+502|ch||||||1bi|2lv|mo
+503|ch||||||1bh|2lv|mo
+504|ch||||||1bh|2lv|mo
+505|ch||||||1bg|2lv|mo
+506|ch||||||1bf|2lq|mo
+507|ch||||||1be|2lp|mo
+508|ch||||||1be|2lp|mo
+510|ch||||||1bd|2lr|mo
+6|ch||||||33l|60u|mo
+7|ch||||||33m|612|mo
+8|ch||||||33n|612|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Midgårdsgatan 10|83145||190|3j1|mo
+Chalet (nom non renseigné)|ch||||||1bk|2ks|mo
+Chalet (nom non renseigné)|ch||||||2gu|55j|mo
+Chalet (nom non renseigné)|ch||||||2gg|561|mo
+Chalet (nom non renseigné)|ch||||||1b0|2m1|mo

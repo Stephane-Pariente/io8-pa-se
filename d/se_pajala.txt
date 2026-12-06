@@ -1,0 +1,6 @@
+@se_pajala|67.1|23.2|se|Pajala
+Lapland River Hotel|h|||Soukolovägen 2|984 32||v3|19u|o
+Smedjan|h|||Fridhemsvägen 1B|984 31||u6|1bt|o
+Chalet (nom non renseigné)|ch||||||sq|1lm|mo
+Chalet (nom non renseigné)|ch||||||t4|1lm|mo
+Chalet (nom non renseigné)|ch||||||si|1mj|mo

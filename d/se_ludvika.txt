@@ -1,0 +1,8 @@
+@se_ludvika|59.8|15.0|se|Ludvika
+River Lodge Sweden|ah||4|Nyforsgården 32|77190||1fk|27o|o
+Backgården|h||||||2mz|1ds|o
+Brunnsvik Hotell & Konferens|h|||Brunnsvik Grangärdevägen 79|771 92||33w|103|o
+Grand Hotel Elektra|h|||Eriksgatan 6|771 31||2pi|1fu|o
+Räfsnäsgården|ah||||||2cb|1ob|o
+Stadshotellet|h|2|||||2p9|1fr|o
+X Hotell|h|1||Engelbrektsgatan 9|771 30||2oy|1ft|o

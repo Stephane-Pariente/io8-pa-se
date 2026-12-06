@@ -1,0 +1,4 @@
+@se_anderstorp|57.1|13.5|se|Anderstorp
+Hotel Big Bengt|h||||||194|2j8|o
+Hotell Åsen|h|||Storgatan 20|334 32||1ev|11n|o
+Chalet (nom non renseigné)|ch||||||19n|20b|mo

@@ -1,0 +1,19 @@
+@se_borlange|60.2|15.0|se|Borlänge
+Best Western Gustaf Wasa Hotell|h||100|Tunagatan 1|784 34||26c|3b5|o
+Borlänge Vandrarhem|ah||||||291|33v|o
+Disponenten|mo|||31|78196||tn|2vu|o
+Elite Hotel Brage|h|||Stationsgatan 1-3|784 33||27f|3bx|o
+Gylle hotell|h|||Gyllehemsvägen 22|784 37||240|3jm|o
+Haga Vandrarhem|ah||||||28i|36i|o
+Hotel Borlänge|h|||Vattugatan 11|784 33||27h|3dd|o
+House of Blues Hotel|h|||Borganäsvägen 28|784 33||27c|3cc|o
+Otsgården|mh||||||1um|3jg|o
+Quality Hotel Galaxen|h||||||280|3bl|o
+Romme Alpin Ski Lodge|h|||Koppslahyttan 111|781 98||1hd|2ya|o
+Scandic Borlänge|h|||Stationsgatan 21-23|784 35||270|3cw|o
+Auberge de jeunesse (nom non renseigné)|ah||||||2jm|2ft|mo
+Chalet (nom non renseigné)|ch||||||1b2|36k|mo
+Chalet (nom non renseigné)|ch||||||1bj|37n|mo
+Hôtel (nom non renseigné)|h||||||1hh|2ya|mo
+Stuga Troll|ch||||78199||tb|1ic|mo
+Villa Paradiset|ch|||Näverstigen 7|784 50||27z|2zk|mo

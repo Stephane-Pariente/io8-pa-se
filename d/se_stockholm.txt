@@ -1,0 +1,163 @@
+@se_stockholm|59.1|17.7|se|Stockholm
+Clarion Hotel Stockholm|h||532||||1ll|2w5|o
+Radisson Blu Royal Viking|h||459||||1sa|2rg|o
+Hilton Stockholm Slussen|h|4|289||||1p9|2uk|o
+Motel L - Hammarby Sjöstad|h||226|Hammarby Allé 41|120 30||1kc|2zp|o
+Good Morning+ Hägersten|h|3|206|Västertorpsvägen 131|129 44||1gp|1yj|o
+Central Hotel|h||110||||1sq|2rc|o
+Story Hotel Riddargatan|h|4|83||||1t7|2w8|o
+Hotel Riddargatan - ProfilHotels|h||78||||1t4|2wm|o
+Guldgränd|h||37||||1p7|2um|o
+Apartments by Ligula|h||34|Hammarby Allé 47|120 30||1ke|2zv|o
+LogInn19|h||30|Söder Mälarstrand|11825||1pi|2r3|o
+Stockholm Classic Hotell|h||20||||1op|2oo|o
+&hotel|h|3|||||1tn|2t4|o
+Acco Hostel Stockholm|ah||||||1oa|2o5|o
+Aiden by Best Western Stockholm City|h||||||1tl|2jb|o
+Akalla Apartments Hotell|h||||||2g8|1or|o
+Amaranten|h||||||1s9|2nw|o
+Anglais|h||||||1tv|2vk|o
+Anno 1647|h||||||1ow|2v7|o
+Arcadia|h||||||1x2|2t5|o
+At Six|h||||||1sa|2ty|o
+Backstage Hotel|h||||||1qh|32a|o
+Bank|h||||||1sa|2w2|o
+Bema|h||||||1u0|2q6|o
+Berns|h||||||1sj|2vq|o
+Birger Jarl|h||||||1vb|2so|o
+Birka Hotel|ah||||||1tv|2t2|o
+Biz Apartment Hammarby Sjostad|h||||||1k2|32q|o
+BizApartment Gärdet|h|||Sandhamnsgatan 67|115 28||1v3|36k|o
+Blique by Nobis|h||||||1wc|2ld|o
+Castanea Old Town Hostel|ah||||||1qf|2vj|o
+Castle House Inn|h||||||1qj|2w1|o
+City Backpackers|ah||||||1tj|2qp|o
+City Hostel|ah||||||1sn|2nt|o
+City Lodge|ah||||||1sr|2rr|o
+Citybox Stockholm|h||||||1oy|2vx|o
+Clarion Hotel Sign|h||||||1t7|2q5|o
+Clas på hörnet|h||||||1wh|2sb|o
+Comfort Hotel Xpress Stockholm Central|h||||||1sr|2qi|o
+Crafoord Place Hostel|ah|||Hälsobrunnsgatan 10|113 61||1tx|2o6|o
+Crystal Plaza|h||||||1u6|2ue|o
+Crêperie & logi|h||||||1w2|2r1|o
+Den Röda Båten|h|||Söder Mälarstrandskajen 10|11820||1pi|2se|o
+Dockside|ah||||||1px|2w3|o
+Downtown Camper by Scandic|h||||||1s9|2tk|o
+Eden Park|h||||||1u8|2w6|o
+Eight Rooms|h||||||1ny|2yn|o
+Elite Hotel Adlon|h||||||1su|2r8|o
+Elite Palace Hotel|h||||||1wj|2me|o
+Elite Stockholm Plaza|h||||||1tz|2uq|o
+Ett Hem|h||||||1w6|2u6|o
+Fader Höks krog|mh|||24|||1lp|20i|o
+Frantz|h|||Peter Myndes Backe 5|||1oy|2v7|o
+Freys Hotel|h||||||1so|2rk|o
+Generator Stockholm|ah||||||1tj|2pf|o
+Good Morning|h||||||2f1|1s9|o
+Grand Hôtel|h||||||1rs|2wb|o
+Gröna boden|mh||||||1lm|206|o
+Gustaf af Klint|h|||Söder Mälarstrand|11825||1ph|2pl|o
+Gyllene Geten|h||||||1qk|2uu|o
+Hasselbacken|h|||Hazeliusbacken 20|115 21||1qk|32t|o
+Haymarket|h|4|||||1t7|2sf|o
+Hellstens glashus|h||||||1o6|2so|o
+Hellstens malmgård|h||||||1oh|2ob|o
+Hobo|h||||||1s6|2ty|o
+Home Hotel Tapto|h||||||1vo|2zc|o
+Home Hotel Wellington|h||||||1tc|2y8|o
+Hornsgatan|h||||||1oq|2rs|o
+Hostel Dalagatan|ah||||||1uo|2oj|o
+Hotel Bentleys|h||||||1u0|2rc|o
+Hotel C Stockholm|h||||||1sh|2r4|o
+Hotel Diplomat|h||||||1sg|2xp|o
+Hotel Esplanade|h||||||1si|2xm|o
+Hotel Fridhem|h||||||1t0|2ke|o
+Hotel Hellsten|h||||||1v3|2rx|o
+Hotel Point|h||||||1mk|2x6|o
+Hotel Ruth|h||||||1w5|2r4|o
+Hotel Sven Vintappare|h||||||1qg|2ug|o
+Hotel Söder|h||||||1ns|2ws|o
+Hotel Villa Dagmar|h||||||1tf|2wz|o
+Hotel Villa Dahlia|h||||||1uc|2qj|o
+Hotel with Urban Deli|h|4|||||1tt|2sr|o
+Hotell Gamla Stan|h||||||1qf|2w9|o
+Hôtel Reisen|h|5|||||1qm|2w5|o
+Hötorget Hotel|h||||||1tp|2s9|o
+Ibis Styles Stockholm Odenplan|h||||||1vc|2ob|o
+Karlaplan|h||||||1us|2zw|o
+Klubbensborg|ah||||||1ll|20g|o
+Kom Hotel|h|3|||||1uj|2sq|o
+Kung Carl|h|4|||||1to|2v6|o
+Kungsbron|h||||||1sh|2q2|o
+Kungsträdgården|h||||||1s8|2uq|o
+Lady Hamilton Hotel|h||||||1qp|2ul|o
+Lilla Rådmannen|h|3|||||1ug|2qi|o
+Lilla brunn|ah||||||1w3|2qt|o
+Lilla krogen|mh|||22|||1lo|20i|o
+Lord Nelson|h||||||1ql|2ui|o
+Lydmar|h||||||1rm|2wr|o
+Långholmen|h||||||1ph|2ie|o
+Marriott Courtyard|h||||||1sa|2ha|o
+Miss Clara|h||||||1u0|2sl|o
+Mornington|h||||||1u3|2xg|o
+Mosebacke|ah||||||1ob|2wg|o
+Mälardrottningen|h||||||1q7|2st|o
+Niro Apart Hotel|h||||||1sv|2ic|o
+Nobis|h||||||1sv|2vv|o
+Nofo Hotel|h||||||1nw|2x9|o
+Nomad City Hostel|ah||||||1s4|2os|o
+Nomad Gärdet|ah||||||1v7|36a|o
+Nomadcave|ah||||||1rp|2my|o
+Nordic Light Hotel|h||||||1sm|2r7|o
+Old Town Lodge|ah||||||1q6|2vq|o
+Pärlan|h||||||1t5|2yg|o
+Queen's Hotel|h||||||1ti|2rt|o
+RAMILTON Old Town Hostel|ah||||||1qd|2ue|o
+Reimersholme Hotel|h||||||1on|2ic|o
+Rex|h||||||1v1|2rv|o
+Rival|h||||||1om|2t2|o
+Rygerfjord|h|||Söder Mälarstrand|11825||1pi|2rs|o
+STF Stockholm Skeppsholmen Vandrarhem|ah||||||1qk|2xx|o
+STF Stockholm/Gärdet Vandrarhem|ah||||||1v1|36a|o
+Scandic Continental|h||||||1s6|2ru|o
+Scandic Gamla Stan|h|||Lilla Nygatan 25|11128||1pz|2us|o
+Scandic Go Upplandsgatan|h||||||1to|2qm|o
+Scandic Go, Sankt Eriksgatan 20|h||||||1s9|2jz|o
+Scandic Grand Central|h||||||1sx|2qs|o
+Scandic Klara|h||||||1sz|2so|o
+Scandic Malmen|h||||||1nm|2vt|o
+Scandic Norra Bantorget|h||||||1ts|2r1|o
+Scandic Park|h||||||1uy|2wb|o
+Scandic Södra Kajen|h||||||1x5|36v|o
+Scandic no.53|h||||||1t3|2rr|o
+Sheraton Hotel|h||||||1rl|2si|o
+Sjöfartshotellet|h||||||1or|2wh|o
+Skanstulls vandrarhem|ah||||||1lx|2xm|o
+Skeppsbron|h||||||1qa|2w7|o
+Skeppsholmen|h||||||1qf|2zo|o
+Sky Hotel Apartments|h||||||1t1|2fw|o
+Sofo Hotel|h||||||1lz|2xc|o
+Stallmästaregården|h||||||1xy|2ne|o
+Stay Xtra Hotel|h|2||Helsingforsgatan 27|16478||2eq|1ow|o
+Stockholm Hostel|ah||||||1tg|2jx|o
+Stockholm Inn|h||||||1tf|2rx|o
+Strand|h||||||1s5|2wq|o
+Svea Hostel|ah||||||1va|2re|o
+The Sparrow Hotel|h|4|||||1tt|2v7|o
+Thon Hotel Vasa|h||||||1s2|2rw|o
+Time Hotel|h||||||1ws|2p0|o
+Tre små rum|ah||||||1nt|2sx|o
+Unique Hotel|h||||||1tu|2q9|o
+Victory|h||||||1qc|2u7|o
+Villa Källhagen|h||||||1sq|369|o
+Wasa Park|h||||||1ud|2m7|o
+Waterfront Hotel|h||||||1rv|2qv|o
+Welcome Hotel|h||||||2cs|1ba|o
+Zinkensdamm|h||||||1no|2nq|o
+at 108 hotel|h||||||1vm|2r1|o
+Örlogshotellet|h||||||1rz|2wu|o
+Прлживания|ah||||||2dt|1sq|o
+Auberge de jeunesse (nom non renseigné)|ah||||||2dt|1sq|mo
+Chalet (nom non renseigné)|ch||||||1q1|329|mo
+Forenom Service Apartments|ap|||Johannesgatan 12|||1u4|2tp|mo

@@ -1,0 +1,13 @@
+@se_eskilstuna|59.0|16.3|se|Eskilstuna
+Comfort Hotel Eskilstuna|h|||Hamngatan 9|63219||2vb|1o3|o
+Elite Stadshotellet Eskilstuna|h|||Hamngatan 11|63220||2ve|1ny|o
+Home Hotel Bolinder Munktell|h||||||2wk|1mo|o
+Hotel Malmköping|h||||||12c|39c|o
+Hotell Plevnagården|h||||||128|3bv|o
+Hållsta Home|ah||||||299|16s|o
+Plaza Hotel|h||||||2v4|1ly|o
+Stenkvistaskolan|ah||||||2h3|1ys|o
+Strand Hotell|h||||||313|3tz|o
+Sundbyholms slott|h||||||3gc|2ht|o
+Tuna Park|h|||Västerleden 58|63346||2zm|19r|o
+Vilsta Sporthotell|ah||||||2po|1me|o

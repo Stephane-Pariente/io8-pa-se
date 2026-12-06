@@ -1,0 +1,25 @@
+@se_uto|58.8|18.0|se|Utö
+Utö Vandrarhem Skärgården|ah||21||||1ap|2io|o
+Stenhotellet|h||10||||1at|2jc|o
+Kvarnvillan|h||8||||1an|2i6|o
+Gula Villan|h||||||16v|26n|o
+Ornö skärgårdshotell|h||||||1tu|2w9|o
+Tullhuset|ah||||||19b|4db|o
+Utö Värdshus Hotell & Konferens|h|||Prästbacken 22|130 56||1ah|2jk|o
+hotellstugor|ch||||||1ax|2is|o
+Brantvarpet 1 sjöbod på Utö|ap||1||||17i|2k3|mo
+Brantvarpet 2 sjöbod på Utö|ap||1||||17h|2jm|mo
+Gäststugan Utö|ap||1||||16k|252|mo
+Janssons stuga på Utö|ap||1||||19m|2k0|mo
+Kroka stuga på Utö|ap||1||||1d3|2s5|mo
+Lilla Fågelsången på Utö|ap||1||||19y|2k6|mo
+Lilla Paradiset stuga på Utö|ap||1||||1a7|2il|mo
+Långgruvan stuga på Utö|ap||1||||1a8|2k1|mo
+Mont Blanc lägenhet på Utö|ap||1||||1b3|2k8|mo
+Ryssfängelset 3 lägenhet på Utö|ap||1||||19t|2jm|mo
+Smedjebacken stuga på Utö|ap||1||||1al|2ih|mo
+Affärshuset|ap||||||1b0|2hd|mo
+Chalet (nom non renseigné)|ch||||||1t5|2vm|mo
+Rånö gård gäststuga|ch||||||11u|1j4|mo
+Tymarstugan|ch||||||ut|1jp|mo
+Villa Söderängen|ch||||||15u|24i|mo

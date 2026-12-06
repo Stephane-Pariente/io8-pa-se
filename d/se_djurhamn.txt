@@ -1,0 +1,20 @@
+@se_djurhamn|59.1|18.4|se|Djurhamn
+Fågelbrohus|h|4|72||||1cs|16q|o
+Grinda Sea Lodge House 1|ah||3||||2db|19w|o
+Grinda Sea Lodge House 2|ah||3||||2da|19z|o
+Grinda Sea Lodge House 3|ah||3||||2da|1a2|o
+Grinda Sea Lodge House 4|ah||3||||2d4|19t|o
+Always open|mh||||||1q5|s1|o
+Fågelbro hus|h||||||1cy|17n|o
+Grinda Sea Lodge Reception|ah||||||2d7|19q|o
+Gällnö vandrarhem|ah||||||2ax|1vt|o
+Trähuset Skärvassa|ap||3||||ur|2dd|mo
+Appartement touristique (nom non renseigné)|ap|||Bergskogsvägen 7|||1ok|2am|mo
+Appartement touristique (nom non renseigné)|ap||||||1pi|2ay|mo
+Appartement touristique (nom non renseigné)|ap|||22|||1pu|2bh|mo
+Appartement touristique (nom non renseigné)|ap|||5a|||1os|29t|mo
+Chalet (nom non renseigné)|ch||||||1u1|2gn|mo
+Chalet (nom non renseigné)|ch||||||1uk|2gv|mo
+Chalet (nom non renseigné)|ch||||||1uu|2hl|mo
+Runmarö rum|ch||||||1d7|2ly|mo
+The Loft|ch|||Urbergsvägen 7|||1se|15e|mo

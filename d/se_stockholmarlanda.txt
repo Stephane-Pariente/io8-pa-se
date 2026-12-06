@@ -1,0 +1,9 @@
+@se_stockholmarlanda|59.5|17.8|se|Stockholm-Arlanda
+Clarion Hotel Arlanda Airport|h|||Tornvägen 2|||15e|10i|o
+Comfort Hotel Arlanda Airport|h|||Tornvägen 19A|||156|116|o
+Forenom Hotel Arlanda|h|||Kabinvägen 5|190 60||131|13m|o
+Good Morning Hotels Arlanda|h|||Lindskrogsvägen 7|190 60||14s|1av|o
+Lundby Gård|mh||||||1gx|v4|o
+Radisson Blu Arlandia Hotell|h|||Kabinvägen 3|190 60||12s|13c|o
+Radisson Blu SkyCity|h||||19045||15i|103|o
+RestAndFly|ah||||||155|zq|o

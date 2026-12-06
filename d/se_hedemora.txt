@@ -1,0 +1,9 @@
+@se_hedemora|60.1|15.8|se|Hedemora
+Garpgårdens logi|ah|||Rafshyttevägen 1|||1g5|34r|o
+Handelsboden|h||||||236|2t6|o
+Ingelsbo gård|ah||||||244|3ig|o
+Klosters Herrgård|mh||||||23m|2ry|o
+Panget|ah|||Olshyttan 106|77691||1p9|2cd|o
+Stadshotellet|h|||5|||1dt|1g1|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1g4|34u|mo
+Chalet (nom non renseigné)|ch||||||1px|2j9|mo

@@ -1,0 +1,9 @@
+@se_huddinge|59.0|17.8|se|Huddinge
+Attendo Park Hotell|h||||||1q1|121|o
+Forenom Aparthotel|ap|||Regulatorvägen 20|||1ox|15m|o
+King Hotel|h|||Gymnasievägen 22|141 38||1vy|1jt|o
+Ansgarsstugan|ch||||||1g7|231|mo
+Chalet (nom non renseigné)|ch|||Allfadersvägen 6|141 33||1qf|1cv|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1vm|1ah|mo
+Solgård 3:38 Hus|ch|||Allfadersvägen 9|141 33||1qd|1ce|mo
+Solgård 3:39 Stuga|ch|||Allfadersvägen 11|141 33||1qe|1c7|mo

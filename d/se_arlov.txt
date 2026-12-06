@@ -1,0 +1,5 @@
+@se_arlov|55.5|12.9|se|Arlöv
+Arlöv Park Hotel|h|||Kronetorpsvägen 10|||14r|1e9|o
+Scandic Segevång|h|4|||||wy|19d|o
+Appartement touristique (nom non renseigné)|ap||||||yt|1b2|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||yr|1b3|mo

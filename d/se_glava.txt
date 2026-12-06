@@ -1,0 +1,7 @@
+@se_glava|59.2|12.0|se|Glava
+Hotell Årjäng|h|||Claras Torg|672 30||1hx|119|o
+Kirl XXLs Källare Bed & Breakfast|mh||||||1he|11e|o
+Silleruds station|h||||||x4|2ej|o
+Appartement touristique (nom non renseigné)|ap||||||2dh|2vl|mo
+Appartement touristique (nom non renseigné)|ap||||||2eb|2u8|mo
+Stuga Glaskogen|ch|||Hedene Där Öste|67197||26a|366|mo

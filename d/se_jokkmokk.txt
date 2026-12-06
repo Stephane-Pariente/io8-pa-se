@@ -1,0 +1,6 @@
+@se_jokkmokk|66.4|19.7|se|Jokkmokk
+Hotel Jokkmokk|h|4||Solgatan 45|962 32||1k7|10a|o
+Hotell Akerlund|h||||||1lf|10y|o
+Jokkmokks Camping Center|ah||||||1if|1ht|o
+Jokkmokks Camping Center|ah|4|||||1i2|1hm|o
+Vandrarhem Jokkmokk/ Asgard|ah||||||1km|11a|o

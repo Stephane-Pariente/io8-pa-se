@@ -1,0 +1,9 @@
+@se_ullared|56.9|12.5|se|Ullared
+Hotellet|h|||Danska vägen 1|||1tu|1nr|o
+Ullared Paradise|h||||||1sk|28q|o
+Kvarnhagen|ap||4|215|310 60||239|21h|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1re|1lm|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1uj|1j6|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1u1|1ms|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ij|2se|mo
+Motel (nom non renseigné)|mo||||||23e|20z|mo

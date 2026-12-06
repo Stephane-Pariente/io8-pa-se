@@ -1,0 +1,9 @@
+@se_kopparberg|59.6|14.8|se|Kopparberg
+Wilderness Lodge|ah||4|Handelsbobacken 1|714 91||29y|3rj|o
+Wilderness Cottage|ah||3|Lokstallsvägen 3|714 91||2a6|3ro|o
+Bångbro herrgård|h|||Herrgårdsvägen 10|714 32||1zn|1um|o
+Hyttsnåret|mh|||Hyttnåret 749|71494||1l2|2x0|o
+Lillebrew|mh|||Kyrkogårdsgatan 33|||260|1l2|o
+Nyberget vandrarhem|ah||||||14q|1gc|o
+Kloten Fritid & Konferens|ch||||||2bg|3s3|mo
+Rif Kojan|ch||||||1n3|4b7|mo

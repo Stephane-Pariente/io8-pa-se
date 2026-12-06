@@ -1,0 +1,18 @@
+@se_haverud|58.6|12.1|se|Håverud
+Hotell Kroppefjäll|h||||||th|1ug|o
+Håveruds Herrgård|h||||||1pi|2fj|o
+Håveruds Hotell|h||||||1pc|2gu|o
+Håveruds Vandrarhem|ah||||||1po|2ev|o
+Lindens Bed & Breakfast|ah||||||rt|2qv|o
+Skålleruds Gård|h||||||1eq|2j5|o
+Slussvaktarbostaden i Håverud|mh|||Museivägen 4|46472||1pm|2ep|o
+Upperud 9:9|h||||||1md|2kr|o
+Wärdshuset på Dal|h||||||rw|2p4|o
+hjärterud|mh||||||1hn|2sq|o
+Chalet (nom non renseigné)|ch||||||1d3|296|mo
+Chalet (nom non renseigné)|ch||||||15d|1h5|mo
+Gammal björn|ch||||||15c|1h5|mo
+Glad hund|ch||||||15a|1h3|mo
+Liten uggla|ch||||||157|1h1|mo
+Rolig häst|ch||||||15b|1h4|mo
+Stor älg|ch||||||159|1h2|mo

@@ -1,0 +1,13 @@
+@se_boras|57.4|12.6|se|Borås
+Hotell Solhem Park|h||66|Vendelsbergsgatan 42|504 55||2go|2td|o
+Best Western Hotell Borås|h||||||2hl|2n1|o
+CentRum Turistlogi|ah|||Nygatan 4A|50336||2gz|2nd|o
+Comfort Hotel Jazz|h|||Allégatan 21|50332||2hn|2ms|o
+First Hotel Grand|h||||||2gq|2ln|o
+Regementsstadens Vandrarhem Hus 1|ah|||Brigadgatan 16|504 31||2eg|2g0|o
+Regementsstadens Vandrarhem Hus 2|ah||||||2ee|2fy|o
+Regementsstadens vandrarhem|ah|||Brigadgatan 14-16|50431||2ef|2g0|o
+Scandic Hotel Plaza Borås|h|||Allégatan 3|503 32||2i1|2mj|o
+Vandrarhem|ah||||||2m9|2kk|o
+Viskadalens Folkhögskola & Kursgård|ah||||||1gq|15n|o
+Chalet (nom non renseigné)|ch||||||37f|2de|mo

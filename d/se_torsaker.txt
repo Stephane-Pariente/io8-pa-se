@@ -1,0 +1,5 @@
+@se_torsaker|60.2|16.1|se|Torsåker
+Mårtens i Hästbo B&B Bed andbreakfast|h||5|Spjutängsvägen 3|81395||1xb|2tx|o
+Hotel Golden Hof|h||||||2m3|1iu|o
+Hotell Bergsmannen|h||||||2o0|1g0|o
+Rossgården|ah|||Sibirienvägen 1|||sz|2g5|o

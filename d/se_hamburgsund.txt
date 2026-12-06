@@ -1,0 +1,6 @@
+@se_hamburgsund|58.3|10.9|se|Hamburgsund
+Bottna Inn|h|||Kvarnen Gerlesborg|450 70||1hc|3ky|o
+Villa Akvarellen|mh|||Övre Hogslättsvägen 19|||1h8|3eq|o
+Väderöarnas värdshus|mh||||||24w|1af|o
+Appartement touristique (nom non renseigné)|ap|||Storemyrsvägen 3|||1zb|2rz|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1ro|566|mo

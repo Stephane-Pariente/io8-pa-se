@@ -1,0 +1,13 @@
+@se_arholma|59.7|18.9|se|Arholma
+STF Bull-August|ah||14|Arholma Södra byväg 8|76454||144|1mf|o
+Arholma Nord|h||||||18i|1pv|o
+Bodskär Arholma Nord|mh||||||18m|1q3|o
+Ovanskär Arholma Nord|mh||||||18g|1pu|o
+Sjöstugan Arholma Nord|mh||||||18w|1q3|o
+Stormladan Arholma Nord|mh||||||18s|1qb|o
+Maison d'hôtes (nom non renseigné)|mh||2||||161|1lu|mo
+Arholma Nord|ch||||||16e|1mc|mo
+Bergstugan|ch||||||1fk|1ae|mo
+Ekstugan|ch||||||1fq|19k|mo
+Huvudbyggnaden|ch||||||1ff|187|mo
+Strandstugan|ch||||||1fp|1a7|mo

@@ -1,0 +1,4 @@
+@se_furusund|59.5|18.8|se|Furusund
+Hotell Furusund|h||16|Furusunds Strandväg 2|76019||186|wa|o
+Blidö vandrarhem|ah||||||11p|ye|o
+Villa Dagmar|mh||||||18s|vo|o

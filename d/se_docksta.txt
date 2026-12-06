@@ -1,0 +1,9 @@
+@se_docksta|62.8|18.0|se|Docksta
+Nätra Motell & Restaurang|mo||||||34x|3s8|o
+Salsåker Herrgård|mh||||||1ih|25u|o
+Skuleskogens Pensionat|mh|||Dal 303|||289|3cq|o
+Skuleskogens Pensionat|mh||||||27p|3cc|o
+Villa Orrbacken|mh|||Näs 103|87033||1zk|2nd|o
+Appartement touristique (nom non renseigné)|ap|||Nordingråvägen 8|||1lh|1gn|mo
+Chalet (nom non renseigné)|ch||||||21c|2mc|mo
+Skulebergets Frestelse|ap|||Järngatan 6|87396||1z1|2iv|mo

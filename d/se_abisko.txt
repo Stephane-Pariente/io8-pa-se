@@ -1,0 +1,10 @@
+@se_abisko|68.2|18.5|se|Abisko
+Abisko Guesthouse|ah|||Kalle Jons väg 5|98107||15l|2kr|o
+Abisko Hostel|mh||||||15a|2lq|o
+Abisko Mountain Lodge|h|||Lapportsvägen 35|||14s|2kc|o
+Abisko.net|ah|||Lapportsvägen 34A|98107||14w|2kz|o
+Gammelgården|ah||||||1ko|1ft|o
+Hotell Fjället|h||||||1lf|1cn|o
+STF Abisko Turiststation|h||||98107||182|26t|o
+Vandrarhem Keron|ah||||||184|27f|o
+Chalet (nom non renseigné)|ch||||||1s7|14w|mo

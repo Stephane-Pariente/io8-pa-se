@@ -1,0 +1,7 @@
+@se_jarpen|63.3|12.9|se|Järpen
+Hotell Kallgården|h|||Kallgården 10|83793||1cg|2kq|o
+Lilla Härbret|ch||||||1ku|1ia|mo
+Lillstugan|ch||||||1kr|1if|mo
+Sportstugan|ch||||||1kt|1i2|mo
+Stora Härbret|ch||||||1kt|1ib|mo
+Torpet|ch||||||1ks|1ht|mo

@@ -1,0 +1,50 @@
+@se_asarum|56.1|14.7|se|Asarum
+Mormors Bakeri|mh|||Nötabrånevägen 28|374 91||104|1ak|o
+Ringamålagården B&B|mh|||Ringamålavägen 605|374 92||1rk|1ci|o
+Solsta Tower|h|||Offerkällevägen 10|374 50||sz|10g|o
+Stiftsgården Södra Hoka|h|||Hokavägen 396-47|374 51||17x|147|o
+Chalet (nom non renseigné)|ch||||||13i|15z|mo
+F02 Ekudden|ch||||||11i|16i|mo
+F06 Björkudden|ch||||||133|15v|mo
+F12 Solviken|ch||||||137|15y|mo
+N01|ch||||||10s|16g|mo
+N02|ch||||||10t|16d|mo
+N03|ch||||||10v|16b|mo
+N04|ch||||||10y|16b|mo
+N05|ch||||||110|16c|mo
+N06|ch||||||113|16d|mo
+N07|ch||||||115|16e|mo
+N08|ch||||||117|16g|mo
+N09|ch||||||119|16i|mo
+N10|ch||||||10u|16i|mo
+N11|ch||||||10w|16h|mo
+N12|ch||||||10y|16h|mo
+N13|ch||||||110|16h|mo
+N14|ch||||||113|16i|mo
+N15|ch||||||115|16j|mo
+N16|ch||||||117|16k|mo
+S01|ch||||||zq|16j|mo
+S02|ch||||||zo|16l|mo
+S03|ch||||||zo|16i|mo
+S04|ch||||||zk|16h|mo
+S05|ch||||||zi|16j|mo
+S06|ch||||||zh|16g|mo
+S07|ch||||||zd|16h|mo
+S08|ch||||||zd|16k|mo
+S09|ch||||||zb|16i|mo
+S10|ch||||||z9|16k|mo
+S11|ch||||||za|16n|mo
+S12|ch||||||z8|16o|mo
+S13|ch||||||zr|16f|mo
+S14|ch||||||zo|16e|mo
+S15|ch||||||zn|16c|mo
+S16|ch||||||zk|16c|mo
+S17|ch||||||zj|16a|mo
+S18|ch||||||zh|16b|mo
+S19|ch||||||zd|16c|mo
+S20|ch||||||zb|16b|mo
+S21|ch||||||za|16d|mo
+S22|ch||||||z7|16i|mo
+S23|ch||||||z6|16j|mo
+S24|ch||||||z5|16m|mo
+Sörgården Fritidsanläggning|ch|||Elsebrånevägen|374 91||1c2|1op|mo

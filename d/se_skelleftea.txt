@@ -1,0 +1,11 @@
+@se_skelleftea|64.6|20.8|se|Skellefteå
+Elite Wood Hotel|h||205|Torggatan 3|||168|16v|o
+B&B Gränden|mh||||||16f|15m|o
+Brunnsgården|ah||||||15v|10z|o
+Comfort Hotel Skellefteå|h|||Stationsgatan 8-10|931 31||15q|15x|o
+Hotel Victoria|h||||||15t|16k|o
+Hotell Aurum|h||||||11m|1b4|o
+Hotell Stensborg|h||||||16u|187|o
+Malmia Hotel|h||||||15y|16w|o
+Scandic Skellefteå|h||||||164|19i|o
+Vandrarhem Skellefteå|ah||||||16f|wc|o

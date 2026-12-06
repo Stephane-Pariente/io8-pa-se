@@ -1,0 +1,18 @@
+@se_gamleby|57.7|15.8|se|Gamleby
+Gamleby B&B|h|||Ullevi Gård|||1eu|4nl|o
+Gamleby hotell|h||||||1jk|4oo|o
+Pensionat Ullevi|mh|||Linnéavägen 4|59431||1ff|4n9|o
+Villa Rosenäng i Rimforsa|ah||||||2fw|te|o
+Appelgården|ch|||Risebo Gård|594 92||2jy|2cy|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1h1|2tp|mo
+Jägerherberget|ch|||Risebo Gård|594 92||2jt|2cm|mo
+Jönnes väg 10|ch|||Risebo Gård|594 92||2ke|2cg|mo
+Jönnes väg 5|ch|||Risebo Gård|594 92||2k9|2cr|mo
+Jönnes väg 6|ch|||Risebo Gård|594 92||2ka|2cq|mo
+Jönnes väg 7|ch|||Risebo Gård|594 92||2kb|2cp|mo
+Jönnes väg 8|ch|||Risebo Gård|594 92||2kc|2cm|mo
+Jönnes väg 9|ch|||Risebo Gård|594 92||2kd|2cl|mo
+Maison d'hôtes (nom non renseigné)|mh||||||4ct|1sv|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2jt|6mc|mo
+Riseberga|ch|||Risebo Gård|594 92||2jt|2cj|mo
+Smedjan|ch|||Risebo Gård|594 92||2jx|2ct|mo

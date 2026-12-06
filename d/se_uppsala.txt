@@ -1,0 +1,38 @@
+@se_uppsala|59.6|17.3|se|Uppsala
+Home Hotel Uppsala|h||90|Storgatan 30|75331||209|2ob|o
+Sejour Skokloster Wärdshus|h||75||||to|2h4|o
+Sunnersta Herrgård|h||37|Sunnerstavägen 24|75651||1jy|2s8|o
+Akademihotellet|h|||Övre Slottsgatan 5|||1z8|2ju|o
+Arenahotellet|h|||Edith Södergransgata 6|75460||26x|2rw|o
+Best Western Hotel Svava|h||||||1zp|2nl|o
+Best Western Uppsala|h|||Trädgårdsgatan 5a|||1zd|2l9|o
+Björkdala gård|mh||||||12s|1jw|o
+Clarion Hotel Gillet|h||||||20e|2ls|o
+Duvan Hotel|h||||||1yx|2of|o
+Elite Hotel Academia|h|||Suttungs Gränd 6|75319||1zc|2ot|o
+Foundry Hotel Apartments|h|||Östra Ågatan 95|753 18||1x4|2p4|o
+Gammel-Gränome vandrarhem och hembygdsgård|ah||||||307|56l|o
+Golf Uppsala|h||||||1n1|1j3|o
+Grand Hotel Hörnan|h|||Bangårdsgatan 1|75320||1z8|2mm|o
+Gästhem Samariten|mh||||||1yy|2ou|o
+Hostel Fyristorg|ah|||Fyristorg 8|||1zo|2le|o
+Hotel Uppsala|h||||||20p|2lt|o
+Hotel Von Kraemer|h||||||1wz|2l5|o
+Hotell & Vandrarhem Centralstationen|ah|||Bangårdsgatan 13|||1zl|2nj|o
+Hotell & Vandrarhem Kungsängstorg|h|||Kungsängstorg 6|||1yt|2ol|o
+Hotell Botanika|h|||Skolgatan 45|||20z|2kl|o
+Hotell Fyrislund|h||||||1xv|31d|o
+Hotell Stella|h|||Sankt Johannesgatan 31C|75233||1z4|2gt|o
+Hågadalens Hostel & Vandrarhem|ah|||Vårdsätravägen 71|||1ld|2d0|o
+Krusenberg herrgård|h||||||11k|2nu|o
+Kvarntorget Hotell & Hostel|ah||||||222|2ow|o
+Radisson Blu Hotel, Uppsala|h|||Stationsgatan 4|||1zz|2om|o
+Scandic Hotel|h|||Gamla Uppsalagatan 50|754 25||24m|2mh|o
+Scandic Uplandia|h||||||20c|2m3|o
+Svartbäckens vandrarhem|ah|||Vattholmavägen 16 C|754 19||243|2li|o
+Uppsala City Hostel|ah|||Sankt Persgatan 16|||20d|2mb|o
+Villa Anna|h|||Odinslund 3|||1zd|2k3|o
+Chalet (nom non renseigné)|ch||||||45r|3qk|mo
+Chalet (nom non renseigné)|ch||||||455|3qo|mo
+Fyrishovs stugby|ch||||||23f|2fh|mo
+Motel (nom non renseigné)|mo||||||22h|2li|mo

@@ -1,0 +1,21 @@
+@se_falkoping|58.0|13.2|se|Falköping
+Falköpings vandrarhem|ah||||||19p|2qf|o
+Falköpings vandrarhem|ah||||||1e3|2om|o
+Floby Gästgiveri|h||||||12s|117|o
+Hotell Falköping|h||||||1ah|2rx|o
+Hotell Ranten|h|||Järnvägsgatan 3|521 33||1cl|2pq|o
+Hotell Sankt Olof|h||||||1ay|2pq|o
+Hotell Syfabriken|h||||||194|2t6|o
+Motell Ålleberg|mo|||Rastvägen 1|52141||18g|2vv|o
+Mönethorp|h||||||sa|267|o
+Mössebergs kurort|h||||||1ez|2nv|o
+Trädhushotell Islanna|h|||Ugglum Islanna|521 94||1xu|2df|o
+Alphem|ch||||||1cx|2j7|mo
+Bjurum|ch||||||1cv|2j8|mo
+Chalet (nom non renseigné)|ch||||||12e|331|mo
+Gudhem|ch||||||1cu|2j9|mo
+Gökhem|ch||||||1ct|2j9|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1bv|1mk|mo
+Sätuna|ch||||||1cs|2j9|mo
+Ugglum|ch||||||1cr|2j7|mo
+Åsle|ch||||||1cq|2j6|mo

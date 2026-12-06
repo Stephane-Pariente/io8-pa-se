@@ -1,0 +1,3 @@
+@se_morrum|56.0|14.6|se|Mörrum
+Hotell Walhalla|h|||Walhallavägen 15|375 30||1gr|146|o
+Kronolaxfisket Vandrarhem|ah|||Kvarnvägen 1|375 21||1hf|14z|o

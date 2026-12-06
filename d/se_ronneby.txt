@@ -1,0 +1,14 @@
+@se_ronneby|56.0|15.1|se|Ronneby
+Aspans Kurs- och lägergård med vandrarhem|mh|||Aspanvägen 34|372 97||19d|1nk|o
+Café Mandeltårtan B&B /Villa Flora Viola|mh|||Gymnastikpromenaden 4|372 38||1ig|1g8|o
+Hotell Davids Kulle|h|||Espedalsvägen 4|372 31||1mw|1b3|o
+Hviidehus Hotell|h|||Övre Brunnsvägen|372 36||1jv|1ev|o
+Risanäs Udde Gårdshotell|h|||Risanäsvägen 37|372 73||1cw|182|o
+Risanäs udde|h||||||1cx|180|o
+Ronneby Brunn Hotell|h|||Reddvägen 2|372 73||1hx|1gm|o
+Ronneby Brunnspark vandrarhem och B&B|ah|||Övre Brunnsvägen 54|372 36||1jo|1ex|o
+Ronneby Cityhotell|h|||Järnvägsgatan|372 29||1ll|1ex|o
+Ronneby Cityhotell|h|||Järnvägsgatan 11A|372 37||1la|1ft|o
+Villa Flora Viola|mh||||||1j3|1gj|o
+Villa Vesta Hotell|h|||Nedre Brunnsvägen 25|372 36||1ki|1el|o
+Äggaboden B&B|mh|||Gärestad 16|372 97||1kx|1se|o

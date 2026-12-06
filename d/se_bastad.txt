@@ -1,0 +1,10 @@
+@se_bastad|56.2|12.5|se|Båstad
+Hjorten|mh||||||1r7|2t9|o
+Hotel Riviera Strand|h||||||1sl|2vb|o
+Hotel Skansen|h|||Kyrkogatan 2|269 33||1t9|2m2|o
+Hovs Hallar|h||||||22f|1lt|o
+Ramsjögård Hotell|h||||||1i3|1at|o
+Rasta Hallandsåsen|mo|3|||||1gr|3db|o
+Torekov Hotell|h||||||1mm|10w|o
+Appartement touristique (nom non renseigné)|ap||||||182|35n|mo
+Haga Gård|ch||||||1zn|1ty|mo

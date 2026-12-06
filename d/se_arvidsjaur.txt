@@ -1,0 +1,6 @@
+@se_arvidsjaur|65.4|19.0|se|Arvidsjaur
+Laponia|h||200|Storgatan 45|93333||1gu|1fp|o
+Clarion Collection Arvidsjaur|h||||||1ie|1di|o
+Hotel Edström|h|4||Stationsgatan 9|933 32||1gy|1bs|o
+Lapland Lodge|h|||Östra Kyrkogatan 18|||1i3|1a8|o
+Campgielas|ch||||||1f2|1ja|mo

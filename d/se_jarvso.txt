@@ -1,0 +1,16 @@
+@se_jarvso|61.5|15.8|se|Järvsö
+JBP hotell|h||32|Anders-Persvägen 31|827 51||1n0|2rw|o
+Alpbyn|ah||||||1pw|2rq|o
+Alphus|h||||||1pn|2s5|o
+Bergshotellet|h|||Vallmovägen 62|827 51||1mu|2qo|o
+Chinova Mötesgård|h||||||1am|2cx|o
+Harsagården|ah||||||yq|1bm|o
+Järvsöbaden|h||||||1lk|2t3|o
+Kramsta Gästgård & Konferens|h||||||1jy|2tp|o
+STF Undersvik Gårdshotell & Vandrarhem|ah||||||ty|40p|o
+Top Resort Järvsö|h||||||1oj|2rg|o
+Toppstugorna|h||||||1ox|2rn|o
+Järvsö crêperie & nattlogi|ch||1||||1my|2qa|mo
+Chalet (nom non renseigné)|ch|||Hällan 12|827 50||1r0|2qc|mo
+Harsagårdens stugby|ch||||||yw|1az|mo
+Järvsö Stugby|ch||||||1ms|2r8|mo

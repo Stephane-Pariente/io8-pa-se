@@ -1,0 +1,17 @@
+@se_syssleback|60.5|12.7|se|Sysslebäck
+Långbergets Sporthotell|h|||Hotellvägen 1|68060||2gd|1e2|o
+Strandås B&B|mh||||||1ap|217|o
+Värdshuset Klardalälven|mh|||Näckåvägen 22|680 60||1su|1ar|o
+Lohyllan 59 - HYRSTIB.SE|ap||4|Lohyllan 59|||||mo
+Chalet (nom non renseigné)|ch||||||2fv|1a3|mo
+Chalet (nom non renseigné)|ch||||||2fh|1a6|mo
+Chalet (nom non renseigné)|ch||||||2gl|1cg|mo
+Chalet (nom non renseigné)|ch||||||2gr|1bq|mo
+Chalet (nom non renseigné)|ch||||||2gb|1br|mo
+Chalet (nom non renseigné)|ch||||||2g1|1cd|mo
+Chalet (nom non renseigné)|ch||||||2fy|1bc|mo
+Chalet (nom non renseigné)|ch||||||2g8|1ao|mo
+Chalet (nom non renseigné)|ch||||||2f2|1a7|mo
+Chalet (nom non renseigné)|ch||||||2eo|1ac|mo
+Chalet (nom non renseigné)|ch||||||31c|2ee|mo
+Holidayhouse|ch||||||16y|290|mo

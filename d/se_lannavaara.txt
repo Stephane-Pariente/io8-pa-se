@@ -1,0 +1,5 @@
+@se_lannavaara|67.9|21.5|se|Lannavaara
+STF Lannavaara|ah||15|Guldvaskarvägen 4|98013||14p|3rk|o
+Aurora Mountain Lodge|ah|||Guldvaskarvägen 22|980 13||15i|3s2|o
+Lannavaara Lodge|ah|||Byvägen 82|98013||14v|3nz|o
+Sopperogården|ah||||||1h3|1id|o

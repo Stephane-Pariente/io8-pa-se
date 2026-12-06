@@ -1,0 +1,27 @@
+@se_umea|63.5|19.8|se|Umeå
+Hotel Aveny|h||89|Rådhusesplanaden 14|90328||2j8|3lf|o
+Hotel Vilja|h||43||||2ke|3po|o
+Hotell Pilen|h||22|Pilgatan 5|903 31||2hf|3of|o
+57:an Rumsuthyrning & Minilägenheter|ah||||||2ie|3q7|o
+Best Western Hotel Bothnia|h|3|||||2c0|3pf|o
+Bädda Bra, Bed & Breakfast|mh||||||2kp|36q|o
+Clarion hotell Umeå|h||||||2ih|3iw|o
+Comfort Hotel Umeå City|h||||||2ii|3ji|o
+Comfort Hotel Winn|h||||||2io|3l2|o
+Curomed rum & lägenheter|mh||||||36z|347|o
+Elite Hotel Mimer|h||||||2ie|3mg|o
+Entré norr|h||||||2qh|4i5|o
+Home Hotel Uman|h|||Storgatan 52|903 26||2i3|3ld|o
+Hotell Björken|h||||||2gv|3ui|o
+Hotell Dragonen|h||||||2jh|3jt|o
+Hotell Gamla Fängelset i Umeå|h|||Storgatan 62|||2hk|3o4|o
+Hotell Teg|h||||||2ga|3g8|o
+Logi Väst|h||||||2jb|3dy|o
+Norrland YMCA Hostel|ah|||Järnvägsallén 20|||2j3|3n2|o
+Pensionat Pendlaren|ah||||||2da|3ny|o
+Plaza|h||||||2id|3jd|o
+Scandic Umeå Syd|h||||||2fz|3hf|o
+Stora Hotellet|h||||||2ia|3k5|o
+U&Me|h|||Storgatan 46|||2ia|3ju|o
+Vandrarhem Hörnefors|ah||||||11l|wa|o
+Västerbacken Hotell & Konferens|h|||17|||1la|49a|o

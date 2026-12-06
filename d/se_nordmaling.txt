@@ -1,0 +1,4 @@
+@se_nordmaling|63.4|19.2|se|Nordmaling
+Hotel Levar|h|||Riksvägen 12|91433||1bg|2i8|o
+Likstugan (Risbergskojan)|ch||||||13x|14g|mo
+Likstugan (Risbergskojan)|ch||||||1hw|19i|mo

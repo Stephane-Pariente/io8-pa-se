@@ -1,0 +1,151 @@
+@se_autres|56.8|11.7|se|Suède
+Bodensia|h|4|100||||1xmv|252a|o
+Fjällstuga Ritsem|ah||14||||2c9y|18ip|o
+Niehku Mountain Villa|h||14||||2hqr|1dg6|o
+Karesuando Vandrarhem|ah||11|Laestadiusvägen 110|||2htf|2b7t|o
+Hotell Gaspar|h||7||||25j8|2fna|o
+Hotell Bolombolo|h||6||||25ji|2fnd|o
+Anjans Fjällstation|mh||||||1hbp|76j|o
+Arctic Lodge|h||||||2hp9|1duq|o
+Arctic Star Hotel Karesuando|h||||||2hsk|2bcf|o
+Bergstugan|mh||||||jfl|1kx|o
+Big River Camp Hotel & Spa|h||||||1isx|owl|o
+Bredbyns Gästgiveri|h|||Köpmangatan 34|||1fb1|1dfr|o
+Camp Danevall|mh||||||1fcl|lhf|o
+Camp Noppikoski|ah|||Noppikoski 121|||107w|oa1|o
+Citystay Kungsgatan 32|h|||Kungsgatan 32|||1xn1|252u|o
+Dalasjö Vandrahem|ah||||||1nw3|147v|o
+Djupvik Hotell & Restaurang|h||||||3wx|1ds9|o
+Dohnafors vandrarhem|ah||||||||o
+Esso nostalgi-motell|mo||||||1ulg|z1u|o
+Ewas Pensionat|mh||||||1i89|i2n|o
+Filipstad sportsby|mh|||Kalhyttan sportbyn 27|68291||mex|iu4|o
+Fredrikas hotell, jakt och fiskecamp|h||||||1k4v|1fqt|o
+Gamla mejeriet|ah||||||hgw|12p7|o
+Gammbönninga bed & breakfast|mh||||||1hd5|1i5r|o
+Glommersträsk värdshus|mh||||||1tah|1p5m|o
+Grand hotell|h||||||1iez|tr3|o
+Gröna Huset|mh||||||1ge3|11ld|o
+Grövelsjögården|ah||||||14ut|4p7|o
+Holymotors Hostel|ah|||Stugvägen 16|962 02||26bs|1ajw|o
+Hostel Bruksgården|ah||||||1gi1|1rb7|o
+Hotel Nordica|h||||||1ie7|trw|o
+Hotell Bodens Bed & Breakfast|mh||||||1xlh|24wn|o
+Hotell Drottninggatan 11|h||||||1xmk|2522|o
+Hotell Forsen|h||||||1l6o|1ps5|o
+Hotell Klimpfjäll|h||||||1rre|nzu|o
+Hotell Riksgränsen|h||||||2hpl|1dkq|o
+Hotell Storforsen|h||||||1xvq|1vb5|o
+Hotell Wilhelmina|h|||Volgsjövägen 16|||1oee|1267|o
+Hotell Åsgården|h||||||1gbe|s68|o
+Hulfoffgården|h||||||200f|2m6d|o
+Hus Hotell Hunge|h||||||19xg|q0n|o
+Hussborgs herrgård|h||||||17yl|xbc|o
+JonErs gården|mh|||Flärke 339|||1gab|1kps|o
+Jopikgården|ah||||||1vqz|2c9j|o
+Jormliens Fjällgård|mh||||||1p6e|hjd|o
+Junsele Bed & Breakfast|mh|||Köpmangatan 37|||1h7j|13y3|o
+Jänsmässholmens Fjällhotell|h||||||1hv2|gd3|o
+Katterjokk Turiststation|ah||||||2hns|1dv1|o
+Kebnekaise fjällstation|ah||||||2deg|1he3|o
+Kilafors Herrgård|h||||||y4n|11nd|o
+Klimpfjällsgården|mh||||||1rqi|nwt|o
+Kuttainen Lodge|mh||||||2hd2|2dqe|o
+Kvikkjokk Hostel|ah|||Stugvägen 16|96202||26bp|1ajv|o
+Kyrkans Fjällgård Jäkkvik|ah|||Byavägen 4|||21z7|14mt|o
+Lenninge herrgård|mh||||||yus|10jj|o
+Lilla Hotellet|h||||||1odh|128s|o
+Lofsdalens Fjällhotell|h||||||14zp|ca6|o
+Lägergården Solberg|ah|||Kyrkbacken 9|||1hy4|19si|o
+Lövånger Kyrkstad|h||||||1mes|227z|o
+Lövåsgården|h||||||14ia|5ce|o
+Mellansels Hotell & Konferens|h|||Tingshusgatan 6|||1f46|1eyx|o
+Nivå|h||||||1xnx|257d|o
+Pensionat Holmhällar|mh||||||11f|1eu1|o
+Pilgrimshotellet|h||||||1ngr|iuv|o
+Prästgården|ah||||||15ga|ox2|o
+Reception till STF Vilhelmina Kyrkstaden|ah||||||1oei|1272|o
+Riksgränsen Vandrarhem|ah||||||2hq0|1djn|o
+STF Arådalen Fjällstuga|ah||||||1bd4|f2g|o
+STF Björkvattnet Vandrarhem|ah|||Björkvattnet 360 833 98 Gäddede|||1o7k|g4m|o
+STF Stora Karlsö|ah||||||3rx|1cdr|o
+Saloon Corner|h|||Köpmangatan 18|||1h7h|13zk|o
+Sanduddens Barnkollo|ah|||Norrböle 330|||1f8d|1elx|o
+Scandic Hotell|h||||||z43|10a2|o
+Skorpeds Vandrarhem|ah|||Hoppmans väg 7|||1eqp|1bwc|o
+Stop 363|ah||||||1lxw|1p51|o
+Storsätra Fjällhotell|h||||||14nx|4po|o
+The Lodge Torsby|mh||||||qwj|aec|o
+Torpshammars herrgård|mh||||||17rh|zqk|o
+Trollforsens gästgiveri|mh||||||1toq|1cc0|o
+Träkapell i Lillögda|ah||||||1may|1bvs|o
+Tullingsåsgården|mh|||Tullingsås 500|||1i5k|tfo|o
+Turistgården Töcksfors|ah||||||kwg|z9|o
+Tärna Vilt, Scootermotel|mo||||||1wrs|mh2|o
+Vandrarhem Lövånger|ah||||||1meo|227m|o
+Vandrarhem Rantajärvi|ah||||||24e2|2km2|o
+Victoria Gränshotell|h||||||kvq|152|o
+Villa Solberg|ah|||Sagavägen 98|||1hxq|19sr|o
+Vuonatjviken|h||||||22rz|16rp|o
+Vägsjöfors Herrgård|h||||||qwo|adj|o
+Värdshus Bäverholmen|mh||||||216x|11gf|o
+Wäckerlins Bed & Breakfast|mh||||||1to4|1ccn|o
+Wärdshuset Knoppergården Ytterhogdal|h||||||15gv|p01|o
+hablingbo vandrarhem|ah||||||2z6|1eiq|o
+Öyegården|mh||||||18bf|w3b|o
+Nikkaluokta Sarri AB|ch||14||||2d9p|1kf4|mo
+Alva Stugby|ch|||Rangsarve 175|62346||2yh|1f7a|mo
+Appartement touristique (nom non renseigné)|ap||||||14ll|4ro|mo
+Björn & Vildmark, Kvarnberg|ch||||||zsz|og3|mo
+Blåsjöns Fjällcamp - Stugor|ch||||||1q0n|ijk|mo
+Centrumhuset|ch||||||qys|9rl|mo
+Chalet (nom non renseigné)|ch||||||1jco|j13|mo
+Chalet (nom non renseigné)|ch||||||hou|12k1|mo
+Chalet (nom non renseigné)|ch||||||hn2|13q9|mo
+Chalet (nom non renseigné)|ch||||||lhp|332|mo
+Chalet (nom non renseigné)|ch||||||k64|1sz|mo
+Chalet (nom non renseigné)|ch||||||14rx|4pl|mo
+Chalet (nom non renseigné)|ch||||||1mxu|13bq|mo
+Chalet (nom non renseigné)|ch||||||1iek|hht|mo
+Chalet (nom non renseigné)|ch||||||1q6h|jqj|mo
+Chalet (nom non renseigné)|ch||||||178h|12jq|mo
+Chalet (nom non renseigné)|ch||||||2d86|1jhb|mo
+Chalet (nom non renseigné)|ch||||||1192|qj6|mo
+Chalet (nom non renseigné)|ch||||||119c|qhy|mo
+Chalet (nom non renseigné)|ch||||||118y|qi6|mo
+Chalet (nom non renseigné)|ch||||||12lx|qag|mo
+Chalet (nom non renseigné)|ch||||||15k6|5be|mo
+Chalet (nom non renseigné)|ch||||||1wrr|2l10|mo
+Chalet (nom non renseigné)|ch||||||1fq6|i3m|mo
+Finnmarksbaren|ch||||||1169|o1j|mo
+Fjällhalsen Stuguthyrning|ch||||||1cp7|gdh|mo
+Gård Smedjehögen|ch||||||17h8|c2y|mo
+Harundsjöstugan|ch||||||14at|93j|mo
+Hovfjällstoppens stugby|ch||||||qz5|9rr|mo
+Hôtel (nom non renseigné)|h||||||1hr1|iby|mo
+Hôtel (nom non renseigné)|h||||||1f8v|144g|mo
+Hôtel (nom non renseigné)|h||||||2af8|1fcw|mo
+Johannsens Fjällstugor|ch||||||214w|128w|mo
+Johans Stugor (Långstrandsforsen)|ch||||||1gpp|1gys|mo
+Jäckviks Stugby|ch||||||21xr|14ns|mo
+Kalvträsk Vildmarkscamp|ch||||||1oq1|1qbs|mo
+Katrinagården|ch||||||1fr4|1b6k|mo
+Katterjåkk Apartments|ap||||||2hp7|1dus|mo
+Kronstugan|ch||||||15j2|5hl|mo
+Kvarnforsens stuguthyrning|ch||||||1hxl|1gfx|mo
+Långforsen (stuga och bastu)|ch||||||1z60|277b|mo
+Långvattnet uthyrningsstuga|ch||||||1grl|1imf|mo
+Maison d'hôtes (nom non renseigné)|mh|||Rotorvägen 12a / 14b|||1xi4|2503|mo
+Mjölkbäcken|ch||||||1zru|oa0|mo
+Motel (nom non renseigné)|mo||||||rf5|9e0|mo
+Nygården Jakt & Fritid|ch||||||1fmx|gu5|mo
+Rosa Huset|ap||||||rqt|c5p|mo
+Rostujávri Wilderness Camp|ch||||||2k46|1wc9|mo
+Skalmsjö uthyrningsstuga|ch||||||1fqg|1as9|mo
+Skårkistugan|ch||||||28t4|1b4w|mo
+Stora Blåsjöns Stugby|ch||||||1q13|idu|mo
+Stuga för uthyrning|ch||||||29ka|27sp|mo
+Sundbergsholmen|ch||||||1ykg|28cu|mo
+Västerbäcken|ch||||||14pm|4q6|mo
+Yttersjön (vindskydd)|ch||||||1loy|1pmj|mo
+abborr|ch||||||1klq|17ws|mo

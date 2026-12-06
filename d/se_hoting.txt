@@ -1,0 +1,5 @@
+@se_hoting|64.0|15.8|se|Hoting
+Dentas Hotell|h|||Storgatan 13|83351||w5|34a|o
+Dorotea Logi B&B|h|||Bergsvägen 2|91732||20m|4sz|o
+STF Vandrarhem Kyrktåsjö|ah||||||1nu|xb|o
+Chalet (nom non renseigné)|ch||||||1ub|yn|mo

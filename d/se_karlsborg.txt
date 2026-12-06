@@ -1,0 +1,8 @@
+@se_karlsborg|58.4|14.4|se|Karlsborg
+Kanalhotellet|h||26|Storgatan 94|||13a|tp|o
+Hotell Rödesund|h||25|Storgatan 41|||125|t0|o
+Nymans café & keramik|h||6|Strandvägen 39|||11n|tr|o
+Edith's Pensionat|ah||||||10g|y0|o
+Hotell Wettern|h|||1|||10e|w5|o
+Idas Strandgård|h|2||Ringvägen 9|546 31||107|tt|o
+Tivedens Vandrarhem|ah|||Bergsjövägen 5|54695||1sw|13j|o

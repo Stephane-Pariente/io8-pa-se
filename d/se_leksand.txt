@@ -1,0 +1,6 @@
+@se_leksand|60.5|14.8|se|Leksand
+Hotell Leksand|h||||||1sm|1iq|o
+Korstäppans Herrgård|h||||||1ui|1es|o
+Leksands Folkhögskola|ah|||Siljegårdsvägen 21|793 33||1rf|1g8|o
+Moskogen|h|||Insjövägen 50|793 33||1p2|1li|o
+Molnbyggen strand|ch||||||1dk|12y|mo

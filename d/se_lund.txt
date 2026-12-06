@@ -1,0 +1,30 @@
+@se_lund|55.5|13.0|se|Lund
+Best Western Plus Park City Lund|h||192|Hedvig Möllers gata 2|22355||1gb|1iw|o
+Brunius bed & breakfast|mh|||Magle lilla kyrkogata 2b|||1k9|1it|o
+Clarion Collection Hotel Planetstaden|h|||Dalbyvägen 38|224 60||1j6|1nm|o
+Elite Hotel Ideon|h|||Scheelevägen 27|||1of|1ng|o
+Eriksry|h|||Gotlandsvägen 3|||1hk|1fs|o
+Finn Apartments (Hotel Finn)|ap|||Dalbyvägen 20|224 60||1ja|1my|o
+First Hotel Ideon Gästeri|h|||Sölvegatan 30|||1no|1nf|o
+Good Morning Lund|h|||Förhandlingsvägen 4|||1oa|16f|o
+Grand Hotel|h|||Bantorget 1|||1km|1gk|o
+Hobykrok B&B|mh|||Kärrpängavägen 6|22592||1r3|22k|o
+Hotel Ahlström|h|||Skomakaregatan 3|22350||1kc|1hx|o
+Hotel Bishops Arms|h|||Sankt Petri kyrkogata 7|222 22||1lb|1h6|o
+Hotel Concordia|h|||Stålbrogatan 1|222 24||1k4|1gp|o
+Hotel Lundia|h|||Knut den Stores torg 2|||1l2|1gi|o
+Hotel Nordic Lund|h||||||1jz|1j1|o
+Hotell Gästis|h||||||138|1nv|o
+Hotell Oskar|h|||Bytaregatan 3|||1kt|1gj|o
+Hotell Stensson|h|||Stora torg 12|||2m2|2cd|o
+Lilla Hotellet|h||||||1jl|1if|o
+Lund University Guest House|mh||||||1m9|1nz|o
+Millas Vila|mh|||Hantverksgatan 6|227 36||1lb|1ei|o
+Motel L|h|||Telefongatan 14|224 81||1oe|1rt|o
+Park Inn|h||||||1gb|1iw|o
+Place Lund|h|4||Margaretavägen 7a|||1p0|1i4|o
+Scandic Star Lund|h|||Glimmervägen 5|||1id|1qh|o
+Smiley Inn|mh||||||1ke|1iy|o
+The More Hotel|h|||Kastanjegatan 18|224 56||1ig|1j3|o
+The Nooq|h|||Laboratoriegatan 10|||1k0|1j4|o
+Winstrup Hostel|ah||||||1l4|1h0|o

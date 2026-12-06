@@ -1,0 +1,6 @@
+@se_vikingstad|58.1|15.0|se|Vikingstad
+Mjölby Stadshotell|h||||||1pv|112|o
+STF Vandrarhem Mjölby|ah||||||1rj|100|o
+Sjögestad motell|mo||||59048||22y|2na|o
+Stuga Olstorp|mh||||||2g5|13r|o
+Åsbogården|ah||||||131|tg|o

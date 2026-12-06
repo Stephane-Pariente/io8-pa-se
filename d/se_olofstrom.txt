@@ -1,0 +1,15 @@
+@se_olofstrom|56.1|14.1|se|Olofström
+Breanäs Hotell|h||||||1e3|1kw|o
+First Hotel Olofström|h|||Ågatan 211-64|293 92||1d8|3ae|o
+Fritzatorpet hotell|h|||Nytebodavägen 31-69|29391||1fr|302|o
+Hallandsboda stuga / B&B|mh|||Hemsjövägen 7|376 39||1mb|4uh|o
+Holje Bungalow vandrarhem|ah|||Karlshamnsvägen 258-0|293 22||1et|38t|o
+Högsma Bygdegård|ah||||||1kt|ww|o
+Killeboda Gård B&B|mh||||||v6|1d2|o
+Olofströms Vandrarhem|ah|||Olofströms Bowlinghall 13|293 42||1a5|39d|o
+Vävboden Bed & Breakfast|mh|||Sibbarpsvägen 10-4|293 93||vu|37d|o
+Alltidhult vid sjön Raslången|ap|||Alltidhultsvägen 3|293 91||181|2o5|mo
+Alltidhults skola|ap|||Alltidhultsvägen 31-69|293 91||18z|2qg|mo
+Brokamåla Gård|ap|||Nytebodavägen 118|293 91||1ll|2u3|mo
+Jägaretorpet hos Olofströms Jakt och Viltvård|ap|||Rosendalsvägen 337-7|293 91||1o4|34f|mo
+Villa Retretti|ch|||Alltidhultsvägen 101|293 91||184|2op|mo

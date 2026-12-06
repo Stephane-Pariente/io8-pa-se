@@ -1,0 +1,7 @@
+@se_sandhamn|59.1|18.6|se|Sandhamn
+B&B Hotel|h||5||||1g8|2ee|o
+Bullerö Gästhem|ah||||||rx|1x8|o
+Sandhamn Seglarhotell|h||||130 39||1g7|2gi|o
+Sands Hotell|h||||||1g8|2fe|o
+Vita Villan|mh||||||t3|18j|o
+Chalet (nom non renseigné)|ch||||||te|192|mo

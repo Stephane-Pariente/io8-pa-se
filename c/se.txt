@@ -1,0 +1,4361 @@
+@se_stockholm|59.1|17.7|se|Stockholm
+Clarion Hotel Stockholm|h||532||||1ll|2w5|o
+Radisson Blu Royal Viking|h||459||||1sa|2rg|o
+Hilton Stockholm Slussen|h|4|289||||1p9|2uk|o
+Motel L - Hammarby Sjöstad|h||226|Hammarby Allé 41|120 30||1kc|2zp|o
+Good Morning+ Hägersten|h|3|206|Västertorpsvägen 131|129 44||1gp|1yj|o
+Central Hotel|h||110||||1sq|2rc|o
+Story Hotel Riddargatan|h|4|83||||1t7|2w8|o
+Hotel Riddargatan - ProfilHotels|h||78||||1t4|2wm|o
+Guldgränd|h||37||||1p7|2um|o
+Apartments by Ligula|h||34|Hammarby Allé 47|120 30||1ke|2zv|o
+LogInn19|h||30|Söder Mälarstrand|11825||1pi|2r3|o
+Stockholm Classic Hotell|h||20||||1op|2oo|o
+&hotel|h|3|||||1tn|2t4|o
+Acco Hostel Stockholm|ah||||||1oa|2o5|o
+Aiden by Best Western Stockholm City|h||||||1tl|2jb|o
+Akalla Apartments Hotell|h||||||2g8|1or|o
+Amaranten|h||||||1s9|2nw|o
+Anglais|h||||||1tv|2vk|o
+Anno 1647|h||||||1ow|2v7|o
+Arcadia|h||||||1x2|2t5|o
+At Six|h||||||1sa|2ty|o
+Backstage Hotel|h||||||1qh|32a|o
+Bank|h||||||1sa|2w2|o
+Bema|h||||||1u0|2q6|o
+Berns|h||||||1sj|2vq|o
+Birger Jarl|h||||||1vb|2so|o
+Birka Hotel|ah||||||1tv|2t2|o
+Biz Apartment Hammarby Sjostad|h||||||1k2|32q|o
+BizApartment Gärdet|h|||Sandhamnsgatan 67|115 28||1v3|36k|o
+Blique by Nobis|h||||||1wc|2ld|o
+Castanea Old Town Hostel|ah||||||1qf|2vj|o
+Castle House Inn|h||||||1qj|2w1|o
+City Backpackers|ah||||||1tj|2qp|o
+City Hostel|ah||||||1sn|2nt|o
+City Lodge|ah||||||1sr|2rr|o
+Citybox Stockholm|h||||||1oy|2vx|o
+Clarion Hotel Sign|h||||||1t7|2q5|o
+Clas på hörnet|h||||||1wh|2sb|o
+Comfort Hotel Xpress Stockholm Central|h||||||1sr|2qi|o
+Crafoord Place Hostel|ah|||Hälsobrunnsgatan 10|113 61||1tx|2o6|o
+Crystal Plaza|h||||||1u6|2ue|o
+Crêperie & logi|h||||||1w2|2r1|o
+Den Röda Båten|h|||Söder Mälarstrandskajen 10|11820||1pi|2se|o
+Dockside|ah||||||1px|2w3|o
+Downtown Camper by Scandic|h||||||1s9|2tk|o
+Eden Park|h||||||1u8|2w6|o
+Eight Rooms|h||||||1ny|2yn|o
+Elite Hotel Adlon|h||||||1su|2r8|o
+Elite Palace Hotel|h||||||1wj|2me|o
+Elite Stockholm Plaza|h||||||1tz|2uq|o
+Ett Hem|h||||||1w6|2u6|o
+Fader Höks krog|mh|||24|||1lp|20i|o
+Frantz|h|||Peter Myndes Backe 5|||1oy|2v7|o
+Freys Hotel|h||||||1so|2rk|o
+Generator Stockholm|ah||||||1tj|2pf|o
+Good Morning|h||||||2f1|1s9|o
+Grand Hôtel|h||||||1rs|2wb|o
+Gröna boden|mh||||||1lm|206|o
+Gustaf af Klint|h|||Söder Mälarstrand|11825||1ph|2pl|o
+Gyllene Geten|h||||||1qk|2uu|o
+Hasselbacken|h|||Hazeliusbacken 20|115 21||1qk|32t|o
+Haymarket|h|4|||||1t7|2sf|o
+Hellstens glashus|h||||||1o6|2so|o
+Hellstens malmgård|h||||||1oh|2ob|o
+Hobo|h||||||1s6|2ty|o
+Home Hotel Tapto|h||||||1vo|2zc|o
+Home Hotel Wellington|h||||||1tc|2y8|o
+Hornsgatan|h||||||1oq|2rs|o
+Hostel Dalagatan|ah||||||1uo|2oj|o
+Hotel Bentleys|h||||||1u0|2rc|o
+Hotel C Stockholm|h||||||1sh|2r4|o
+Hotel Diplomat|h||||||1sg|2xp|o
+Hotel Esplanade|h||||||1si|2xm|o
+Hotel Fridhem|h||||||1t0|2ke|o
+Hotel Hellsten|h||||||1v3|2rx|o
+Hotel Point|h||||||1mk|2x6|o
+Hotel Ruth|h||||||1w5|2r4|o
+Hotel Sven Vintappare|h||||||1qg|2ug|o
+Hotel Söder|h||||||1ns|2ws|o
+Hotel Villa Dagmar|h||||||1tf|2wz|o
+Hotel Villa Dahlia|h||||||1uc|2qj|o
+Hotel with Urban Deli|h|4|||||1tt|2sr|o
+Hotell Gamla Stan|h||||||1qf|2w9|o
+Hôtel Reisen|h|5|||||1qm|2w5|o
+Hötorget Hotel|h||||||1tp|2s9|o
+Ibis Styles Stockholm Odenplan|h||||||1vc|2ob|o
+Karlaplan|h||||||1us|2zw|o
+Klubbensborg|ah||||||1ll|20g|o
+Kom Hotel|h|3|||||1uj|2sq|o
+Kung Carl|h|4|||||1to|2v6|o
+Kungsbron|h||||||1sh|2q2|o
+Kungsträdgården|h||||||1s8|2uq|o
+Lady Hamilton Hotel|h||||||1qp|2ul|o
+Lilla Rådmannen|h|3|||||1ug|2qi|o
+Lilla brunn|ah||||||1w3|2qt|o
+Lilla krogen|mh|||22|||1lo|20i|o
+Lord Nelson|h||||||1ql|2ui|o
+Lydmar|h||||||1rm|2wr|o
+Långholmen|h||||||1ph|2ie|o
+Marriott Courtyard|h||||||1sa|2ha|o
+Miss Clara|h||||||1u0|2sl|o
+Mornington|h||||||1u3|2xg|o
+Mosebacke|ah||||||1ob|2wg|o
+Mälardrottningen|h||||||1q7|2st|o
+Niro Apart Hotel|h||||||1sv|2ic|o
+Nobis|h||||||1sv|2vv|o
+Nofo Hotel|h||||||1nw|2x9|o
+Nomad City Hostel|ah||||||1s4|2os|o
+Nomad Gärdet|ah||||||1v7|36a|o
+Nomadcave|ah||||||1rp|2my|o
+Nordic Light Hotel|h||||||1sm|2r7|o
+Old Town Lodge|ah||||||1q6|2vq|o
+Pärlan|h||||||1t5|2yg|o
+Queen's Hotel|h||||||1ti|2rt|o
+RAMILTON Old Town Hostel|ah||||||1qd|2ue|o
+Reimersholme Hotel|h||||||1on|2ic|o
+Rex|h||||||1v1|2rv|o
+Rival|h||||||1om|2t2|o
+Rygerfjord|h|||Söder Mälarstrand|11825||1pi|2rs|o
+STF Stockholm Skeppsholmen Vandrarhem|ah||||||1qk|2xx|o
+STF Stockholm/Gärdet Vandrarhem|ah||||||1v1|36a|o
+Scandic Continental|h||||||1s6|2ru|o
+Scandic Gamla Stan|h|||Lilla Nygatan 25|11128||1pz|2us|o
+Scandic Go Upplandsgatan|h||||||1to|2qm|o
+Scandic Go, Sankt Eriksgatan 20|h||||||1s9|2jz|o
+Scandic Grand Central|h||||||1sx|2qs|o
+Scandic Klara|h||||||1sz|2so|o
+Scandic Malmen|h||||||1nm|2vt|o
+Scandic Norra Bantorget|h||||||1ts|2r1|o
+Scandic Park|h||||||1uy|2wb|o
+Scandic Södra Kajen|h||||||1x5|36v|o
+Scandic no.53|h||||||1t3|2rr|o
+Sheraton Hotel|h||||||1rl|2si|o
+Sjöfartshotellet|h||||||1or|2wh|o
+Skanstulls vandrarhem|ah||||||1lx|2xm|o
+Skeppsbron|h||||||1qa|2w7|o
+Skeppsholmen|h||||||1qf|2zo|o
+Sky Hotel Apartments|h||||||1t1|2fw|o
+Sofo Hotel|h||||||1lz|2xc|o
+Stallmästaregården|h||||||1xy|2ne|o
+Stay Xtra Hotel|h|2||Helsingforsgatan 27|16478||2eq|1ow|o
+Stockholm Hostel|ah||||||1tg|2jx|o
+Stockholm Inn|h||||||1tf|2rx|o
+Strand|h||||||1s5|2wq|o
+Svea Hostel|ah||||||1va|2re|o
+The Sparrow Hotel|h|4|||||1tt|2v7|o
+Thon Hotel Vasa|h||||||1s2|2rw|o
+Time Hotel|h||||||1ws|2p0|o
+Tre små rum|ah||||||1nt|2sx|o
+Unique Hotel|h||||||1tu|2q9|o
+Victory|h||||||1qc|2u7|o
+Villa Källhagen|h||||||1sq|369|o
+Wasa Park|h||||||1ud|2m7|o
+Waterfront Hotel|h||||||1rv|2qv|o
+Welcome Hotel|h||||||2cs|1ba|o
+Zinkensdamm|h||||||1no|2nq|o
+at 108 hotel|h||||||1vm|2r1|o
+Örlogshotellet|h||||||1rz|2wu|o
+Прлживания|ah||||||2dt|1sq|o
+Auberge de jeunesse (nom non renseigné)|ah||||||2dt|1sq|mo
+Chalet (nom non renseigné)|ch||||||1q1|329|mo
+Forenom Service Apartments|ap|||Johannesgatan 12|||1u4|2tp|mo
+@se_autres|56.8|11.7|se|Suède
+Bodensia|h|4|100||||1xmv|252a|o
+Fjällstuga Ritsem|ah||14||||2c9y|18ip|o
+Niehku Mountain Villa|h||14||||2hqr|1dg6|o
+Karesuando Vandrarhem|ah||11|Laestadiusvägen 110|||2htf|2b7t|o
+Hotell Gaspar|h||7||||25j8|2fna|o
+Hotell Bolombolo|h||6||||25ji|2fnd|o
+Anjans Fjällstation|mh||||||1hbp|76j|o
+Arctic Lodge|h||||||2hp9|1duq|o
+Arctic Star Hotel Karesuando|h||||||2hsk|2bcf|o
+Bergstugan|mh||||||jfl|1kx|o
+Big River Camp Hotel & Spa|h||||||1isx|owl|o
+Bredbyns Gästgiveri|h|||Köpmangatan 34|||1fb1|1dfr|o
+Camp Danevall|mh||||||1fcl|lhf|o
+Camp Noppikoski|ah|||Noppikoski 121|||107w|oa1|o
+Citystay Kungsgatan 32|h|||Kungsgatan 32|||1xn1|252u|o
+Dalasjö Vandrahem|ah||||||1nw3|147v|o
+Djupvik Hotell & Restaurang|h||||||3wx|1ds9|o
+Dohnafors vandrarhem|ah||||||||o
+Esso nostalgi-motell|mo||||||1ulg|z1u|o
+Ewas Pensionat|mh||||||1i89|i2n|o
+Filipstad sportsby|mh|||Kalhyttan sportbyn 27|68291||mex|iu4|o
+Fredrikas hotell, jakt och fiskecamp|h||||||1k4v|1fqt|o
+Gamla mejeriet|ah||||||hgw|12p7|o
+Gammbönninga bed & breakfast|mh||||||1hd5|1i5r|o
+Glommersträsk värdshus|mh||||||1tah|1p5m|o
+Grand hotell|h||||||1iez|tr3|o
+Gröna Huset|mh||||||1ge3|11ld|o
+Grövelsjögården|ah||||||14ut|4p7|o
+Holymotors Hostel|ah|||Stugvägen 16|962 02||26bs|1ajw|o
+Hostel Bruksgården|ah||||||1gi1|1rb7|o
+Hotel Nordica|h||||||1ie7|trw|o
+Hotell Bodens Bed & Breakfast|mh||||||1xlh|24wn|o
+Hotell Drottninggatan 11|h||||||1xmk|2522|o
+Hotell Forsen|h||||||1l6o|1ps5|o
+Hotell Klimpfjäll|h||||||1rre|nzu|o
+Hotell Riksgränsen|h||||||2hpl|1dkq|o
+Hotell Storforsen|h||||||1xvq|1vb5|o
+Hotell Wilhelmina|h|||Volgsjövägen 16|||1oee|1267|o
+Hotell Åsgården|h||||||1gbe|s68|o
+Hulfoffgården|h||||||200f|2m6d|o
+Hus Hotell Hunge|h||||||19xg|q0n|o
+Hussborgs herrgård|h||||||17yl|xbc|o
+JonErs gården|mh|||Flärke 339|||1gab|1kps|o
+Jopikgården|ah||||||1vqz|2c9j|o
+Jormliens Fjällgård|mh||||||1p6e|hjd|o
+Junsele Bed & Breakfast|mh|||Köpmangatan 37|||1h7j|13y3|o
+Jänsmässholmens Fjällhotell|h||||||1hv2|gd3|o
+Katterjokk Turiststation|ah||||||2hns|1dv1|o
+Kebnekaise fjällstation|ah||||||2deg|1he3|o
+Kilafors Herrgård|h||||||y4n|11nd|o
+Klimpfjällsgården|mh||||||1rqi|nwt|o
+Kuttainen Lodge|mh||||||2hd2|2dqe|o
+Kvikkjokk Hostel|ah|||Stugvägen 16|96202||26bp|1ajv|o
+Kyrkans Fjällgård Jäkkvik|ah|||Byavägen 4|||21z7|14mt|o
+Lenninge herrgård|mh||||||yus|10jj|o
+Lilla Hotellet|h||||||1odh|128s|o
+Lofsdalens Fjällhotell|h||||||14zp|ca6|o
+Lägergården Solberg|ah|||Kyrkbacken 9|||1hy4|19si|o
+Lövånger Kyrkstad|h||||||1mes|227z|o
+Lövåsgården|h||||||14ia|5ce|o
+Mellansels Hotell & Konferens|h|||Tingshusgatan 6|||1f46|1eyx|o
+Nivå|h||||||1xnx|257d|o
+Pensionat Holmhällar|mh||||||11f|1eu1|o
+Pilgrimshotellet|h||||||1ngr|iuv|o
+Prästgården|ah||||||15ga|ox2|o
+Reception till STF Vilhelmina Kyrkstaden|ah||||||1oei|1272|o
+Riksgränsen Vandrarhem|ah||||||2hq0|1djn|o
+STF Arådalen Fjällstuga|ah||||||1bd4|f2g|o
+STF Björkvattnet Vandrarhem|ah|||Björkvattnet 360 833 98 Gäddede|||1o7k|g4m|o
+STF Stora Karlsö|ah||||||3rx|1cdr|o
+Saloon Corner|h|||Köpmangatan 18|||1h7h|13zk|o
+Sanduddens Barnkollo|ah|||Norrböle 330|||1f8d|1elx|o
+Scandic Hotell|h||||||z43|10a2|o
+Skorpeds Vandrarhem|ah|||Hoppmans väg 7|||1eqp|1bwc|o
+Stop 363|ah||||||1lxw|1p51|o
+Storsätra Fjällhotell|h||||||14nx|4po|o
+The Lodge Torsby|mh||||||qwj|aec|o
+Torpshammars herrgård|mh||||||17rh|zqk|o
+Trollforsens gästgiveri|mh||||||1toq|1cc0|o
+Träkapell i Lillögda|ah||||||1may|1bvs|o
+Tullingsåsgården|mh|||Tullingsås 500|||1i5k|tfo|o
+Turistgården Töcksfors|ah||||||kwg|z9|o
+Tärna Vilt, Scootermotel|mo||||||1wrs|mh2|o
+Vandrarhem Lövånger|ah||||||1meo|227m|o
+Vandrarhem Rantajärvi|ah||||||24e2|2km2|o
+Victoria Gränshotell|h||||||kvq|152|o
+Villa Solberg|ah|||Sagavägen 98|||1hxq|19sr|o
+Vuonatjviken|h||||||22rz|16rp|o
+Vägsjöfors Herrgård|h||||||qwo|adj|o
+Värdshus Bäverholmen|mh||||||216x|11gf|o
+Wäckerlins Bed & Breakfast|mh||||||1to4|1ccn|o
+Wärdshuset Knoppergården Ytterhogdal|h||||||15gv|p01|o
+hablingbo vandrarhem|ah||||||2z6|1eiq|o
+Öyegården|mh||||||18bf|w3b|o
+Nikkaluokta Sarri AB|ch||14||||2d9p|1kf4|mo
+Alva Stugby|ch|||Rangsarve 175|62346||2yh|1f7a|mo
+Appartement touristique (nom non renseigné)|ap||||||14ll|4ro|mo
+Björn & Vildmark, Kvarnberg|ch||||||zsz|og3|mo
+Blåsjöns Fjällcamp - Stugor|ch||||||1q0n|ijk|mo
+Centrumhuset|ch||||||qys|9rl|mo
+Chalet (nom non renseigné)|ch||||||1jco|j13|mo
+Chalet (nom non renseigné)|ch||||||hou|12k1|mo
+Chalet (nom non renseigné)|ch||||||hn2|13q9|mo
+Chalet (nom non renseigné)|ch||||||lhp|332|mo
+Chalet (nom non renseigné)|ch||||||k64|1sz|mo
+Chalet (nom non renseigné)|ch||||||14rx|4pl|mo
+Chalet (nom non renseigné)|ch||||||1mxu|13bq|mo
+Chalet (nom non renseigné)|ch||||||1iek|hht|mo
+Chalet (nom non renseigné)|ch||||||1q6h|jqj|mo
+Chalet (nom non renseigné)|ch||||||178h|12jq|mo
+Chalet (nom non renseigné)|ch||||||2d86|1jhb|mo
+Chalet (nom non renseigné)|ch||||||1192|qj6|mo
+Chalet (nom non renseigné)|ch||||||119c|qhy|mo
+Chalet (nom non renseigné)|ch||||||118y|qi6|mo
+Chalet (nom non renseigné)|ch||||||12lx|qag|mo
+Chalet (nom non renseigné)|ch||||||15k6|5be|mo
+Chalet (nom non renseigné)|ch||||||1wrr|2l10|mo
+Chalet (nom non renseigné)|ch||||||1fq6|i3m|mo
+Finnmarksbaren|ch||||||1169|o1j|mo
+Fjällhalsen Stuguthyrning|ch||||||1cp7|gdh|mo
+Gård Smedjehögen|ch||||||17h8|c2y|mo
+Harundsjöstugan|ch||||||14at|93j|mo
+Hovfjällstoppens stugby|ch||||||qz5|9rr|mo
+Hôtel (nom non renseigné)|h||||||1hr1|iby|mo
+Hôtel (nom non renseigné)|h||||||1f8v|144g|mo
+Hôtel (nom non renseigné)|h||||||2af8|1fcw|mo
+Johannsens Fjällstugor|ch||||||214w|128w|mo
+Johans Stugor (Långstrandsforsen)|ch||||||1gpp|1gys|mo
+Jäckviks Stugby|ch||||||21xr|14ns|mo
+Kalvträsk Vildmarkscamp|ch||||||1oq1|1qbs|mo
+Katrinagården|ch||||||1fr4|1b6k|mo
+Katterjåkk Apartments|ap||||||2hp7|1dus|mo
+Kronstugan|ch||||||15j2|5hl|mo
+Kvarnforsens stuguthyrning|ch||||||1hxl|1gfx|mo
+Långforsen (stuga och bastu)|ch||||||1z60|277b|mo
+Långvattnet uthyrningsstuga|ch||||||1grl|1imf|mo
+Maison d'hôtes (nom non renseigné)|mh|||Rotorvägen 12a / 14b|||1xi4|2503|mo
+Mjölkbäcken|ch||||||1zru|oa0|mo
+Motel (nom non renseigné)|mo||||||rf5|9e0|mo
+Nygården Jakt & Fritid|ch||||||1fmx|gu5|mo
+Rosa Huset|ap||||||rqt|c5p|mo
+Rostujávri Wilderness Camp|ch||||||2k46|1wc9|mo
+Skalmsjö uthyrningsstuga|ch||||||1fqg|1as9|mo
+Skårkistugan|ch||||||28t4|1b4w|mo
+Stora Blåsjöns Stugby|ch||||||1q13|idu|mo
+Stuga för uthyrning|ch||||||29ka|27sp|mo
+Sundbergsholmen|ch||||||1ykg|28cu|mo
+Västerbäcken|ch||||||14pm|4q6|mo
+Yttersjön (vindskydd)|ch||||||1loy|1pmj|mo
+abborr|ch||||||1klq|17ws|mo
+@se_goteborg|57.5|11.6|se|Göteborg
+Gothia Towers|h||1200|Mässans Gata 24|412 51||1iv|303|o
+Clarion Hotel Post|h|5|540|Drottningtorget 10|411 03||1lt|2w7|o
+Clarion Hotel Draken|h||474|2|413 04||1jw|2py|o
+Liseberg Grand Curiosa Hotel|h||457|1|41263||1ha|31f|o
+Scandic Europa|h||456|Nils Ericsonsgatan 21|||1lu|2uy|o
+Scandic Göteborg Central|h||451|Vikingsgatan 7|411 04||1na|2v9|o
+Radisson Blu Scandinavia|h||355|Södra Hamngatan 59-65|41106||1li|2vk|o
+Scandic Opalen|h||354|Engelbrektsgatan 73|412 52||1jy|2yx|o
+Scandic Crown|h||338|Polhemsplatsen 3|411 11||1lu|2x0|o
+Comfort Hotel Panorama|h||336|Eklandagatan 51,53|412 61||1go|2zo|o
+Elite Park Avenue|h||326||||1j4|2x3|o
+Clarion Hotel Karlatornet|h||300||||1me|2m9|o
+Hyatt Place Gothenburg Central|h|4|300|Nils Ericsonsgatan 4|411 03||1m3|2vh|o
+Scandic Rubinen|h||292||||1ji|2wj|o
+Comfort Hotel Göteborg|h||289|1|411 21||1l7|2ro|o
+Radisson Blu Riverside Hotel|h||265|Lindholmspiren 4|417 56||1lr|2mp|o
+Quality Hotel 11|h||259||||1jv|2f7|o
+The Pier|h||254|Pumpgatan 5|41755||1mi|2ot|o
+Spar Hotel Majorna|h|3|212|Karl Johansgatan 66-70|414 55||1i9|2he|o
+Hotel Riverton|h|4|210|Stora Badhusgatan 26|||1km|2r1|o
+Hotel Opera|h||198|Nils Ericsonsgatan 23|41103||1lq|2v3|o
+Home Hotel Odin|h||180|Odinsgatan 8|||1m2|2xb|o
+Hotel Liseberg Heden|h||179|Sten Sturegatan 1|411 39||1k0|2xx|o
+Spar Hotel Gårda|h|3|170|Norra Kustbanegatan 15|416 64||1md|320|o
+Quality Hotel Waterfront|h||151|Klippan 1|41451||1gx|2dh|o
+Arken Hotel & Art Garden Spa|h||149|Oljevägen 100|||1ij|1r8|o
+Home Hotel Mektagonen|h||149|Falkenbergsgatan 3|41285||1ed|33d|o
+Elite Plaza|h||127|Västra Hamngatan 3|||1kz|2ss|o
+First Hotel Kviberg|h||121|Krutvägen 2|||1u6|3ce|o
+Quality Hotel Winn|h||121||||1s0|2xr|o
+Apple Hotel|h||116|Torpavallsgatan 6|416 73||1qh|3cd|o
+Scandic No. 25|h||112||||1m9|2xw|o
+Hotel Lorensberg|h||110|Berzeliigatan 15|412 53||1j8|2yi|o
+Comfort Hotel City|h||102|Drottninggatan 63-65|411 07||1lb|2va|o
+Avalon Hotel|h||101||||1ko|2ua|o
+Hotel Bellora|h|4|97|Kungsportsavenyen 6|411 36||1jz|2vu|o
+Hotel Royal|h||76||||1lc|2ve|o
+Hotel Eggers|h||70|Drottningtorget 2,4|41103||1lt|2ve|o
+Hotel Flora|h||65||||1kc|2tk|o
+Hotel Pigalle|h||60||||1li|2v0|o
+Hotel Örgryte|h|3|59|Danska Vägen 70|41659||1m5|353|o
+Hotell Arena|h|3|58|Baldersgatan 4|41102||1m4|2z7|o
+Hotell Göta Avenyn|h||58|Lorensbergsgatan 8|41136||1jq|2wj|o
+Hotel Center|h|3|55|Stora Badhusgatan 28|411 21||1kj|2qx|o
+Hotel Poseidon|h||48|Storgatan 33|411 38||1jl|2ur|o
+Hotel Vasa|h||48|Viktoriagatan 6|411 25||1j9|2th|o
+Göteborgs Vandrarhem|ah||47|Mölndalsvägen 23|412 63||1gj|31k|o
+Best Western Tidbloms Hotel|h||42|Olskroksgatan 23|416 66||1oi|33c|o
+Hotell Barken Viking|h|3|36|Lilla Bommens Torg 10|411 04||1n4|2tj|o
+Hotell Onyxen|h||34|Sten Sturegatan 23|412 52||1jd|2z3|o
+Hotel Vanilla|h||32||||1kz|2tx|o
+Göteborgs Mini-Hotel|ah||30|Tredje Långgatan 31|413 27||1j3|2o2|o
+Hotell Kusten|h||28||||1ht|2g9|o
+Hotell Villan|h||28|Sjöportsgatan 2|41764||1jw|2fk|o
+Hostel Snoozemoore|ah||18||||1ou|2ou|o
+Ewa & Maude Hotel|h||16|Askimsgatan 10|41319||1ex|2ql|o
+Hotell Maria Eriksson|h||12||||1j5|2w1|o
+Annes Hus|h|||Hjulmakaregatan 35|412 61||1g2|304|o
+Aprikosen B&B|mh|||Muraregatan 5|41128||1hp|2so|o
+Backa|ah||||||1r5|2p7|o
+City Lägenhetshotell|h||||||1gn|31e|o
+Design Apartments|h||||||1l8|2vb|o
+Dorsia|h||||||1ku|2v9|o
+Eklinds Rum och Trädgård|mh|||Kopparslagaregatan 4|||1gb|2zy|o
+Good Morning+ Göteborg City|h|||Gullbergs Strandgata 15B|||1o2|2vl|o
+Gothenburg City B&B|mh||||||1ki|2tq|o
+Hotel Torslanda Studios|h||||||1m2|1e1|o
+Hotell & Vandrarhem 10|ah|||Göteborgsvägen 64|||1sh|3mq|o
+Hotell Allén|h|||Parkgatan 10|41138||1kl|2wl|o
+Jacy'z|h|||Drakegatan 10|||1l5|31a|o
+Kastanjebacken|mh|||Härlandavägen 27|||1p3|39u|o
+Kfum|ah||||||1n8|30w|o
+Kvibergs vandrarhem & stugby|ah||||||1tr|3ba|o
+La Mare Resort|h||||||1ph|2wh|o
+Le Mat B&B|h||||||1jl|2wq|o
+Linné Hostel|ah|||Vegagatan 22|41309||1hz|2os|o
+Linnéplatsens Hotell & Vandrarhem|ah|||Linnéplatsen 8|41310||1gz|2px|o
+Lisebergsbyn vandrarhem|ah||||||1kj|3bo|o
+Masthuggsterrassens Vandrarhem|ah|||Andra Långgatan 44|413 27||1j2|2n4|o
+SGS Veckobostäder|h||||||1g2|30w|o
+STF Vandrarhem|ah|||Stigbergsliden 10|414 63||1jc|2lr|o
+Scandic Go, Lilla Bommen 5|h|||Lilla Bommen 5|||1mz|2u6|o
+Slottsskogens Vandrahem & Hotell|ah|||Vegagatan 21|41311||1hh|2on|o
+Spoton|ah||||||1h2|30z|o
+Torpet Mon|mh||||||1jp|3d1|o
+Torslanda Hotel Apartment|h||||||1ng|1ep|o
+WOW Apartments|mh|||Föreningsgatan 9|41127||1i0|2su|o
+Waterfront Cabins|h|||Kvillepiren 12|417 79||1nt|2qg|o
+Appartement touristique (nom non renseigné)|ap|||Lagmansgatan 17F|41653||1nm|3aw|mo
+@se_karlskrona|55.9|15.4|se|Karlskrona
+Scandic Hotel Karlskrona|h|4|180|Skeppsgossegatan 2|37136||20w|1de|o
+4:ans Villa Södra Strand B&B|mh|||Södra Strandgatan 4|371 38||23z|1eb|o
+Allans på Ytterön|mh|||Ytterön|371 91||1if|2vq|o
+Birgittas B&B|mh|||Kapellgatan 11|371 38||24b|1e5|o
+Boråkra B&B|mh|||Boråkravägen 12|371 91||2hr|1dx|o
+Brewery Hotel|h|3||Alamedan 10|371 31||1zz|1h3|o
+Drottninggatans Vandrarhem - Karlskrona|ah|||Drottninggatan 39|371 32||212|1h5|o
+Fregatten Bed & Breakfast|mh|||Fregattgatan 27|371 36||214|1c9|o
+Gula Huset - Nicklastorp GK|ah|||Nicklastorp 1|371 91||2ik|14v|o
+Home Hotel Carlscrona|h|||Skeppsbrokajen 2|371 33||226|1gx|o
+Hotell Angöringen|h|||August Palmgrens väg 3|371 49||2d5|1vv|o
+Hotell Aston|h|3||Landbrog 1|371 34||20v|1fa|o
+Hotell Conrad|h|||Västra Köpmansgatan 12|371 34||21h|1ex|o
+Hotell Conrad företagslägenheter|h||||||20g|1ek|o
+Hotell Siesta|h|||Borgmästaregatan 5|371 31||20e|1fa|o
+Hotell på hörnet|h|||Nya Skeppsbrogatan 1|371 14||21p|1gf|o
+JA Hotell|h|||Borgmästaregatan 13|371 35||20n|1f0|o
+Karlskrona Hostel|ah|||Borgmästaregatan 5|371 31||20d|1fa|o
+Karlskrona Stadshotell|h|||Ronnebygatan 37-39|371 31||20s|1ga|o
+Logi Gärskullen|ah|||Aklejavägen|37154||298|1t0|o
+På Hörnet Vandrarhem|ah|||Nya Skeppsbrogatan 1|371 33||21q|1gd|o
+STF Kronohäktet Hostel|ah|||Bastionsgatan 14|371 32||20c|1j1|o
+Skärva Herrgård B&B|mh|||Skärva 2|371 91||2bq|1c0|o
+Stay Hotel|h|||Ronnebygatan 26|371 33||20u|1gq|o
+Studio Living - Lägenhetshotell|ap|||Kilströmskajen 3|37136||216|1bp|o
+Werstorp B&B|mh|||Verstorp 1|371 91||2by|191|o
+Artillerist|ch|||Dragsövägen 32|||24l|1a3|mo
+Chalet (nom non renseigné)|ch|||1|||240|1al|mo
+Chalet (nom non renseigné)|ch|||Dragsövägen 26|||24h|1a2|mo
+Korvetten|ch|||Dragsövägen 37|||24q|1a2|mo
+Kustartilleristen|ch|||Dragsövägen 38|||24r|1a2|mo
+Kålö Sjösport&stugförenings klubbstuga|ch||||||25y|1d9|mo
+Maskinisten|ch|||Dragsövägen 35|||24o|1a2|mo
+Minören|ch|||Dragsövägen 36|||24p|1a2|mo
+Navigatören|ch|||Dragsövägen 33|||24m|1a3|mo
+Signalisten|ch|||Dragsövägen 34|||24n|1a2|mo
+Stuga 1|ch||||||250|1cq|mo
+Stuga 10|ch||||||25r|1cs|mo
+Stuga 11|ch||||||25t|1cv|mo
+Stuga 12|ch||||||25x|1cw|mo
+Stuga 13|ch||||||25u|1d2|mo
+Stuga 14|ch||||||25u|1de|mo
+Stuga 15|ch||||||25x|1di|mo
+Stuga 16|ch||||||25x|1dc|mo
+Stuga 17|ch||||||25v|1dd|mo
+Stuga 19|ch||||||25t|1d2|mo
+Stuga 2|ch||||||253|1cw|mo
+Stuga 20|ch||||||25v|1db|mo
+Stuga 21|ch||||||25t|1d9|mo
+Stuga 22|ch||||||25u|1cz|mo
+Stuga 23|ch||||||25x|1d2|mo
+Stuga 25|ch||||||25p|1d9|mo
+Stuga 26 Blåsut|ch||||||25f|1cw|mo
+Stuga 27|ch||||||24z|1cz|mo
+Stuga 3|ch||||||253|1ct|mo
+Stuga 4|ch||||||257|1cu|mo
+Stuga 5|ch||||||253|1d3|mo
+Stuga 6|ch||||||25q|1cr|mo
+Stuga 7|ch||||||25b|1ct|mo
+Stuga 8|ch||||||25m|1cu|mo
+Stuga 9|ch||||||25s|1cu|mo
+Stuga18|ch||||||25y|1dh|mo
+Stuga24|ch||||||25u|1d7|mo
+Ubåten|ch|||Dragsövägen 39|||24s|1a2|mo
+@se_asarum|56.1|14.7|se|Asarum
+Mormors Bakeri|mh|||Nötabrånevägen 28|374 91||104|1ak|o
+Ringamålagården B&B|mh|||Ringamålavägen 605|374 92||1rk|1ci|o
+Solsta Tower|h|||Offerkällevägen 10|374 50||sz|10g|o
+Stiftsgården Södra Hoka|h|||Hokavägen 396-47|374 51||17x|147|o
+Chalet (nom non renseigné)|ch||||||13i|15z|mo
+F02 Ekudden|ch||||||11i|16i|mo
+F06 Björkudden|ch||||||133|15v|mo
+F12 Solviken|ch||||||137|15y|mo
+N01|ch||||||10s|16g|mo
+N02|ch||||||10t|16d|mo
+N03|ch||||||10v|16b|mo
+N04|ch||||||10y|16b|mo
+N05|ch||||||110|16c|mo
+N06|ch||||||113|16d|mo
+N07|ch||||||115|16e|mo
+N08|ch||||||117|16g|mo
+N09|ch||||||119|16i|mo
+N10|ch||||||10u|16i|mo
+N11|ch||||||10w|16h|mo
+N12|ch||||||10y|16h|mo
+N13|ch||||||110|16h|mo
+N14|ch||||||113|16i|mo
+N15|ch||||||115|16j|mo
+N16|ch||||||117|16k|mo
+S01|ch||||||zq|16j|mo
+S02|ch||||||zo|16l|mo
+S03|ch||||||zo|16i|mo
+S04|ch||||||zk|16h|mo
+S05|ch||||||zi|16j|mo
+S06|ch||||||zh|16g|mo
+S07|ch||||||zd|16h|mo
+S08|ch||||||zd|16k|mo
+S09|ch||||||zb|16i|mo
+S10|ch||||||z9|16k|mo
+S11|ch||||||za|16n|mo
+S12|ch||||||z8|16o|mo
+S13|ch||||||zr|16f|mo
+S14|ch||||||zo|16e|mo
+S15|ch||||||zn|16c|mo
+S16|ch||||||zk|16c|mo
+S17|ch||||||zj|16a|mo
+S18|ch||||||zh|16b|mo
+S19|ch||||||zd|16c|mo
+S20|ch||||||zb|16b|mo
+S21|ch||||||za|16d|mo
+S22|ch||||||z7|16i|mo
+S23|ch||||||z6|16j|mo
+S24|ch||||||z5|16m|mo
+Sörgården Fritidsanläggning|ch|||Elsebrånevägen|374 91||1c2|1op|mo
+@se_varberg|56.9|12.0|se|Varberg
+Hotell Gästis|h||70|Borgmästaregatan 1|432 41||1lj|1x9|o
+Anna’s Bed & Kitchen|mh||||||18z|2er|o
+Eja Märtas vandrarhem|ah||||||156|292|o
+Fästningens vandrarhem|ah||||||1lj|1ur|o
+Home Hotel Fregatten|h|||Skeppsgatan 6|432 44||1lq|1wg|o
+Hotel Blanka|h||||||1lp|1x7|o
+Hotell & Omklädning|h||||||19n|2p7|o
+Hotell & Restaurang|h||||||19h|2p9|o
+Hotell Havanna|h|||Krabbes väg 4|43252||1jr|1wi|o
+Johnssons Villa|mh||||||18o|2eu|o
+Moarnas Bed & Breakfast|ah||||||14p|2qz|o
+Pensionat havet|h||||||17c|23t|o
+STF Vandrarhem Vare|ah||||||18v|2ei|o
+Strandgården|h||||||1ob|1mp|o
+Varbergs Kusthotell|h|||Nils Kreugers väg 5|432 53||1gf|1vk|o
+Varbergs Stadshotell & Asia Spa|h||||||1l1|1xc|o
+Västervåg|ah||||||1oz|1jf|o
+ApelvikStrand|ap||||||1eb|212|mo
+Stuga 1|ch||||||1g3|1wt|mo
+Stuga 10|ch||||||1fv|1xl|mo
+Stuga 2|ch||||||1g4|1wt|mo
+Stuga 3|ch||||||1g4|1ws|mo
+Stuga 4|ch||||||1g5|1ws|mo
+Stuga 5|ch||||||1fr|1xl|mo
+Stuga 6|ch||||||1ft|1xl|mo
+Stuga 7|ch||||||1ft|1xl|mo
+Stuga 8|ch||||||1fu|1xl|mo
+Stuga 9|ch||||||1fu|1xl|mo
+Valen 41/42|ch||||||1ft|1wp|mo
+Valen 43/44|ch||||||1ft|1wo|mo
+Valen 45-46|ch||||||1fu|1wp|mo
+Valen 47/48|ch||||||1ft|1wq|mo
+Valen 49/50|ch||||||1fu|1wr|mo
+Valen 51/52|ch||||||1fv|1wp|mo
+Valen 53/54|ch||||||1fw|1wq|mo
+Valen 55/56|ch||||||1fv|1ws|mo
+Valen 57/58|ch||||||1fy|1ws|mo
+Valen 59/60|ch||||||1fy|1wq|mo
+Valen 61/62|ch||||||1fz|1wq|mo
+Valen 63/64|ch||||||1fz|1wr|mo
+Valen 65/66|ch||||||1g0|1wr|mo
+Valen 67/68|ch||||||1g0|1wq|mo
+Valen 69/70|ch||||||1g1|1wp|mo
+Valen 71/72|ch||||||1g1|1wr|mo
+@se_malmo|55.4|12.8|se|Malmö
+Malmö Arena Hotel|h|3|395|Hyllie boulevard 2|||1a0|1cu|o
+Quality Hotel View|h||302|Hyllie stationstorg 29|21532||18z|1cy|o
+Story Hotel Studio Malmo, Part of JDV by Hyatt|h|4|95|1|21119||1mu|1i8|o
+Best Western Hotel Jägersro|h|||Jägersrovägen 160|||1b0|20q|o
+Best Western Hotel Royal|h||||||1le|1ia|o
+Best Western Plus Park City|h|||Sjömansgatan 2|21119||1ma|1e2|o
+Clarion Hotel Malmö Live|h|||Dag Hammarskjölds torg 2|||1ll|1i0|o
+Comfort Hotel Malmö|h|||Carlsgatan 10C|211 20||1mn|1ju|o
+Continental Hotel|h|||Hospitalsgatan 2|211 33||1kr|1ic|o
+Elite Hotel Esplanade|h||||||1l3|1ix|o
+Elite Hotel Plaza|h|||Gustav Adolfs torg 49|201 80||1kg|1jd|o
+Elite Hotel Savoy Malmö|h|||Norra Vallgatan 62|21122||1lp|1jm|o
+First Hotel Garden|h||||||1ku|1km|o
+First Hotel Jörgen Kock|h|||Jörgen Kocksgatan 3|||1mq|1jf|o
+Goodmorning+ Hotel Malmö|h|||Stadiongatan 21|217 62||1eb|1hr|o
+Grand Circus Hotel|h|||Södra Bulltoftavägen 51|||1kl|1vu|o
+Henrik Smith Residence|ah||||||1jc|1nh|o
+Home Hotel Baltzar|h|||Baltzarsgatan 45|||1kv|1k2|o
+Home Hotel Temperance|h|||Engelbrektsgatan 16|211 33||1kn|1j4|o
+Hotel Kramer|h||||||1lh|1je|o
+Hotel Noble House|h|||Per Weijersgatan 6|211 34||1kk|1jh|o
+Hotel Scandic Triangeln|h|||Triangeln 2|21143||1ik|1jy|o
+Hotell Norrvalla|h||||||1lt|1ky|o
+MJs|h|||Mäster Johansgatan 13|||1l7|1iy|o
+Moment Hotels|h|||Norra Vallgatan 54|||1lq|1k0|o
+Mäster Johan|h||||||1l7|1ix|o
+Ohboy Hotell|h|||Lilla Varvsgatan 24|21175||1ni|1ex|o
+Quality Hotel The Mill|h|||Amiralsgatan 19|||1jg|1lm|o
+Radisson Blu|h|||Östergatan 10|||1lp|1lp|o
+Rut & Ragnars Vandrarhem AB|ah|||Nobelvägen 113|214 33||1hz|1po|o
+Scandic Sankt Jörgen|h|||Stora Nygatan 35|211 37||1kj|1k2|o
+Scandic Stortorget|h|||Stortorget 15|||1l5|1ja|o
+Sky Hotel Malmö City|h||||||1ju|1ko|o
+Teaterhotellet|h|3||Fersens väg 20|||1iv|1io|o
+The Bishop’s Arms|h|||Adelgatan 7|||1ln|1jx|o
+The Mayfair Hotel tunneln|h||||||1lk|1jz|o
+The More Hotel|h||||||1hz|1ld|o
+The More Hotel|h|||Lilla Varvsgatan 26|21175||1nk|1f8|o
+The Nooq Malmö|h|||Stora Varvsgatan 10|21119||1mx|1gj|o
+Unity Malmö|h|||Nobelvägen 127A|21214||1j0|1qe|o
+Chalet (nom non renseigné)|ch||||||1a3|34r|mo
+Maison d'hôtes (nom non renseigné)|mh|||41|||1ev|1db|mo
+Rönnen International Housing|ap|||Rönnblomsgatan 6A|212 16||1jv|1rw|mo
+@se_ostersund|63.0|14.2|se|Östersund
+Quality Hotel Frösö Park|h|4|139||||1he|27p|o
+Clarion Hotel Grand|h|||Prästgatan 16|||1dz|3d7|o
+Gamla Teatern|h||||||1cm|3ee|o
+Hotel Emma|h||||||1di|3df|o
+Hotel Zäta|h||||||1dc|3dc|o
+Hotell Jemtlandia|h|||Storgatan 64|83133||1bu|3d4|o
+Hotell Jämteborg|h||||||1ce|3d0|o
+Hotell Stortorget|h|||Prästgatan 17|||1dy|3db|o
+Hotell ett|h|||Kärfältets centrum|83138||1d3|3n9|o
+Hotell Östersund|h|||Kyrkgata 70|||1cn|3dv|o
+Jamtli Vandrarhem|ah|||Museiplan|||1g0|3cw|o
+Nya Pensionatet|mh||||||1bt|3dn|o
+Pensionat Björnen|mh||||||1bv|3d4|o
+Pensionat Svea|mh||||||1ci|3d4|o
+STF Östersund Ledkrysset Vandrarhem|ah|||Biblioteksgatan 25|83141||1di|3ft|o
+Scandic Syd|h|||Krondikesvägen 97 B|83146||188|3n8|o
+Sure Hotel Älgen|h||||||1bz|3d7|o
+Verkö Slott|h||||||19s|vo|o
+Wilhelmsberg, kurs- och lägergård|ah||||||13q|15b|o
+Östbergsgården|h||||||1d0|34k|o
+Arctura Lodge & Konferens|ap||20|ÖSK-vägen 10|83143||1gq|3kj|mo
+1|ch||||||33j|611|mo
+2|ch||||||33k|611|mo
+3|ch||||||33l|611|mo
+4|ch||||||33m|60z|mo
+5|ch||||||33m|60x|mo
+501|ch||||||1bi|2lv|mo
+502|ch||||||1bi|2lv|mo
+503|ch||||||1bh|2lv|mo
+504|ch||||||1bh|2lv|mo
+505|ch||||||1bg|2lv|mo
+506|ch||||||1bf|2lq|mo
+507|ch||||||1be|2lp|mo
+508|ch||||||1be|2lp|mo
+510|ch||||||1bd|2lr|mo
+6|ch||||||33l|60u|mo
+7|ch||||||33m|612|mo
+8|ch||||||33n|612|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Midgårdsgatan 10|83145||190|3j1|mo
+Chalet (nom non renseigné)|ch||||||1bk|2ks|mo
+Chalet (nom non renseigné)|ch||||||2gu|55j|mo
+Chalet (nom non renseigné)|ch||||||2gg|561|mo
+Chalet (nom non renseigné)|ch||||||1b0|2m1|mo
+@se_uppsala|59.6|17.3|se|Uppsala
+Home Hotel Uppsala|h||90|Storgatan 30|75331||209|2ob|o
+Sejour Skokloster Wärdshus|h||75||||to|2h4|o
+Sunnersta Herrgård|h||37|Sunnerstavägen 24|75651||1jy|2s8|o
+Akademihotellet|h|||Övre Slottsgatan 5|||1z8|2ju|o
+Arenahotellet|h|||Edith Södergransgata 6|75460||26x|2rw|o
+Best Western Hotel Svava|h||||||1zp|2nl|o
+Best Western Uppsala|h|||Trädgårdsgatan 5a|||1zd|2l9|o
+Björkdala gård|mh||||||12s|1jw|o
+Clarion Hotel Gillet|h||||||20e|2ls|o
+Duvan Hotel|h||||||1yx|2of|o
+Elite Hotel Academia|h|||Suttungs Gränd 6|75319||1zc|2ot|o
+Foundry Hotel Apartments|h|||Östra Ågatan 95|753 18||1x4|2p4|o
+Gammel-Gränome vandrarhem och hembygdsgård|ah||||||307|56l|o
+Golf Uppsala|h||||||1n1|1j3|o
+Grand Hotel Hörnan|h|||Bangårdsgatan 1|75320||1z8|2mm|o
+Gästhem Samariten|mh||||||1yy|2ou|o
+Hostel Fyristorg|ah|||Fyristorg 8|||1zo|2le|o
+Hotel Uppsala|h||||||20p|2lt|o
+Hotel Von Kraemer|h||||||1wz|2l5|o
+Hotell & Vandrarhem Centralstationen|ah|||Bangårdsgatan 13|||1zl|2nj|o
+Hotell & Vandrarhem Kungsängstorg|h|||Kungsängstorg 6|||1yt|2ol|o
+Hotell Botanika|h|||Skolgatan 45|||20z|2kl|o
+Hotell Fyrislund|h||||||1xv|31d|o
+Hotell Stella|h|||Sankt Johannesgatan 31C|75233||1z4|2gt|o
+Hågadalens Hostel & Vandrarhem|ah|||Vårdsätravägen 71|||1ld|2d0|o
+Krusenberg herrgård|h||||||11k|2nu|o
+Kvarntorget Hotell & Hostel|ah||||||222|2ow|o
+Radisson Blu Hotel, Uppsala|h|||Stationsgatan 4|||1zz|2om|o
+Scandic Hotel|h|||Gamla Uppsalagatan 50|754 25||24m|2mh|o
+Scandic Uplandia|h||||||20c|2m3|o
+Svartbäckens vandrarhem|ah|||Vattholmavägen 16 C|754 19||243|2li|o
+Uppsala City Hostel|ah|||Sankt Persgatan 16|||20d|2mb|o
+Villa Anna|h|||Odinslund 3|||1zd|2k3|o
+Chalet (nom non renseigné)|ch||||||45r|3qk|mo
+Chalet (nom non renseigné)|ch||||||455|3qo|mo
+Fyrishovs stugby|ch||||||23f|2fh|mo
+Motel (nom non renseigné)|mo||||||22h|2li|mo
+@se_ingmarso|59.3|18.5|se|Ingmarsö
+STF Finnhamns Vandrarhem|ah||28|Finnhamns Brygga|130 25||1dv|2hw|o
+Gula huset - Ingmarsö B&B|mh||5||||1c9|1ys|o
+Röda huset|mh||3||||1ca|1yv|o
+Ingmarsö B&B|mh||||||1ca|1yw|o
+Möja Värdshus|mh||||||tn|2yy|o
+Rydströmsvarv|ah||||||tg|24o|o
+STF Siaröfortet Vandrarhem|ah||||||1yp|y8|o
+STF Vandrarhem|ah||||||16n|2i0|o
+Sommargården Finnhamn|ah||||||1dj|2fn|o
+Svartsö Skärgårdshotell & Vandrarhem|ah||||||17r|1dc|o
+Särsö  - Ingmarsö B&B|mh||||||1c9|1z1|o
+Äpplarö - Ingmarsö B&B|mh||||||1c9|1z0|o
+18 Skötkobben|ch||2|18|||1em|2ex|mo
+1|ch||||||1ez|2fb|mo
+11|ch|||11|||1el|2e3|mo
+13|ch|||13|||1ej|2e5|mo
+14|ch|||14|||1ei|2e9|mo
+15|ch|||15|||1em|2ee|mo
+17 Fjärdhällan|ch|||17|||1eo|2ev|mo
+21 Ägglösen|ch|||21|||1eg|2ec|mo
+23 Storskär|ch|||23|||1ei|2ef|mo
+24|ch|||24|||1ej|2ek|mo
+25 Klippingen|ch|||25|||1ei|2ep|mo
+26 Ekholmen|ch|||26|||1eh|2ei|mo
+27 Byholmen|ch|||27|||1ef|2ek|mo
+28 Lokholmen|ch|||28|||1ef|2eo|mo
+29 Finnkobben|ch|||29|||1ee|2er|mo
+30 Korskobben|ch|||30|||1ed|2et|mo
+4|ch||||||1f0|2f8|mo
+5|ch||||||1ey|2f3|mo
+Chalet (nom non renseigné)|ch||||||1dw|2hc|mo
+Chalet (nom non renseigné)|ch||||||1ef|2e9|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1lu|2rv|mo
+Prickgrund|ch||||||1ek|2em|mo
+Svartsö sjöbodar|ch||||||12c|17f|mo
+@se_norrkoping|58.4|15.8|se|Norrköping
+Hotel President|h||78|Vattengränden 11|602 22||1hw|2xy|o
+Abborrebergs Veranda|ah||||||1m3|3nc|o
+Best Western Princess Hotel|h|||Skomakaregatan 8|||1fw|2zj|o
+Borgs Villahotell|h|||Odensgatan 27|603 37||1ei|2s4|o
+Brådtom Sluss slusscafé & stugor|ah||||||u3|1sk|o
+Centralstationens Hotell & Vandrarhem|ah||||||1ij|2ye|o
+Comfort Hotell Norrköping|h|||Saltängsgatan 29|||1i9|312|o
+Elite Grand Hotell|h||||||1hm|2zd|o
+First Hotel Central|h||||||1hg|2zy|o
+Getå turisthotell|h||||||226|3t8|o
+Hotel Best Guest|h||||||1fp|2zt|o
+Hotel Centric|h|3||Gamla Rådstugugatan 18-20|||1h3|2z0|o
+Hotel Drott|h||||||1h8|2xf|o
+Hotell Kneippen|h|||Kneippgatan 7|||1fp|2sd|o
+Hotell Nordic|h||||||1io|2ve|o
+Kolmården Apartments|ah||||||2i4|4r5|o
+Kolmårdens vandrarhem|ah||||||24g|4cs|o
+Marmorbrukets herrgård|h||||||20j|4tp|o
+Pronova Hotell & Vandrarhem|ah||||||1gd|2vp|o
+STF Vandrarhem Norsholm/Kapten Billes|ah||||||ts|1cj|o
+Sandvik Gård|h||||||36y|21h|o
+Scandic Norrköping Nord|h|||Järngatan 17|||1or|2sd|o
+Scandic Strömmen|h|||Slottsgatan 99|||1i5|2z7|o
+Strand hotell|h||||||1hm|2z5|o
+Södra hotellet|h|||Södra Promenaden 142|602 31||1fg|32v|o
+Tallbackens Gård vandrarhem|ah|||Finspångsvägen|60580||1w9|1zk|o
+The Lamp Hotel|h||||||1h1|2zp|o
+Turistgården|ah|||Ingelstagatan 31|||1jr|2w9|o
+VANDER Inre Hamnen|h||||||1ia|33l|o
+Vattengrändens Vanderhem&Hotel|ah||||||1hq|2xz|o
+Vildmarkshotellet|h||||||1zt|511|o
+Villa Fridhem|h||||||22y|3j5|o
+Chalet (nom non renseigné)|ch|||Oscarshällsbacken (Mona)|||23c|42d|mo
+Ljuragatan 123|ap|||Ljuragatan 123|||1du|346|mo
+@se_visby|57.2|18.0|se|Visby
+Hotell S:t Clemens|h||30|Smedjegatan 3|||3f2|2a6|o
+Kalk Hotel|h||21|Strandgatan 13|62156||3e9|298|o
+Kallenbergs Villa|h||9||||365|1wn|o
+Best Western Solhem|h|||Solhemsgatan 3|621 58||3cs|27m|o
+Best Western Strand Hotel|h||||||3eo|29a|o
+Björkhaga strandby|mh||||||1kx|1bo|o
+Clarion Hotel|h||||||3du|28t|o
+Donners Hotel|h||||||3dv|28z|o
+First Hotel Kokoloko|h|||Söderväg 56A|621 58||3ad|263|o
+Fridhems pensionat|h|||Högklint Fridhemsvägen 54|622 61||337|1o8|o
+Gannarve Hotel Och Restaurang|h||||||159|1h5|o
+Gutestugan/Stenkumla vandrarhem|ah||||||2o9|1s3|o
+Hotel Slottsbacken|h||||||3d7|28e|o
+Hotel Stelor|h|||Västergarn Stelor 117|62230||1wt|13g|o
+Hotel Villa Alma|h||||||3el|28m|o
+Hotell Breda Blick|h||||||3fh|2ad|o
+Hotell Repet|h||||||3dx|2ak|o
+Hotell Stenugnen|h||||||3dq|28g|o
+Hotell Villa Borgen|h||||||3d6|29g|o
+Jernvägshostel|ah|||Adelsgatan 9|||3d7|29g|o
+Lindgården|h|||Mellangatan 29|621 56||3eh|29n|o
+NOVI Ressort Visby|h|||Sankt Göransgatan 31|62155||3hu|2d6|o
+Pensionat Warfsholm|ah||||||1gu|1gz|o
+Quality Hotel Visby|h|3||Färjeleden 3|621 58||3by|25w|o
+STF Vandrarhem Visby/Rävhagen|ah||||||3af|2k0|o
+STF Visby Lägenhetshotell|h||||||3by|2cq|o
+Scandic Hotels|h||||||3ce|26e|o
+Tofta Strandpensionat|h|||Solbacksvägen 19|||28r|104|o
+Uncle Joe's|ah|||Langs väg 2|621 50||37e|26x|o
+Visby fängelse|ah|||Skeppsbron 1|621 57||3d4|27c|o
+Wisby hotell|h|||Strandgatan 6|621 57||3dt|28u|o
+Hôtel (nom non renseigné)|h||29||||35q|1wc|mo
+Chalet (nom non renseigné)|ch||||||3kg|2hu|mo
+The Greathouse Project|ap||||||1pb|15x|mo
+@se_orebro|58.9|14.9|se|Örebro
+Clarion Hotel|h|4|136|Kungsgatan 14|702 11||2ux|2f6|o
+City Central|h|||Järnvägsgatan 22|703 62||2wq|2gl|o
+City Hostel|ah|||Drottninggatan 46|702 22||2u1|2d4|o
+Elite Stora Hotellet|h||||||2vp|2f2|o
+Elite city hotel|h||||||2uf|2er|o
+Eurostop|h|||Boglundsgatan 2|701 19||324|2cj|o
+First Hotel Örebro|h||||||2ws|2fv|o
+Frövi Hotel|h||||||4dk|3ki|o
+Good Morning Örebro|h|||Stenbackevägen 2|702 25||2s2|2aa|o
+Göta|h||||||2wd|2ey|o
+Hagastrand 10|ah||||||2v9|2b7|o
+Hagbackens gård bed & breakfast|mh||||||2e4|1nm|o
+Home Hotel Borgen|h|||Klostergatan 1|703 61||2vz|2eo|o
+Hotel Stinsen|h||||||1a4|1mu|o
+Hotell Hjalmar|h||||||2wu|2fr|o
+Härbärget Gnistan|ah|||Sturegatan 56|702 14||2ue|2m8|o
+Kumla Stationshotell|h||||||1r6|1uk|o
+Livin Station Hotel|h||||||2xb|2eq|o
+Mojo|h||||||2v4|2fl|o
+Morris|h||||||2wp|2ff|o
+Porten: Örebro Stadsmission|mh|||Köping-Hultgatan 6|703 63||2xk|2g2|o
+Sannakroa Motell & restaurang|mo||||||2mm|zm|o
+Scandic Grand Hotel|h|||Fabriksgatan 21-23|||2uj|2d4|o
+Scandic Örebro Central|h|||Östra Bangatan 9|703 62||2xm|2fb|o
+Scandic Örebro Väst|h||||||2w2|251|o
+Sollidens kurs- och konferensgård|mh|||217|705 91||3qr|2c2|o
+Sörby säteri|mh||||||2ab|3sa|o
+Vandrarhem Hvilsten|ah||||||2e4|4ml|o
+Vandrarhem Oden|ah||||||20z|4u6|o
+Örebro city vandrarhem|ah||||||2yx|2gt|o
+Maison d'hôtes (nom non renseigné)|mh||||||3li|2i6|mo
+Åstugan|ch||||||430|43u|mo
+@se_lund|55.5|13.0|se|Lund
+Best Western Plus Park City Lund|h||192|Hedvig Möllers gata 2|22355||1gb|1iw|o
+Brunius bed & breakfast|mh|||Magle lilla kyrkogata 2b|||1k9|1it|o
+Clarion Collection Hotel Planetstaden|h|||Dalbyvägen 38|224 60||1j6|1nm|o
+Elite Hotel Ideon|h|||Scheelevägen 27|||1of|1ng|o
+Eriksry|h|||Gotlandsvägen 3|||1hk|1fs|o
+Finn Apartments (Hotel Finn)|ap|||Dalbyvägen 20|224 60||1ja|1my|o
+First Hotel Ideon Gästeri|h|||Sölvegatan 30|||1no|1nf|o
+Good Morning Lund|h|||Förhandlingsvägen 4|||1oa|16f|o
+Grand Hotel|h|||Bantorget 1|||1km|1gk|o
+Hobykrok B&B|mh|||Kärrpängavägen 6|22592||1r3|22k|o
+Hotel Ahlström|h|||Skomakaregatan 3|22350||1kc|1hx|o
+Hotel Bishops Arms|h|||Sankt Petri kyrkogata 7|222 22||1lb|1h6|o
+Hotel Concordia|h|||Stålbrogatan 1|222 24||1k4|1gp|o
+Hotel Lundia|h|||Knut den Stores torg 2|||1l2|1gi|o
+Hotel Nordic Lund|h||||||1jz|1j1|o
+Hotell Gästis|h||||||138|1nv|o
+Hotell Oskar|h|||Bytaregatan 3|||1kt|1gj|o
+Hotell Stensson|h|||Stora torg 12|||2m2|2cd|o
+Lilla Hotellet|h||||||1jl|1if|o
+Lund University Guest House|mh||||||1m9|1nz|o
+Millas Vila|mh|||Hantverksgatan 6|227 36||1lb|1ei|o
+Motel L|h|||Telefongatan 14|224 81||1oe|1rt|o
+Park Inn|h||||||1gb|1iw|o
+Place Lund|h|4||Margaretavägen 7a|||1p0|1i4|o
+Scandic Star Lund|h|||Glimmervägen 5|||1id|1qh|o
+Smiley Inn|mh||||||1ke|1iy|o
+The More Hotel|h|||Kastanjegatan 18|224 56||1ig|1j3|o
+The Nooq|h|||Laboratoriegatan 10|||1k0|1j4|o
+Winstrup Hostel|ah||||||1l4|1h0|o
+@se_linkoping|58.1|15.3|se|Linköping
+Quality Hotel Ekoxen|h||208|Klostergatan 68|582 23||2cw|2hx|o
+Quality Hotel The Box|h|3|176|Aspögatan 1|582 78||2gj|2rl|o
+Home Hotel Slottsparken|h||146|Storgatan 76|582 28||2dv|2fo|o
+Comfort Hotel Linköping City|h||75|Hantverkaregatan 1|582 23||2ei|2hg|o
+ApartDirect|h||43|Kallerstads allé 1|582 78||2g7|2pi|o
+ApartDirect Linköping Vasastaden|h|||Krouthéns gata 3|582 55||2gi|2ev|o
+Elite Stora Hotellet|h|||Stora torget 9|58219||2ee|2hg|o
+Hilma Winblands|mh||||||2cs|28g|o
+Idingstad säteri|mh||||||2yh|37s|o
+Linköpings Cityhotell och Vandrarhem|h|||Klostergatan 52 A|||2dp|2hv|o
+Livgrenadjärmässen|h||||||2ai|2f5|o
+Ljungsbro vandrarhem|ah|||Hanorpsvägen|||34s|1hq|o
+Mjellerumsgården|ah||||||2bf|27a|o
+Motell Filbyter|mo|||Gränsliden 1B|582 74||2ik|2wb|o
+Park Hotel|h|||Järnvägsgatan 6|582 22||2ft|2i0|o
+Scandic Frimurarehotellet|h|||Sankt Larsgatan 14|58224||2fa|2hr|o
+Scandic Linköping City|h|4||Gamla Tanneforsvägen 51|||2es|2kg|o
+Scandic Linköping Väst|h|||Mårdtorpsgatan 4|584 33||2d1|20i|o
+Sky Executive Apartments|h|||Stora Badstugatan 6|582 23||2dy|2hn|o
+Sky Hotel Apartments|h|||Kungsgatan 16|||2f0|2i9|o
+Sky Hotel Apartments Linköping|h||||||2hf|2fu|o
+Sundsmåla Gård AB|h|||Sundsmåla 1|58596||12t|2nt|o
+TeoTess Vandrarhem|ah|||Fogdegatan 33|586 47||2j9|23v|o
+VICI Hotels|h|||Tullgränd 4|582 22||2fb|2jb|o
+and hotel|h|||Storgatan 49|58228||2du|2ey|o
+Karlebo 104|ch|||Karlebo 104|585 93||1y8|4dr|mo
+@se_umea|63.5|19.8|se|Umeå
+Hotel Aveny|h||89|Rådhusesplanaden 14|90328||2j8|3lf|o
+Hotel Vilja|h||43||||2ke|3po|o
+Hotell Pilen|h||22|Pilgatan 5|903 31||2hf|3of|o
+57:an Rumsuthyrning & Minilägenheter|ah||||||2ie|3q7|o
+Best Western Hotel Bothnia|h|3|||||2c0|3pf|o
+Bädda Bra, Bed & Breakfast|mh||||||2kp|36q|o
+Clarion hotell Umeå|h||||||2ih|3iw|o
+Comfort Hotel Umeå City|h||||||2ii|3ji|o
+Comfort Hotel Winn|h||||||2io|3l2|o
+Curomed rum & lägenheter|mh||||||36z|347|o
+Elite Hotel Mimer|h||||||2ie|3mg|o
+Entré norr|h||||||2qh|4i5|o
+Home Hotel Uman|h|||Storgatan 52|903 26||2i3|3ld|o
+Hotell Björken|h||||||2gv|3ui|o
+Hotell Dragonen|h||||||2jh|3jt|o
+Hotell Gamla Fängelset i Umeå|h|||Storgatan 62|||2hk|3o4|o
+Hotell Teg|h||||||2ga|3g8|o
+Logi Väst|h||||||2jb|3dy|o
+Norrland YMCA Hostel|ah|||Järnvägsallén 20|||2j3|3n2|o
+Pensionat Pendlaren|ah||||||2da|3ny|o
+Plaza|h||||||2id|3jd|o
+Scandic Umeå Syd|h||||||2fz|3hf|o
+Stora Hotellet|h||||||2ia|3k5|o
+U&Me|h|||Storgatan 46|||2ia|3ju|o
+Vandrarhem Hörnefors|ah||||||11l|wa|o
+Västerbacken Hotell & Konferens|h|||17|||1la|49a|o
+@se_solvesborg|55.9|14.4|se|Sölvesborg
+Stadshotellet|h||13|Järnvägsgatan 8|294 34||15v|1ed|o
+B&B Villa Orion|mh|||Överlyckevägen|294 31||175|1gd|o
+Barnakälla|ah||||||1rs|w6|o
+Bokeslätts B&B och Stugor|mh|||Sandviksvägen 14-9|294 91||18q|1ad|o
+Hotell Edgar|h|||Ungersgatan 149|294 34||15v|1dx|o
+Hotell Hanöhus - semesterlägenheter|ap|||Hanöhusvägen 8-10|294 72||vo|2cn|o
+Hotell Humbla|h|||Bredgatan|294 34||15g|1du|o
+Hus med 4 bäddar i Siretorp|mh|||Sandviksvägen 99-16|294 91||111|1nv|o
+Hälleviks Havsbad|h|||Semestervägen 8|294 72||vu|2dl|o
+Inseglets vandrarhem|ah|||Hamnplan 5|294 95||t5|2lx|o
+Lilla Gården Bed & Breakfast|mh|||Markasträtet 8|294 94||102|2j7|o
+Mjällbyhus Pensionat och Stugby|mh|||Hälleviksvägen 8|294 71||12f|24c|o
+Vandrarhemmet Hanö|ah|||Fyrvägen 84|294 07||uv|3e9|o
+Vita Huset B&B SÖLVESBORG Aktiebolag|mh|||Järnvägsgatan 4|294 34||16n|1d7|o
+Ängabackens B&B|mh|||Örlyckevägen 15|294 93||221|1si|o
+B&B Gästhus La Casa|ch|||Listervägen|294 71||13a|27x|mo
+Brygghusets stuga - Krokås|ap|||Mjällbyåsavägen 59|294 94||15l|2oh|mo
+Börjessongården Stugby|ch|||Äskemovägen 26|294 93||2hh|1v9|mo
+Chalet (nom non renseigné)|ch|||Hägervägen 6425|||t8|1vc|mo
+Fyrvaktaren Hanö|ch|||Fyrvägen 20|294 07||vi|3g0|mo
+Maison d'hôtes (nom non renseigné)|mh||||||165|1er|mo
+Ryssbergsstugan|ch||||||1eh|1gc|mo
+Stuga i Gammalstorp - Bortalaget|ap|||Ringaslättsvägen 95-11|294 92||1ku|1m7|mo
+Stuga med 6 bäddar - Norje|ap|||Norjevägen 30|294 76||1p0|23d|mo
+Sölve Rums- och Gäststugor|ch|||Hälleviksvägen 43|294 92||19e|1rd|mo
+Sölvesborgs Golfklubb - stugor|ap|||Ljunganabbevägen 149|294 92||141|1jr|mo
+@se_karlstad|59.2|13.3|se|Karlstad
+Anettes Bed & Breakfast|mh||||||1dc|1s5|o
+Bergsgården vandrarhem & ridanläggning|ah|||Bergsgårdsvägen 10|66734||2g6|16x|o
+Berling Apartments|h||||||1dq|1lo|o
+Carlstad City Hostel|h||||||1dv|1jg|o
+Carlstad Hostel|ah|||Kasernhöjden 19|||1fw|1ge|o
+First Hotel River C|h|||Tage Erlandergatan 10|||1f0|1m0|o
+Gustaf Fröding Hotell|h|||Höjdgatan 3|654 68||1jp|1tb|o
+Hammarö vandrarhem|ah|||Aspstigen 114|||uf|1vm|o
+Home Hotel Bilan|h||||||1dv|1lz|o
+Home Hotel Drott|h||||||1dm|1ja|o
+Home Hotel Plaza|h||||||1dl|1k2|o
+Hotel Ibis - Good Morning Karlstad City|h||||||1eo|1k5|o
+Hotell Savoy|h||||||1dm|1jz|o
+Hotell Solsta|h||||||1dr|1k9|o
+Kroppkärrs Bed & Breakfast|mh||||||1j5|1ws|o
+Patienthotellet|h||||||1cl|1ea|o
+Scandic City|h||||||1dt|1l4|o
+Scandic Klarälven|h||||||1h4|1it|o
+Scandic Winn|h||||||1eu|1ky|o
+Solakoop B&B|h||||||1gn|1i3|o
+Stadshotellet|h|4|||||1ed|1jp|o
+Strandgården|mh||||||1el|1dz|o
+Villa Gräsdalen|ah||||||1d9|16r|o
+Auberge de jeunesse (nom non renseigné)|ah||||||2ph|1gd|mo
+Hôtel (nom non renseigné)|h|||Järnvägsgatan 1|652 25||1dm|1j8|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2pm|1g8|mo
+@se_helsingborg|55.9|12.5|se|Helsingborg
+Clarion Hotel Sea U|h||250|Kungsgatan 1|252 21||14l|1gp|o
+Radisson Blu Metropol Hotel|h||205||||133|1jl|o
+The Vault Hotel|h||56|Stortorget 20|252 23||14v|1ih|o
+Comfort Hotel Nouveau|h|||Gasverksgatan 11|||137|1jg|o
+Dream Luxury Hostel|ah||||||138|1j4|o
+Elite Hotel Marina Plaza|h|||Kungstorget 6|||143|1hi|o
+Elite Hotel Mollberg|h||||||14t|1id|o
+Fleninge Classic Motel|mo||||||1m3|29e|o
+Good morning hotels|h|||Gustav Adolfs gata 45|252 27||11v|1n0|o
+Helsingborgs Vandrarhem Centrum|ah||||||12w|1kj|o
+Home Hotel Grand Helsingborg|h|||Stortorget 8-12|||14p|1i2|o
+Hotel Stadsparken|h|4||Bruksgatan 40|252 24||13u|1iv|o
+Hotel Tornet|h|3||Bergaliden 21|252 23||15n|1jl|o
+Hotell H5|h|||Lilla Strandgatan|||14k|1i7|o
+Hotell Linnéa|h|4|||||140|1ii|o
+KFUM Nyckelbo Vandrarhem|ah|||Scoutstigen 4|252 84||1hf|15q|o
+Maria Inn|h||||||xp|1oo|o
+Miatorps Vandrarhem|ah||||||xw|1og|o
+Scandic Helsingborg Nord|h|||Florettgatan 41|254 67||1df|1rp|o
+Scandic Oceanhamnen|h|||Bröderna Pihls gränd 2|252 36||13j|1gt|o
+Staykvick Boutique Hostel|ah||||||14q|1gs|o
+V Hotel|h||||||15c|1hq|o
+Villa Thalassa|h||||||1bd|1cs|o
+Chalet (nom non renseigné)|ch||||||sw|1rj|mo
+Övernattningslägenhet|ap|||Herrgårdsvägen 67|252 84||1it|15d|mo
+@se_lulea|65.4|21.7|se|Luleå
+Citysleep Hostel|ah|||Skeppsbrogatan 18|972 32||1f9|3g6|o
+Clarion Hotel Sense|h|||Skeppsbrogatan 34|972 32||1fe|3hn|o
+Comfort Hotel Arctic|h|||Sandviksgatan 82|97234||1eu|3kt|o
+Elite Stadshotellet|h|4||Storgatan 15|972 32||1f1|3fv|o
+Forenom Apartments Luleå Västra Stranden|h|||Residensgatan 11|||1e8|3dg|o
+Gammelstads Gästhem|ah|||Gamla Bodenvägen 11|||1wt|2hf|o
+Hotell Amber|h|||Stationsgatan 67|97234||1f2|3kc|o
+Hotell Savoy|h|||Storgatan 59|972 31||1fe|3j7|o
+Luleå Bed & breakfast|ah|||Tullgatan 16|97238||1eq|3et|o
+Naran Hotell|h|||Hermelinsgatan 10|972 34||1f2|3jz|o
+Park Hotell|h|||Kungsgatan 10|97234||1ev|3ja|o
+Pine Bay Lodge|h|3|||||2o6|43t|o
+Quality Hotel|h|||Storgatan 17|||1f2|3g7|o
+Scandic Luleå|h|||Banvägen 3|97346||1kl|3c5|o
+Örnvik Hotell & Konferens|h|||Örnviksvägen 87|97594||1hq|2kl|o
+Altappen|ch||||||13k|4uq|mo
+Chalet (nom non renseigné)|ch||||||1ie|2wo|mo
+Chalet (nom non renseigné)|ch||||||1ik|2xm|mo
+Chalet (nom non renseigné)|ch||||||24y|53v|mo
+Inrefäbodarna|ch||||||1am|1ts|mo
+Kvarnvallens Fäbod|ch||||||1bj|1fs|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1g7|437|mo
+Mittivallens Fäbod|ch||||||1dv|1b9|mo
+Skärets fäbodar|ch||||||1ff|13i|mo
+Stugan Hertsölandet|ch||||||18q|4tv|mo
+@se_uto|58.8|18.0|se|Utö
+Utö Vandrarhem Skärgården|ah||21||||1ap|2io|o
+Stenhotellet|h||10||||1at|2jc|o
+Kvarnvillan|h||8||||1an|2i6|o
+Gula Villan|h||||||16v|26n|o
+Ornö skärgårdshotell|h||||||1tu|2w9|o
+Tullhuset|ah||||||19b|4db|o
+Utö Värdshus Hotell & Konferens|h|||Prästbacken 22|130 56||1ah|2jk|o
+hotellstugor|ch||||||1ax|2is|o
+Brantvarpet 1 sjöbod på Utö|ap||1||||17i|2k3|mo
+Brantvarpet 2 sjöbod på Utö|ap||1||||17h|2jm|mo
+Gäststugan Utö|ap||1||||16k|252|mo
+Janssons stuga på Utö|ap||1||||19m|2k0|mo
+Kroka stuga på Utö|ap||1||||1d3|2s5|mo
+Lilla Fågelsången på Utö|ap||1||||19y|2k6|mo
+Lilla Paradiset stuga på Utö|ap||1||||1a7|2il|mo
+Långgruvan stuga på Utö|ap||1||||1a8|2k1|mo
+Mont Blanc lägenhet på Utö|ap||1||||1b3|2k8|mo
+Ryssfängelset 3 lägenhet på Utö|ap||1||||19t|2jm|mo
+Smedjebacken stuga på Utö|ap||1||||1al|2ih|mo
+Affärshuset|ap||||||1b0|2hd|mo
+Chalet (nom non renseigné)|ch||||||1t5|2vm|mo
+Rånö gård gäststuga|ch||||||11u|1j4|mo
+Tymarstugan|ch||||||ut|1jp|mo
+Villa Söderängen|ch||||||15u|24i|mo
+@se_amtostugorna|58.0|16.5|se|Ämtöstugorna
+Ekbacken|ah||||||14c|rs|o
+Djursö|ch||1|10|||2i4|31b|mo
+Hästö|ch||1|4|||2ih|311|mo
+Kallsö|ch||1|2|||2ik|310|mo
+Marö|ch||1|9|||2ia|317|mo
+Missjö|ch||1|3|||2ii|313|mo
+Risö|ch||1|7|||2ic|31b|mo
+Skaftö|ch||1|6|||2ie|31a|mo
+Trännö|ch||1|5|||2id|317|mo
+Vrångö|ch||1|8|||2ib|31b|mo
+Vänsö|ch||1|1|||2il|310|mo
+Yxnö|ch||1|11|||2i3|31c|mo
+Ejdern|ch|||2|||1yk|30u|mo
+Grisslan|ch|||12|||1yr|30u|mo
+Havsörnen|ch|||1|||1yj|30t|mo
+Labben|ch|||8|||1ys|30z|mo
+Måsen|ch|||3|||1yl|30w|mo
+Rödbenan|ch|||11|||1yr|30s|mo
+Skarven|ch|||6|||1yq|30w|mo
+Svanen|ch|||10|||1yq|30r|mo
+Svärtan|ch|||9|||1yp|30t|mo
+Truten|ch|||5|||1yp|30w|mo
+Tärnan|ch|||4|||1ym|30x|mo
+Viggen|ch|||7|||1yr|30y|mo
+@se_sundsvall|62.2|17.1|se|Sundsvall
+Hotell Södra Berget|h||184||||1b0|1pc|o
+Gaffelbyn Vandrarhem Sundsvall|ah||54|Gustav Adolfsvägen 11|85640||1j2|1kd|o
+Best Western Hotel Baltic|h||||||1h2|1n9|o
+Clarion Hotel|h|||Skepparegatan 9|85234||1hn|1kr|o
+Comfort Hotel|h||||||1go|1nb|o
+Home Hotel Grand|h|||Nybrogatan 13|852 35||1go|1mo|o
+Hotel Continental|ap||||||1gn|1mj|o
+Hotel Knaust|h||||||1gw|1mn|o
+Huli Morgonsol|mh|||Huli 174|857 51||1sa|16y|o
+Idyllen|ah||||||1sd|4ef|o
+Lilla Hotellet|h||||||1gn|1mg|o
+Lodge 605|mh||||||1sc|4ey|o
+Quality Hotel Sundsvall|h||||||1fr|1li|o
+Scandic Sundsvall City|h|||Trädgårdsgatan 31-33|85232||1gn|1kv|o
+Scandic Sundsvall Nord|h||||||1ni|1we|o
+Sidsjö Hotell & Konferens|h|||Arthur Engbergs väg 11|||1dg|1g3|o
+Sleep In Stenstadens Vandrarhem|ah||||||1gr|1k0|o
+Slädagården|ah||||||1te|2v1|o
+Sundsvall City Hotel|h||||||1h6|1mj|o
+Södra Bergets vandrarhem|ah||||||1d1|1m1|o
+Söråkers herrgård|h|||Rigstavägen 15|||2dy|340|o
+Tynderö Gård|mh||||||1xm|48g|o
+Vandrarhemmet Skräddaren|ah|||Skönsmogatan 40|85462||1dm|1xr|o
+@se_jonkoping|57.6|13.9|se|Jönköping
+Good Morning Jönköping|h||67||||19e|1xx|o
+A6 Hotell & Vandrarhem|ah|||Rekrytvägen 5|55305||1cv|2ag|o
+Best Western RC Hotel|h||||||1gr|2l1|o
+City Hotel|h||||||1f1|1zz|o
+Elite Stora Hotellet|h|||Hotellplan 3|||1ex|22w|o
+First Hotel Eurostop|h||||||18t|28l|o
+Grand Hotel|h||||||1eh|24x|o
+Home Hotel Victoria|h||||||1eq|20e|o
+Horstorps Gård|ah||||||1zr|1lh|o
+Hotel Best Western John Bauer|h|||Sodra Strandgatan 15|||1ef|23e|o
+Huskvarna Hotel|h||||||1i8|2uz|o
+Jönköpings Hotell & Konferens|h||||||19e|2ea|o
+Paviljongen|mh||||||1nl|1es|o
+ProfilHotels Savoy|h|||Brunnsgatan 13-15|553 17||1ee|209|o
+Quality Hotel Match|h||||||1f5|20f|o
+STF Vandrarhem Jönköping/Huskvarna|ah|||Odengatan 10|||1i1|2v4|o
+Sand hotel|h||||||1xp|12o|o
+Scandic Elmia|h|||Elmiavägen 8|554 54||1fx|2jh|o
+Scandic Go|h|||Kungsgatan 14|553 17||1dq|1z8|o
+Scandic Portalen|h||||||1ew|215|o
+Tokeryds herrgård|h||||||1om|1ly|o
+Vox hotel|h|||Lantmätargränd 2|553 20||1es|245|o
+Appartement touristique (nom non renseigné)|ap||||||1e7|1zj|mo
+@se_are|63.2|12.8|se|Åre
+Hotel Åregården|h|4|57|Årevägen 81|83752||1jf|25i|o
+Parkvillan|h||5|Parkvägen 6|83752||1ji|254|o
+AGO Mitt i Åre|h|||Kabinbanevägen 22|83752||1jx|24y|o
+Copperhill Mountain lodge|h|5||Copperhill 62|83797||1et|2wu|o
+Fjällgården|h|||Fjällgårdsvägen 35|837 52||1ku|28p|o
+Fresks Pensionat|h||||||1k4|27k|o
+Granen Residence|h||||||1jy|26h|o
+Holiday Club|h||||||1j6|24a|o
+Hotell Granen|h||||||1k0|26l|o
+Karolinen|h||||||1dp|2p0|o
+Köjagården|h||||||vz|27t|o
+Åre Bed & Breakfast|mh|||Tottvägen 12|83751||1it|28x|o
+Åre Torg Hotell|h|||Kabinbanevägen 22|83013||1jv|253|o
+Brunkulla 3|ap||||||1k9|22m|mo
+Brunkulla 4|ap||||||1k7|22s|mo
+Chalet (nom non renseigné)|ch|||Nedre Alpen 1|830 13||1jj|1ch|mo
+Chalet (nom non renseigné)|ch|||Nedre Alpen 14|830 13||1je|1bg|mo
+Chalet (nom non renseigné)|ch|||Alprosen|||1k5|1br|mo
+Chalet (nom non renseigné)|ch|||Canyonvägen|||1j6|1cl|mo
+Hôtel (nom non renseigné)|h||||||vz|27y|mo
+Tottbacken|ch|||Tottbacken 10|83751||1jq|28e|mo
+Åre Village 1|ap||||||1ka|229|mo
+Åre Village 2|ap|||Årevägen 150|830 13||1ka|22g|mo
+@se_stromstad|58.7|11.0|se|Strömstad
+Anita's Bed and Breakfast|mh|||Lilla Vatulandsgatan 12|||1t3|1c2|o
+Apelsäter|h||||||vt|26z|o
+Hällestrand Semesterby och Vandrarhem|h|||Dynekilsvägen 36|45290||28l|19u|o
+Hällestrand Vandrarhem|ah||||||28g|1a3|o
+Hämmens Gård|mh|||1|452 94||1ah|2t4|o
+Krabban|h||||||1uf|1cb|o
+Källviken Semesterby|ah||||||21n|ya|o
+Laholmen Hotell|h||||||1u5|1as|o
+Nordby Hotell|h||||||2su|1np|o
+Pirathotellet|h||||||1ky|1jt|o
+Radhus 1 och 2|mh||||||28p|1a7|o
+Rasta Nordby|mo||||||2sp|1ni|o
+Roddaren Vårt Vandrarhem|ah|||Fredrikshaldsvägen 26|452 35||1vf|1e9|o
+STYRSÖ vandrarhem|ah||||||1ma|uh|o
+Strömstad Spa|h||||||1vv|188|o
+The Buar Cabin|mh||||||21d|33z|o
+Chalet (nom non renseigné)|ch||||||28a|1ag|mo
+Chalet (nom non renseigné)|ch|||Dynekilsvägen 89|45290||28b|1bz|mo
+Chalet (nom non renseigné)|ch||||||1lc|1jf|mo
+Hällestrand Resort|ch|||Dynekilsvägen 36|45290||28m|19v|mo
+Maison d'hôtes (nom non renseigné)|mh|||Dynekilsvägen 36|45290||28q|1aw|mo
+Makrillen|ch||||||287|1ab|mo
+Spättan|ch||||||28b|1a8|mo
+@se_rolfstorp|56.9|12.4|se|Rolfstorp
+Ästad Kvarnbäcken|h||22||||19x|180|o
+Bråtadal|ah||||||1i0|1mr|o
+Villa Stenhuset Conference|h|||Hallandsleden|||1qy|u5|o
+Ästad Vingård Reception|h||||||19t|17p|o
+Åkulla Outdoor Resort|h||||||1qj|19f|o
+Cabin 171|ch||||||19y|187|mo
+Cabin 172|ch||||||19z|189|mo
+Cabin 173|ch||||||1a0|18a|mo
+Cabin 174|ch||||||1a1|18a|mo
+Cabin 175|ch||||||1a2|189|mo
+Cabin 176|ch||||||1a4|183|mo
+Sjöparken 311-314|ch||||||19r|181|mo
+Sjöparken 321-324|ch||||||19q|181|mo
+Sjöparken 331-334|ch||||||19n|181|mo
+Sjöparken 341-344|ch||||||19m|181|mo
+Sjöparken 351-354|ch||||||19o|17w|mo
+Sjöparken 361-364|ch||||||19m|17w|mo
+Sjöparken 371-374|ch||||||19l|17x|mo
+Stenbacka 111-118|ch||||||19q|188|mo
+Stenbacka 121-128|ch||||||19n|188|mo
+Stenbacka 131-138|ch||||||19k|186|mo
+@se_solna|59.2|17.8|se|Solna
+Quality Hotel Strawberry Arena|h||650|Råsta strandväg 1|169 56||1bt|1ke|o
+Comfort Hotel Solna|h||336|Evenemangsgatan 48|169 56||1c5|1iw|o
+AC Hotel Stockholm Ulriksdal|h||223|Kolonnvägen 41|170 67||1e9|1ju|o
+Grow Hotel|h||176|Landsvägen 30|171 54||17p|1cw|o
+2Home Hotel Solna|h||90|Råsundavägen 175|||19f|1ds|o
+Aiden|h|||Smidesvägen 1-3|171 41||18d|1er|o
+Asplund Hotel Apartments|h|||Gunnar Asplunds Allé 6|||16l|1m0|o
+Best Western Hotel Solna|h|||Bangatan 21|17163||16t|1j3|o
+Best Western Plus Park City Solna|h|||Hotellgatan 11|17125||18f|1jn|o
+Best Western Solna Business Park|h|||Englundavägen 2|171 41||18d|1d8|o
+Elite Hotel Carolina Tower|h||||||156|1sg|o
+Forenom|h|||Storgatan 64|||15l|1fv|o
+Hagastrand, Autograph Collection|h|4||Frösundaviks allé 15|||1b0|1s9|o
+Hotel Danderyd|h||||||1k8|1t5|o
+Hotel Giò|h|||Råsundavägen 1|16967||19a|1q0|o
+Scandic Järva Krog|h|||Vallgatan 2|||1dw|1mb|o
+Solna Park & Hotel|h|||Vallgatan 7|17067||1e5|1ll|o
+The Lab Hotel|h||||||16e|1m6|o
+The Winery Hotel|h|||Rosenborgsgatan 20|169 74||1da|1n1|o
+Biz Apt|ap||107||||16x|1iy|mo
+@se_ryd|56.3|14.5|se|Ryd
+Ryds Gästgiveri - Bed & Breakfast|h||6|Storgatan 4A|362 56||18z|1hu|o
+Motell Sjölunden|mo||||||1bg|1hv|o
+Toftahult Bed & Breakfast - Stugförmedling|mh|||Alshult|36010||1ro|1af|o
+Urshult Hotell Bed & Breakfast|h||||||1sm|2eo|o
+Abborrestugan|ch||||||271|1j7|mo
+Bosgard|ch||||||25k|1y2|mo
+Fågelstugan|ch||||||271|1jj|mo
+Gäddstugan|ch||||||270|1jk|mo
+Haren|ch||||||27e|1in|mo
+Hönshuset|ch||||||276|1i4|mo
+Idalla|ch||||||16h|1nc|mo
+Igelön|ch||||||27c|1pw|mo
+Kronhjorten|ch||||||275|1ie|mo
+Lunnatorp|ch||||||26v|1m9|mo
+Maison d'hôtes (nom non renseigné)|mh||||||271|26i|mo
+Rättarebostaden|ch||||||273|1ie|mo
+Räven|ch||||||27d|1iu|mo
+Rådjuret|ch||||||27b|1j3|mo
+Stommaretorpet|ch||||||2bv|1lr|mo
+Älgen|ch||||||278|1jb|mo
+@se_ystad|55.2|13.4|se|Ystad
+Beach House Ystad|ah||||||1ry|3km|o
+By the sea|h||||||1i2|1k7|o
+Fritiden Hotell & Kongress|h|||Österleden 19|27142||1rg|3b8|o
+Gaffelgården|mh|||Gaffelgränd 16|27142||1rn|39v|o
+Hotel Continental|h|||Hamngatan 13|27122||1rb|399|o
+Hotell Prins Carl|h|||Hamngatan 8|27143||1rf|391|o
+Hotell Tornväktaren|h|||Stora Östergatan 33|271 34||1s1|3a6|o
+Hotell Vädergränd|h||||||1s5|3aa|o
+Kustgården|mh||||||1iq|1jh|o
+Mossbylund|h||||||1nq|1q6|o
+Our House|mh|||Eliassons väg 8|27145||1s2|3e5|o
+Sekelgården|h|||Långgatan 18|||1ri|37y|o
+Skivarps Gästgivaregård|h||||||1q0|1af|o
+Stora Herrestad Bed & Breakfast|mh||||||24d|3nm|o
+Turistlogi Stationen|mh|||Hamntorget 1 A|27139||1r2|39v|o
+Villa Strandvägen|h||||||1r5|3gx|o
+Ystad Saltsjöbad|h|||Saltsjöbadsvägen 15|27139||1ql|3gx|o
+Ystad Spa & Konferenshotell|h|||Björnstjernegatan 2|271 39||1sg|3e7|o
+Almlunden B & B|ch|||Gamla Lundavägen 492-12|27191||26q|2hp|mo
+Appartement touristique (nom non renseigné)|ap||||||1ud|23f|mo
+@se_falkoping|58.0|13.2|se|Falköping
+Falköpings vandrarhem|ah||||||19p|2qf|o
+Falköpings vandrarhem|ah||||||1e3|2om|o
+Floby Gästgiveri|h||||||12s|117|o
+Hotell Falköping|h||||||1ah|2rx|o
+Hotell Ranten|h|||Järnvägsgatan 3|521 33||1cl|2pq|o
+Hotell Sankt Olof|h||||||1ay|2pq|o
+Hotell Syfabriken|h||||||194|2t6|o
+Motell Ålleberg|mo|||Rastvägen 1|52141||18g|2vv|o
+Mönethorp|h||||||sa|267|o
+Mössebergs kurort|h||||||1ez|2nv|o
+Trädhushotell Islanna|h|||Ugglum Islanna|521 94||1xu|2df|o
+Alphem|ch||||||1cx|2j7|mo
+Bjurum|ch||||||1cv|2j8|mo
+Chalet (nom non renseigné)|ch||||||12e|331|mo
+Gudhem|ch||||||1cu|2j9|mo
+Gökhem|ch||||||1ct|2j9|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1bv|1mk|mo
+Sätuna|ch||||||1cs|2j9|mo
+Ugglum|ch||||||1cr|2j7|mo
+Åsle|ch||||||1cq|2j6|mo
+@se_djurhamn|59.1|18.4|se|Djurhamn
+Fågelbrohus|h|4|72||||1cs|16q|o
+Grinda Sea Lodge House 1|ah||3||||2db|19w|o
+Grinda Sea Lodge House 2|ah||3||||2da|19z|o
+Grinda Sea Lodge House 3|ah||3||||2da|1a2|o
+Grinda Sea Lodge House 4|ah||3||||2d4|19t|o
+Always open|mh||||||1q5|s1|o
+Fågelbro hus|h||||||1cy|17n|o
+Grinda Sea Lodge Reception|ah||||||2d7|19q|o
+Gällnö vandrarhem|ah||||||2ax|1vt|o
+Trähuset Skärvassa|ap||3||||ur|2dd|mo
+Appartement touristique (nom non renseigné)|ap|||Bergskogsvägen 7|||1ok|2am|mo
+Appartement touristique (nom non renseigné)|ap||||||1pi|2ay|mo
+Appartement touristique (nom non renseigné)|ap|||22|||1pu|2bh|mo
+Appartement touristique (nom non renseigné)|ap|||5a|||1os|29t|mo
+Chalet (nom non renseigné)|ch||||||1u1|2gn|mo
+Chalet (nom non renseigné)|ch||||||1uk|2gv|mo
+Chalet (nom non renseigné)|ch||||||1uu|2hl|mo
+Runmarö rum|ch||||||1d7|2ly|mo
+The Loft|ch|||Urbergsvägen 7|||1se|15e|mo
+@se_vadstena|58.2|14.6|se|Vadstena
+Starby Hotell|h||60|Ödeshögsvägen 2|592 40||1v3|25i|o
+STF Vandrarhem Vadstena|ah||17|Skänningegatan 20|592 31||1wc|2b4|o
+Dahlströmska gården|h||12|Lastköpingsgatan 3 B|592 32||1xl|29w|o
+Sjögården Vadstena|mh||3||||1wp|27r|o
+27ans Nattlogi|h|||Storgatan 27|592 30||1x2|297|o
+Best Western Motala Stadshotell|h||||||2lk|3ds|o
+Bjälbo Guest house|mh||||||1c6|34i|o
+Furulid|ah||||||2oa|35c|o
+Hotell Carl Friman|h|||Akasialiden 22|59135||2m3|3fq|o
+Hotell Slottsgården|h||||||1w0|26f|o
+Hotell Östermalm|h||||||2m8|3gh|o
+Kungs Starby gård Bed & Breakfast|mh||||||1ur|256|o
+Norrstens Gästboende Bed and Breakfast|mh||||||28j|37d|o
+STF Vandrarhem Motala/Varamon|ah||||||2q1|34l|o
+Simones Hotel|h|||Margaretavägen 6|592 31||1w5|29w|o
+Svanshals församlingshem|mh||||||yp|1kz|o
+Vadstena Klosterhotell|h|4||Lasarettsgatan 5|592 32||1xr|28s|o
+Villa Vik|mh|||Herrestad 137|592 92||1i0|1i1|o
+Chalet (nom non renseigné)|ch||||||2nd|32v|mo
+@se_borlange|60.2|15.0|se|Borlänge
+Best Western Gustaf Wasa Hotell|h||100|Tunagatan 1|784 34||26c|3b5|o
+Borlänge Vandrarhem|ah||||||291|33v|o
+Disponenten|mo|||31|78196||tn|2vu|o
+Elite Hotel Brage|h|||Stationsgatan 1-3|784 33||27f|3bx|o
+Gylle hotell|h|||Gyllehemsvägen 22|784 37||240|3jm|o
+Haga Vandrarhem|ah||||||28i|36i|o
+Hotel Borlänge|h|||Vattugatan 11|784 33||27h|3dd|o
+House of Blues Hotel|h|||Borganäsvägen 28|784 33||27c|3cc|o
+Otsgården|mh||||||1um|3jg|o
+Quality Hotel Galaxen|h||||||280|3bl|o
+Romme Alpin Ski Lodge|h|||Koppslahyttan 111|781 98||1hd|2ya|o
+Scandic Borlänge|h|||Stationsgatan 21-23|784 35||270|3cw|o
+Auberge de jeunesse (nom non renseigné)|ah||||||2jm|2ft|mo
+Chalet (nom non renseigné)|ch||||||1b2|36k|mo
+Chalet (nom non renseigné)|ch||||||1bj|37n|mo
+Hôtel (nom non renseigné)|h||||||1hh|2ya|mo
+Stuga Troll|ch||||78199||tb|1ic|mo
+Villa Paradiset|ch|||Näverstigen 7|784 50||27z|2zk|mo
+@se_orsa|60.9|14.3|se|Orsa
+Vandrarhem|ah||16||||2e5|1ul|o
+Bäcka Herrgård|h||||||1sc|1uk|o
+Fredshammar Vandrarhem|ah||||||281|3my|o
+Fryksås Hotell & Gestgiveri|h||||||29g|1s7|o
+Hotell Strandvillan|h|||Älvgatan 6|79430||1px|2gn|o
+Kungshaga|h|||Lindängsvägen 11|79492||1hq|2i9|o
+Orsa Stadshotell|h|||Järnvägsgatan 4|||1on|2h4|o
+Orsa Station Bed & Breakfast|ah||||||1ou|2h5|o
+Orsa Vandrarhem|ah|||Gillevägen 3|79433||1n5|2ml|o
+Trunna Vandrarhem|ah||||||1mt|2jm|o
+Brudtallen|ch|||Fryksås 183|||29r|1rn|mo
+Chalet (nom non renseigné)|ch||||||1o5|1i8|mo
+Chalet (nom non renseigné)|ch||||||1q8|29n|mo
+Chalet (nom non renseigné)|ch||||||1py|2ap|mo
+Ripan|ch||||||1q7|2a4|mo
+Skatan|ch||||||1q8|29r|mo
+Tranan|ch||||||1q7|2a0|mo
+Villa Lowar - Lowargården|ch|||Våmhusvägen 43|79490||1u5|2ac|mo
+@se_vasteras|59.4|16.3|se|Västerås
+Best Western Plus Hotel Plaza|h||203|Kopparbergsvägen 10|721 09||1ml|1xe|o
+Albrins Hotell|h||||||1ov|1ym|o
+Best Western Hotel Esplanade|h||||||1n3|1wy|o
+Café Björnen|ah||||||1dz|2d3|o
+Comfort Hotel|h|||Sigurdsgatan 23|721 30||1lf|1y9|o
+Elite Stadshotellet|h|||Stora Torget 7|721 03||1mq|1vb|o
+Good Morning Västerås|h|||Slånbärsgatan 1|72223||1tu|1t0|o
+Hem till gården|h||||||1tn|1u3|o
+Home Hotel Etage|h|||Stora gatan 32|72212||1ma|1wa|o
+Hotell Arkad|h|||Östermalmsgatan 25|722 14||1mx|1x9|o
+Hässlö Hotell|h||||||1gr|2gv|o
+Noah longstay|h||||||1of|1xj|o
+Scandic Västerås|h||||||1nm|22j|o
+Skultuna brukshotell|h||||||2gb|xl|o
+Steam Hotel|h||||||1lj|22e|o
+Ta Inn Hotel|h|||Ängsgårdsgatan 19|721 30||1nm|219|o
+Utter Inn|h||||||1ic|21a|o
+@se_salen|60.9|12.7|se|Sälen
+Gammelgården Hotell & Restaurang|h||37|Hallonvägen 2|780 91||1zv|3ch|o
+STF Sälen/Gräsheden Vandrarhem|ah||19||||36a|27i|o
+Horrmundsgården|mh|||Horrmundsgården 1|780 67||34s|3kb|o
+Högfjällshotellet|h||||||1zc|37u|o
+Olarsgården|h|||Olarsvägen 20|||22h|3nk|o
+SkiStar Lodge Hundfjället|h||||||254|21h|o
+SkiStar Lodge Lindvallen|h||||||1zf|3vu|o
+Stöten Skihotel|h||||||2tp|1g9|o
+Appartement touristique (nom non renseigné)|ap|||Vasabyn 803|||1zu|3vp|mo
+Appartement touristique (nom non renseigné)|ap|||824|||204|3uq|mo
+Appartement touristique (nom non renseigné)|ap||||||1ys|3x0|mo
+Appartement touristique (nom non renseigné)|ap||||||1yr|3xu|mo
+Appartement touristique (nom non renseigné)|ap||||||1z4|3xg|mo
+Chalet (nom non renseigné)|ch||||||205|3gk|mo
+Chalet (nom non renseigné)|ch||||||17p|4vz|mo
+Hôtel (nom non renseigné)|h||||||1zv|3ci|mo
+Sälengodset|ch|||Snittvägen 7|||20l|3he|mo
+@se_gavle|60.4|16.9|se|Gävle
+Engeltofta Sea Lodge Hotel|h||24||||2cq|2m1|o
+2Home Hotel Gävle|h||||||259|1w9|o
+Clarion Hotel Winn|h|||Norra Slottsgatan 9|80138||24j|1ur|o
+Furuvik havshotell|h||||||1y6|3fe|o
+Gefle Vandrarhem|ah|||Södra Rådmansgatan 1|80251||23g|1x3|o
+Grand Hotel|h||||||24e|1x9|o
+Gävle Bed & Breakfast|mh||||||25f|1ry|o
+Hotel Boulogne|h|||Byggmästargatan 1|80324||247|1sw|o
+Hotell Alderholmen|h|||Norra Skeppsbron 3C|80310||24s|1yx|o
+Hotell Aveny|h|||Södra Kungsgatan 31|80251||22y|1xa|o
+Järnvägs Hotellet|h|||Centralplan 3|80311||24l|1xg|o
+Scandic CH|h|||Nygatan 45|80311||24y|1x0|o
+Scandic Gävle Väst|h|||Johanneslötsvägen 6|806 28||23s|1gh|o
+Tre stockar|h||||||268|2qa|o
+Älvkarleby Vandrarhem|ah||||||19c|44z|o
+Chalet (nom non renseigné)|ch||||||1uq|4gr|mo
+Gävle Apartments|ap||||||25k|1s9|mo
+@se_rattvik|60.7|14.9|se|Rättvik
+Bruntegården|h||12|Vålsvedsvägen 51|79535||1dw|1se|o
+Jöns Andersgården Bed and Breakfast|h||8|Bygatan 16|79535||1cs|1oh|o
+Augustas Bed & Breakfast|mh|||Skolgatan 10|79531||1fg|1q4|o
+Best Western Hotell Lerdalshöjden|h|||Mickelsgatan|79535||1di|1qs|o
+DalaWärdshus Hantverksbyn|h||||||18v|1kz|o
+Hotell Gärdebygården|h||||||1ah|1k0|o
+Hotell Rättvik|h|||Riksvägen 32|79532||1fp|1nr|o
+Lustigsgården Boutique Hotel|h|||Mårsåkersvägen 2|79536||1by|1oc|o
+Motell Fyra Hästar|ah|||Nyåkersvägen 5|79532||1hb|1m8|o
+Rättviks Stiftsgård|h|||Kyrkvägen 2|79532||1hk|1ii|o
+Rättviksgårdens Vandrarhem|ah|||Enåbadsvägen 1|79532||1gf|1ro|o
+Storgatans pensionat|mh||||||1ek|1p5|o
+Vandrarhemmet Kullan|ah|||Kullavägen 8-10|79532||1hd|1kz|o
+Vikarbyns Bed & Breakfast|mh||||||1m4|vw|o
+Vikarbyns Bed and Breakfast|ah||||||1l4|yb|o
+Kajsas Värdshus|ch||||||1lx|um|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1pf|2aw|mo
+@se_sunne|59.6|12.8|se|Sunne
+Adventure Guesthouse Sweden|mh||3|Stöpafors 481|686 93||2wt|24v|o
+Gamla Affären|mh||2|Gettjärn 67|68693||23b|1g8|o
+Berga gård|ah||||||39y|2hx|o
+Björnidet|h||||||44a|1li|o
+Broby Gästgivaregård|h||||||1uk|2n1|o
+Gröna Lena|mh|||Skäggebergsvägen 7|686 30||1tp|2lz|o
+Hotell Frykenstrand|h||||||27l|2mq|o
+Hotell Örnen|h||||||44i|1l3|o
+Ominne Hide A Way Exclusive|h||||||1em|2j4|o
+Sahlströmsgården|h||||||4cu|1qq|o
+Selma SPA|h||||||1re|2jd|o
+Sunne hembydgsgård B&B|mh||||||1wh|2lf|o
+Torsby sporthotell|h||||||489|1hx|o
+Ulvsby herrgård|h||||||21w|2ln|o
+Valbergsängen|h||||||46z|1g9|o
+Chalet (nom non renseigné)|ch|||Kälkerud 37|||4at|1vh|mo
+Lärarbostaden|ch||||||4o9|3hj|mo
+@se_gamleby|57.7|15.8|se|Gamleby
+Gamleby B&B|h|||Ullevi Gård|||1eu|4nl|o
+Gamleby hotell|h||||||1jk|4oo|o
+Pensionat Ullevi|mh|||Linnéavägen 4|59431||1ff|4n9|o
+Villa Rosenäng i Rimforsa|ah||||||2fw|te|o
+Appelgården|ch|||Risebo Gård|594 92||2jy|2cy|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1h1|2tp|mo
+Jägerherberget|ch|||Risebo Gård|594 92||2jt|2cm|mo
+Jönnes väg 10|ch|||Risebo Gård|594 92||2ke|2cg|mo
+Jönnes väg 5|ch|||Risebo Gård|594 92||2k9|2cr|mo
+Jönnes väg 6|ch|||Risebo Gård|594 92||2ka|2cq|mo
+Jönnes väg 7|ch|||Risebo Gård|594 92||2kb|2cp|mo
+Jönnes väg 8|ch|||Risebo Gård|594 92||2kc|2cm|mo
+Jönnes väg 9|ch|||Risebo Gård|594 92||2kd|2cl|mo
+Maison d'hôtes (nom non renseigné)|mh||||||4ct|1sv|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2jt|6mc|mo
+Riseberga|ch|||Risebo Gård|594 92||2jt|2cj|mo
+Smedjan|ch|||Risebo Gård|594 92||2jx|2ct|mo
+@se_nykoping|58.5|16.5|se|Nyköping
+Baggetorps Vandrarhem|ah||||||3h4|2zw|o
+Blommenhof Hotell|h||||||200|3qq|o
+Connect Hotel Skavsta|h|||General Schybergs väg 23|611 92||26t|3a1|o
+Good Morning Hotel Nyköping|h||||||1x7|3oz|o
+Home Hotel Kompaniet|h||||||1x1|3z6|o
+Lasätter gård|ah||||61195||1lw|28x|o
+Lodge Långhalsen|ah||||||2jo|3a8|o
+Marinans Guesthouse Gamla Bruket|ah||||||zw|2ah|o
+Mauritzbergs slott|h||||||te|1dj|o
+Nyköpings Vandrarhem|ah||||||1x3|3xh|o
+Scandic Hotel Nyköping City|h|||Brunnsgatan 31|||1y4|3w5|o
+Stjärnholms slott|h||||||1hx|43u|o
+Sunlight Spa and Hotel|h|||Nytorget 7|61134||1yb|3tf|o
+Tuna motell|mo||||||1uz|2tp|o
+Femörehuvud|ch||||||14y|4p7|mo
+Gula villan|ap||||||1ya|3yi|mo
+Maison d'hôtes (nom non renseigné)|mh||||||135|10d|mo
+@se_haverud|58.6|12.1|se|Håverud
+Hotell Kroppefjäll|h||||||th|1ug|o
+Håveruds Herrgård|h||||||1pi|2fj|o
+Håveruds Hotell|h||||||1pc|2gu|o
+Håveruds Vandrarhem|ah||||||1po|2ev|o
+Lindens Bed & Breakfast|ah||||||rt|2qv|o
+Skålleruds Gård|h||||||1eq|2j5|o
+Slussvaktarbostaden i Håverud|mh|||Museivägen 4|46472||1pm|2ep|o
+Upperud 9:9|h||||||1md|2kr|o
+Wärdshuset på Dal|h||||||rw|2p4|o
+hjärterud|mh||||||1hn|2sq|o
+Chalet (nom non renseigné)|ch||||||1d3|296|mo
+Chalet (nom non renseigné)|ch||||||15d|1h5|mo
+Gammal björn|ch||||||15c|1h5|mo
+Glad hund|ch||||||15a|1h3|mo
+Liten uggla|ch||||||157|1h1|mo
+Rolig häst|ch||||||15b|1h4|mo
+Stor älg|ch||||||159|1h2|mo
+@se_granna|57.7|14.2|se|Gränna
+Amalias Hus|h|4|||||2gj|212|o
+BauerGården|h||||56393||1tl|290|o
+Grenna Hotell|h|||Ribbagårdsgränd 11|||2hr|21l|o
+Grännagården|h||||||2i4|228|o
+Gyllene Uttern|h||||||2aa|1up|o
+Mattsagården|mh||||||2pm|2ad|o
+Motel Vätterleden|mo||||||1qe|x9|o
+Smålandsgården|h|||Gamla Brunnsvägen 8|56391||2d5|2w3|o
+Vandrarhem Visingsö|ah||||||2po|13e|o
+Vandrarhem Åsens by|ah||||||1i2|2fp|o
+Vandrarhemmet i Bunn|ah|||Fågelkärr 8|563 93||1qx|294|o
+Västanå Slott|h||||||28l|1pg|o
+Wisingsö hotell & konferens|h||||||2pw|14p|o
+Örserumsbrunn gestgifveri & konferens|h|||Gamla Brunnsvägen 10|56391||2d4|2w8|o
+Chalet (nom non renseigné)|ch||||||2kh|154|mo
+Ingeryd 74|ap||||||1v4|20g|mo
+Von Otterska Villan|ap|||Brahegatan 22|||2gt|21f|mo
+@se_kiruna|67.7|20.0|se|Kiruna
+Scandic Kiruna|h||231||||15b|2cm|o
+Elite Hotel Frost|h||154||||15k|2d1|o
+Arctic Eden|h|||Föraregatan 18|98139||18j|1q5|o
+Camp Ripan|h|4||Campingvägen 5|98135||18n|1ut|o
+Hotel E10|h||||||14n|1zf|o
+Hotell Samegård|h|||Brytaregatan 14|98134||18o|1p2|o
+Husky Lodge|ah|||Karhuniemi Djurgården 446|981 34||1ed|1hd|o
+Lägenhetshotell|h|||Reenstiernagatan|||18m|1qg|o
+Mushers Lodge|ah||||||170|3y2|o
+STF Hotel & Hostel Kiruna|ah||||||18u|1t9|o
+SkyVillage Sweden SkyArk tours|mh|||Kurravaaravägen 50|||1rk|2ny|o
+White Trail Adventures|mh|||Kauppinen 163|98192||14k|3qx|o
+point north hostel|ah|||Hermelinsgatan 31|||18z|1qj|o
+Appartement touristique (nom non renseigné)|ap||||||16q|26i|mo
+Hôtel (nom non renseigné)|h||||||199|1ri|mo
+Hôtel (nom non renseigné)|h||||||14n|1zf|mo
+@se_duved|63.0|11.9|se|Duved
+Millestgården|h||22|Karolinervägen 187|837 71||311|7in|o
+Blåhammarens Fjällstation|ah||||||1fj|246|o
+Enaforsholm Fjällgård|h|||Enaforsholm 289|837 71||272|3by|o
+Fjällportens pensionat|h|||Karolinervägen 37|83015||31j|7z0|o
+Hotell Duvedsgården|h||||||30i|7uk|o
+Renen|h||||||312|7ui|o
+STF Storulvåns Fjällstation|ah||||||1b0|3kc|o
+Storliens Bed & Breakfast|h||||||2g5|1iy|o
+Storliens Fjällgård|ah|||Vackerlidsvägen 7-9|||27q|1p3|o
+Storliens Högfjällshotell|h||||||2fs|1lg|o
+Storvallens Fjällstugor|ah||||||27j|1ny|o
+Backs Semesterby|ch||2|7|||31x|7g4|mo
+Chalet (nom non renseigné)|ch||||||3sa|7co|mo
+Chalet (nom non renseigné)|ch|||Östra Hamrebacken 12C|||32b|7uw|mo
+Handöl Pensionat & Stugby|ch|||Handöl 555|830 15||1zw|47m|mo
+Offsjökojan|ch||||||28b|8c2|mo
+@se_kristinehamn|59.2|13.9|se|Kristinehamn
+Hotell Bro|h||16|Spelmansgatan 20|681 31||u2|1me|o
+Hotell Marieberg|h||16|Mariebergsvägen 2|68137||y7|1hd|o
+Annexet City Hotel|h||||||ua|1lr|o
+Hotel Storfors|h||||||2lz|2x4|o
+Kristinehamns Golfklubb vandrarhem|ah||||||11z|1ry|o
+Krongården|ah||||||sl|1ap|o
+Lunedet|ah||||||1ka|40f|o
+Mariebergs Vandrarhem|ah||||||za|1hb|o
+Nancys B&B|mh||||||196|tp|o
+Park Hotell|h|||Floragatan 2|681 21||vz|1ln|o
+Pensionat Lungsund|mh||||||2hm|290|o
+Sockerslottet hotell|h||||||v6|1m6|o
+Stadshotellet|h||||||uk|1m2|o
+Strandgårdens Wärdshus|mh||||||12w|1es|o
+Chalet (nom non renseigné)|ch||||||1ue|31b|mo
+Chalet (nom non renseigné)|ch|||Käxsundet Fritid 7|68191||1et|3b6|mo
+@se_kivik|55.5|14.0|se|Kivik
+Svabesholms Kungsgård|h||9|Svabesholm|27735||18a|1sp|o
+Agada Lund B&B|mh|||Kiviks Stora Väg 59|27732||1g3|1ne|o
+Eternellgården|mh||||||18f|1y7|o
+Hotell Hanöbris|h|||Eliselundsvägen 6|277 30||1eo|1re|o
+Järnvägshotellet B&B|h||||||1ff|16w|o
+Kaptenshuset|h|||Kiviks stora väg 46|277 30||1dv|1s8|o
+Kiviks hotell|h||||||1ga|1ot|o
+Kivikstrand|h|||Stengatan 32|27730||1ga|1q2|o
+Rörums Gårdshotell|h||||||10j|1ws|o
+STF Vandarhem Haväng|ah|||Haväng|27737||1q6|1h2|o
+Svabesholms Kungsgård Pensionat|h||||||18p|1sh|o
+Systrarna på Kivik|ah||||||1gs|1mt|o
+Vitemölla badhotell|h|||Lejegatan 60|27732||1ip|1mm|o
+Ängdala Camping på Österlen|ah||||||1mb|1b3|o
+Hôtel (nom non renseigné)|h||5|Kungsgårdsvägen 17|277 35||18b|1sn|mo
+Kivikås / Östersken|ch|||Karakåsvägen 16|27735||1ck|1zn|mo
+@se_syssleback|60.5|12.7|se|Sysslebäck
+Långbergets Sporthotell|h|||Hotellvägen 1|68060||2gd|1e2|o
+Strandås B&B|mh||||||1ap|217|o
+Värdshuset Klardalälven|mh|||Näckåvägen 22|680 60||1su|1ar|o
+Lohyllan 59 - HYRSTIB.SE|ap||4|Lohyllan 59|||||mo
+Chalet (nom non renseigné)|ch||||||2fv|1a3|mo
+Chalet (nom non renseigné)|ch||||||2fh|1a6|mo
+Chalet (nom non renseigné)|ch||||||2gl|1cg|mo
+Chalet (nom non renseigné)|ch||||||2gr|1bq|mo
+Chalet (nom non renseigné)|ch||||||2gb|1br|mo
+Chalet (nom non renseigné)|ch||||||2g1|1cd|mo
+Chalet (nom non renseigné)|ch||||||2fy|1bc|mo
+Chalet (nom non renseigné)|ch||||||2g8|1ao|mo
+Chalet (nom non renseigné)|ch||||||2f2|1a7|mo
+Chalet (nom non renseigné)|ch||||||2eo|1ac|mo
+Chalet (nom non renseigné)|ch||||||31c|2ee|mo
+Holidayhouse|ch||||||16y|290|mo
+@se_bolso|56.7|13.4|se|Bolsö
+Bed & Breakfast Strandhem|ah||||||193|1n4|o
+Best Western BW Hotel Ljungby|mo|4||Ringvågen 1|||vi|3wi|o
+Bolmem Bed|ah||||||v1|2ap|o
+Hotel Garvaren|h||||||10o|444|o
+Hotel Terraza|h|4|||||112|45z|o
+Hotell Linnéa|h||||||11d|451|o
+Hägern Bed and Nature Rum & Camping|mh||||||2dg|2gq|o
+Vandrarhem Ljungby|ah||||||13p|49e|o
+Chalet (nom non renseigné)|ch||||||ur|1lg|mo
+Chalet (nom non renseigné)|ch||||||v0|1m4|mo
+Chalet (nom non renseigné)|ch||||||uw|1mu|mo
+Chalet (nom non renseigné)|ch||||||uj|1mh|mo
+Chalet (nom non renseigné)|ch||||||u7|1lr|mo
+Chalet (nom non renseigné)|ch||||||v1|1nn|mo
+Chalet (nom non renseigné)|ch||||||u6|1is|mo
+pinewood Lodge|ch|||1|34193||1kd|2hj|mo
+@se_falun|60.4|15.4|se|Falun
+Scandic Lugnet Falun|h|3|161|Svärdsjögatan 51|791 31||1n6|1yb|o
+Vassbo STF Vandrarhem|ah||16||||z8|zo|o
+Samuelsdals Pensionat|mh||6||||1es|1nr|o
+AirBnB|mh||1||||1je|1gc|o
+Falu Fängelse|ah|||Villavägen 17|791 37||1mv|1t4|o
+First Hotel Grand|h||||||1lb|1sz|o
+Gullnäsgården|ah|||Gamla Grycksbovägen 62|791 38||1u0|1iq|o
+Home Hotel Bergmästaren|h|||Bergsskolegränd 7|791 30||1l6|1te|o
+Hotel Falun|h|||Trotzgatan 16|791 30||1li|1t0|o
+Kopparstugans B&B|mh|||Bergshauptmansgatan 23|791 62||1k6|1qu|o
+Kynakulle|mh||||||tb|1gh|o
+Lindsberg kursgård|mh|||Lindsberg 10|791 91||22d|1at|o
+Polhem Bed and Breakfast|ah|||Krongårdsvägen 15|792 61||1jr|1nb|o
+STF Vandrarhem Falun/Sundborn|ah||||||1sn|2tp|o
+Maison d'hôtes (nom non renseigné)|mh||||791 93||15q|13v|mo
+@se_jarvso|61.5|15.8|se|Järvsö
+JBP hotell|h||32|Anders-Persvägen 31|827 51||1n0|2rw|o
+Alpbyn|ah||||||1pw|2rq|o
+Alphus|h||||||1pn|2s5|o
+Bergshotellet|h|||Vallmovägen 62|827 51||1mu|2qo|o
+Chinova Mötesgård|h||||||1am|2cx|o
+Harsagården|ah||||||yq|1bm|o
+Järvsöbaden|h||||||1lk|2t3|o
+Kramsta Gästgård & Konferens|h||||||1jy|2tp|o
+STF Undersvik Gårdshotell & Vandrarhem|ah||||||ty|40p|o
+Top Resort Järvsö|h||||||1oj|2rg|o
+Toppstugorna|h||||||1ox|2rn|o
+Järvsö crêperie & nattlogi|ch||1||||1my|2qa|mo
+Chalet (nom non renseigné)|ch|||Hällan 12|827 50||1r0|2qc|mo
+Harsagårdens stugby|ch||||||yw|1az|mo
+Järvsö Stugby|ch||||||1ms|2r8|mo
+@se_sarna|61.4|12.3|se|Särna
+Fjällbädden Vandrarhem|ah||||||2tn|tn|o
+Fulufjällsgården|ah|||Mörkret 13|79090||1x3|3ev|o
+Idregården|h||||||3iq|3ce|o
+Knappgården|mh||||||2k6|5a9|o
+Länsmansgården Vandrarhem|ah|||Starrbacksvägen 8|||28u|6j5|o
+Meddelanden|h||||||3iy|3bq|o
+Pernilla Wiberg Hotel|h||||||3ra|455|o
+Samegården|h||||||3j8|378|o
+Skogshalla|h||||||29q|5zp|o
+Skräddarns B&B|mh||||||1i3|1j1|o
+Sport hotellet Idre|h|||Högstvägen 7|||3kd|385|o
+Turistgården|ah|||Sjukstugevägen 4|790 90||29m|6d2|o
+Vandrarhem Särna/ Björkhagen|ah||||||28d|6g3|o
+Idre Fjäll Ski Appartements|ap||||||3rv|43w|mo
+Motel (nom non renseigné)|mo||||||1b2|1io|mo
+@se_hoor|55.7|13.2|se|Höör
+Elisefarm|h||||||zn|2pl|o
+Hörby Ringsjöstrand|h|3|||||15y|2zq|o
+Jularps Gård|h|||Jularps Gård|24393||1zb|2nt|o
+Lilla Råkeholm|mh||||||1z0|140|o
+Nyrups Naturhotell|h||||||244|25g|o
+Ringsjö Krog & Wärdshus|h|||Gamla Bo Stenlycke 201|||1ak|2aw|o
+STF Vandrarhem Höör/Frostavallen|ah|||360|24393||23d|2gd|o
+Stiftsgården Åkersberg|h||||||1ub|2ly|o
+Villa Grandilen Bed & Breakfast|mh|||Fulltoftavägen|||1ki|32q|o
+Auberge de jeunesse (nom non renseigné)|ah||||||200|2l2|mo
+Barncancerfondens Fritidsby|ch||||||2bc|36m|mo
+Creek Cabin|ch|||Höörsvägen 19|24392||2fm|2eu|mo
+Grona Huset|ch|||Ullstorp|243 93||24g|2p5|mo
+Maison d'hôtes (nom non renseigné)|mh|||Nils Johans väg 3|||1b0|285|mo
+Roda Huset|ch|||Ullstorp|243 93||24j|2p8|mo
+@se_sodertalje|59.0|17.4|se|Södertälje
+Ad Astra by Elite|h||161|Västra Mälarhamnen 9|15136||1k4|1q3|o
+Tvetagårdens Vandrarhem|ah||15||||17e|1ih|o
+Best Western Plus Skogshöjd|h|||Täppgatan 15|||1i0|1or|o
+Chefens hotell|h||||||1jq|1sj|o
+Hotel Kringelstaden|h|||Nygatan 5|15173||1hw|1qt|o
+Hotell Paradis|ap|||Paradisgränd 2-4|||1ji|1r1|o
+Quality Hotel Park|h||||||1hp|1r5|o
+Rastaholm|ah||||||299|1wf|o
+Rastaholms vandrarhem|ah||||||299|1wf|o
+Sanna & Dannes Bed & Breakfast|mh|||Solvägen|||1gb|1zx|o
+Scandic Södertälje|h||||||1cg|1vv|o
+The Dock|h||||||1i8|1rq|o
+Torpa Pensionat|h|||Torpavägen 4|||18n|1z4|o
+Maison d'hôtes (nom non renseigné)|mh||||||1tr|1pt|mo
+@se_mora|60.8|14.4|se|Mora
+Best Western Mora Hotell & Spa|h||140|Strandgatan 12|79230||1l4|13c|o
+HEIM Hotell|h||9|Kyrkogatan 33|79230||1kc|120|o
+Fridhemsgatan Hotel|h|||Fridhemsgatan 15|79230||1ka|11f|o
+Hotel Bishop Arms Mora|h|||Moragatan 6|792 30||1kz|12z|o
+Hotell Kung Gösta|h||||||1mj|18v|o
+Hotell Mora Parken|h||||||1me|yx|o
+Kristinebergs Bed & Breakfast|h|||Treffenbergsgatan 2|792 32||1md|17r|o
+Mora Vandrarhem & Gästhem|ah|||Bärsgardsvägen 5|79291||1ak|11w|o
+Moraklockan|mh||||||1i5|1z8|o
+Moraklockan Motell|mo||||||1ic|1zf|o
+Målkullorna Hostel|ah|||Björnramsgatan 2|79232||1lr|14h|o
+Saxvikens vandrarhem|mh|||Eldsläckarevägen 7|79236||1ji|12o|o
+Auberge de jeunesse (nom non renseigné)|ah|||Åmåsängsvägen 100|792 34||1e9|1a8|mo
+Vålbäckens stugby|ch||||||1f4|1qi|mo
+@se_halmstad|56.5|12.6|se|Halmstad
+Hotell Mårtensson|h||137|Storgatan 52|30243||1d7|205|o
+Halmstad Gårdshotell|h||20|Gamla Tylösandsvägen 102|||1ac|1h1|o
+Best Western Plus Grand Hotel|h|4|||||1b5|216|o
+Birkagårdens Vandrarhem|ah||||||1v5|2s5|o
+Good Morning Hotel|h||||||17f|2do|o
+Halmstad Hotel Apartments|h|||Strandvallen 7|302 57||1cp|2ce|o
+Home Hotel Norre Park|h|||Norra Vägen 7|30231||1dj|1zt|o
+Hotel Continental|h|||Kungsgatan 5|||1bf|20q|o
+Hotel Tylebäck|h||||||17r|136|o
+Hotell Natti Natti|h|||Stationsgatan 34|30245||1bk|21d|o
+ProfilHotels Halmstad Plaza|h|||Anna Lindhs plats 1|302 66||1b9|226|o
+STF Vandrarhem Halmstad/Kaptenshamn|ah||||||1ao|20g|o
+Scandic Hallandia|h||||||1c0|1zn|o
+Tylosand|h|4|||||15a|10r|o
+@se_sandoverken|62.5|17.6|se|Sandöverken
+Hotell Höga Kusten|h||28|Hornöberget 101|87294||2c7|2pn|o
+Bed & Breakfast|mh||||||10d|2mh|o
+Björkuddens Hotell & Restaurang|h|||Nyadal 179|87294||2du|2mp|o
+First Hotel Stadt|h||||||118|2m3|o
+Hamn stuga|ah|||Sandöverken|||2ec|2pe|o
+Highway Hotell och Restaurang|h||||||13u|2do|o
+Hotel City|h||||||10o|2mg|o
+Hotell Kramm|h||||||3c4|1cn|o
+Hotell Royal|h||||||11n|2k3|o
+STF Hotel och Vandrarhem Mitt i Härnösand|ah|||Köpmangatan 7|||110|2m0|o
+Sjögården Bed & Breakfast|mh||||||yb|2hk|o
+Vårsta hotell & vandrarhem|mh||||||ya|2gq|o
+Östanbäcken Bed & Breakfast|mh||||||102|2mn|o
+Auberge de jeunesse (nom non renseigné)|ah||||||3xm|1im|mo
+@se_sandviken|60.4|16.6|se|Sandviken
+11 Rum & Kök|ah|||Odengatan 30|81132||1pv|1dw|o
+Best Western Hedåsen|h|||Årsundavägen 100|811 61||1h5|1aj|o
+Bruksgården|h|||Stensmovägen 6|81134||1op|1g4|o
+Home Hotel Smedjan|h|||Smedsgatan 19|81139||1pf|1db|o
+Hotell Lindängen|h|||Barrsätragatan 54|811 36||1og|19g|o
+Högbo Brukshotell|h|||Hans Hiertas väg 5|81192||23p|1n0|o
+Högbo Hotell Skommarsgården|h|||Jutbacksvägen 14|81192||22f|1k2|o
+Högbo Vandrarhem|ah|||Högbovägen 219|81192||22q|1li|o
+Lägenhetshotell|ap|||Dragarbacken 5|811 36||1o6|199|o
+Nordicbo|h|||Hamngatan 37|81161||1l0|1by|o
+Norrgården|ah|||Linggatan 11|81132||1qh|1df|o
+Sandvikens Företagsboende|h|||Sanderängsgatan 5|81134||1px|1gd|o
+Slätterne Gård B&B|mh|||Kvarnströmsvägen 18|811 92||1yz|1fb|o
+Chalet (nom non renseigné)|ch||1||||1z0|1ez|mo
+@se_vimmerby|57.4|15.6|se|Vimmerby
+Björkbackens karaktärshotell|h|||Traktorgatan 3|598 23||20u|24z|o
+Fredenborgs Herrgärd|h||||||1cy|1l9|o
+Gullringens vandrarhem|ah||||||339|vy|o
+Hotell Ronja|h||||||21c|1xj|o
+Hörestadshults vandrarhem|ah||||||22r|2fb|o
+Oxgården|h|||Bullerbygatan 2|||24x|1y7|o
+Smålandsbyn|h|||Hultsfredsvägen 34|59840||1zm|1vj|o
+Söderhult|mh||||||2rm|10q|o
+Vimmerby Stadshotell Carl IX|h||||||21z|1yu|o
+Vimmerby Vandrarhem|ah|||12|||217|204|o
+Chalet (nom non renseigné)|ch||||||1q8|2vi|mo
+Chalet (nom non renseigné)|ch||||||1ok|2ti|mo
+Chalet (nom non renseigné)|ch|||2|||256|1ut|mo
+Chalet (nom non renseigné)|ch||||||24n|1v3|mo
+@se_karlshamn|56.0|14.7|se|Karlshamn
+Best Western|h|||Jannebergsvägen 2|37432||1gv|14s|o
+City Hotel Apartment|ap|||Rådhusgatan|374 36||1b1|18s|o
+First Hotel Carlshamn|h|||Varvsgatan 6|374 35||1aq|192|o
+Hotel Carlshamn|h|||Varvsgatan 1|374 35||1as|19c|o
+Hotell Bode|mh|||Södra Fogdelyckegatan 28|374 36||1bt|18g|o
+Innergårdens Bed & Breakfast|mh|||Regeringsgatan 111|374 38||1cg|197|o
+Karlshamns Vandrarhem|ah|||Surbrunnsvägen 1C|37439||1c6|1al|o
+Port Hotell|h|||Drottninggatan 102-104|374 38||1cx|17x|o
+Tjäro Hotell och Vandrarhem|ah|||Järnaviks Brygga|372 63||1bo|2oe|o
+22|ch||||||18g|1gx|mo
+23|ch||||||18g|1h1|mo
+Chalet (nom non renseigné)|ch||||||18j|1gu|mo
+Chalet (nom non renseigné)|ch||||||18f|1g7|mo
+Chalet (nom non renseigné)|ch||||||18m|1hp|mo
+@se_braknehoby|56.0|14.9|se|Bräkne-Hoby
+3 små hus B&B|mh|||Väbynäsvägen 8|372 63||1al|1us|o
+Den gungande gåsen|ah|||Järnaviksvägen 49|372 63||1fe|1cy|o
+Gunnar Svensson B&B|mh|||Väbyvägen 34|372 63||1fx|1m9|o
+Hans-Werner Bauss B&B|h|||Snickareliden 12|||1kq|1sf|o
+Hoby Gård Bed And Breakfast|mh|||Ronnebyvägen 1|372 63||1qn|1p2|o
+Hoby Kulle Herrgård B&B|mh|||Hobykullsvägen 7|372 62||1om|1nt|o
+Magasinet Järnavik|h|||Järnaviksvägen 70|372 63||1ip|1f4|o
+Villa Mimosa|ah|||Järnaviksvägen 80|372 63||1eg|1cd|o
+Ängholma B&B och Stugor|mh|||Väbynäs 1|372 63||1b9|1vn|o
+Chalet (nom non renseigné)|ch|||Järnaviksvägen 39|372 63||1fu|1d2|mo
+Chalet (nom non renseigné)|ch|||Bastuviksvägen 2|372 63||1ef|1d7|mo
+Garnanäs Sportfiskecamp|ch|||Garnanäsvägen 22|372 63||188|1g5|mo
+Hôtel (nom non renseigné)|h||||||1ol|1nk|mo
+Magasinet|ch||||||1ik|1f1|mo
+@se_olofstrom|56.1|14.1|se|Olofström
+Breanäs Hotell|h||||||1e3|1kw|o
+First Hotel Olofström|h|||Ågatan 211-64|293 92||1d8|3ae|o
+Fritzatorpet hotell|h|||Nytebodavägen 31-69|29391||1fr|302|o
+Hallandsboda stuga / B&B|mh|||Hemsjövägen 7|376 39||1mb|4uh|o
+Holje Bungalow vandrarhem|ah|||Karlshamnsvägen 258-0|293 22||1et|38t|o
+Högsma Bygdegård|ah||||||1kt|ww|o
+Killeboda Gård B&B|mh||||||v6|1d2|o
+Olofströms Vandrarhem|ah|||Olofströms Bowlinghall 13|293 42||1a5|39d|o
+Vävboden Bed & Breakfast|mh|||Sibbarpsvägen 10-4|293 93||vu|37d|o
+Alltidhult vid sjön Raslången|ap|||Alltidhultsvägen 3|293 91||181|2o5|mo
+Alltidhults skola|ap|||Alltidhultsvägen 31-69|293 91||18z|2qg|mo
+Brokamåla Gård|ap|||Nytebodavägen 118|293 91||1ll|2u3|mo
+Jägaretorpet hos Olofströms Jakt och Viltvård|ap|||Rosendalsvägen 337-7|293 91||1o4|34f|mo
+Villa Retretti|ch|||Alltidhultsvägen 101|293 91||184|2op|mo
+@se_saffle|58.8|12.6|se|Säffle
+Buda Gård|mh||||||3k0|3sh|o
+Krokstad Herrgård|h||||||2dk|2cu|o
+Mellanbrons B&B|mh||||||1y3|sz|o
+Nordgrenska gården|mh||||||1xh|ty|o
+Royal Hotel|h|3||Olof Trätäljagatan 2|66130||2js|2hk|o
+Solhagen|ah||||||2zu|28q|o
+Sunds Bed & Breakfast|mh||||||2ia|2ko|o
+Valdersrud Stenröset|mh||||66191||187|4fd|o
+Villa Billerud B&B|mh||||||2np|2fw|o
+Villa Örnäs Bed & Breakfast|mh||||||1wx|w5|o
+Åmåls statshotell|h||||||1xv|tg|o
+Byrestugan|ch||||||19t|4cj|mo
+Kilazweden|ch||||||32p|1h0|mo
+Rävgården|ch||||||32s|1hk|mo
+@se_bromma|59.2|17.7|se|Bromma
+First Hotel Brommaplan|h||68|Kvarnbacksvägen 135|168 74||12w|1ux|o
+Best Western Plus Bromma|h||||||17v|1wv|o
+Biz Apartment Bromma|h||||||16p|1z9|o
+Brommavik Hotell|h|||Karlsbodavägen 45|168 67||18a|209|o
+Hesselby Slott Hotell|h||||||1a1|170|o
+Livington Hotel|h||||||1bd|18e|o
+Mornington Bromma|h|4||Norrbyvägen 30|168 53||14p|21s|o
+Scandic Alvik|h|4||Gustavslundsvägen|167 51||10i|26e|o
+The Nooq Alvik|h|||Vidängsvägen 9|||11a|25d|o
+The Nooq Bromma|h|||Voltavägen 2-4|||14e|233|o
+Ulfsunda Slott|h||||||135|21c|o
+Åkeshovs slott|h||||||133|1qf|o
+Appartement touristique (nom non renseigné)|ap||||||162|207|mo
+@se_lysekil|58.1|11.3|se|Lysekil
+Lokus Hotell|h||13|Landsvägsgatan 2A|45335||1cx|139|o
+Grand Hotel|h||||||1cc|11u|o
+Grundéns Hotell|h||||||v5|11b|o
+Hotel Lysekil|h||||||1c2|11z|o
+Kärlingesunds Gård|ah||||||150|1o0|o
+Lysekil|mh||||||1c4|106|o
+Scoutvandrarhemmet|ah|||110|453 91||1vj|1v9|o
+Strandflickornas Gula Villan|h||||||1b0|10g|o
+Strandflickornas Vandrarhem&Kusthotell|h|||Turistgatan 13|||1b2|10y|o
+Strandflickornas havshotell|h|||Turistgatan 13|453 30||1at|100|o
+Villa Lönndal|h||||||v9|xh|o
+Hôtel (nom non renseigné)|h||||||142|18b|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2kf|34g|mo
+@se_rimforsa|57.8|15.4|se|Rimforsa
+Kinda Motell|mo||10||||2m6|25j|o
+B&B Björkfors Outdoor- Adventure|h|||Gamla Landsvägen 13|||1pd|3uj|o
+Kisa Wärdshus & Hotell|h||||||1fy|1tq|o
+Liljeholmen Herrgård|ah||||||2ls|2bb|o
+Rimforsa Strand|h|||Fredrika Bremers Allé|59046||2i0|28b|o
+Storgården i Rimforsa AB|h|||Storgården 1|59046||2eh|27m|o
+Öknehults vandrarhem i Kisa|ah||||||1sz|13m|o
+Östgötagården|ah||||||2lk|2c9|o
+Auberge de jeunesse (nom non renseigné)|ah|||Gamla landsvägen 13|||1pd|3ui|mo
+Chalet (nom non renseigné)|ch||||||1s6|2cl|mo
+Chalet (nom non renseigné)|ch||||||1uo|2d9|mo
+Chalet (nom non renseigné)|ch||||||1p9|3uh|mo
+Motel (nom non renseigné)|mo||||||2m2|25h|mo
+@se_bruksvallarna|62.5|12.2|se|Bruksvallarna
+Bruksvallarnas fjällhotell|h|||Stationsvägen 11|||134|1q2|o
+Fjällbäcken Lodge|h|||Rockvallen 70|84097||123|1i2|o
+Fjällgården|h||||||1jy|1gj|o
+Hotell Bruksvallsliden|h|||Myhrsvängen 12|||12t|1oj|o
+Walles fjällhotell|h|||Wallesvägen 43|||15m|1hm|o
+1|ch||||||12z|1ot|mo
+10|ch|||Wallesvägen 2A|||13d|1og|mo
+11|ch|||Wallesvägen 2B|||13g|1of|mo
+Bruksvallarnas stugby|ch|||Libacken 200|||13s|1q8|mo
+Chalet (nom non renseigné)|ch||||||130|1ou|mo
+Chalet (nom non renseigné)|ch||||||12l|1of|mo
+Doff|ch||||||149|1ne|mo
+Dole|ch||||||147|1n6|mo
+@se_ronneby|56.0|15.1|se|Ronneby
+Aspans Kurs- och lägergård med vandrarhem|mh|||Aspanvägen 34|372 97||19d|1nk|o
+Café Mandeltårtan B&B /Villa Flora Viola|mh|||Gymnastikpromenaden 4|372 38||1ig|1g8|o
+Hotell Davids Kulle|h|||Espedalsvägen 4|372 31||1mw|1b3|o
+Hviidehus Hotell|h|||Övre Brunnsvägen|372 36||1jv|1ev|o
+Risanäs Udde Gårdshotell|h|||Risanäsvägen 37|372 73||1cw|182|o
+Risanäs udde|h||||||1cx|180|o
+Ronneby Brunn Hotell|h|||Reddvägen 2|372 73||1hx|1gm|o
+Ronneby Brunnspark vandrarhem och B&B|ah|||Övre Brunnsvägen 54|372 36||1jo|1ex|o
+Ronneby Cityhotell|h|||Järnvägsgatan|372 29||1ll|1ex|o
+Ronneby Cityhotell|h|||Järnvägsgatan 11A|372 37||1la|1ft|o
+Villa Flora Viola|mh||||||1j3|1gj|o
+Villa Vesta Hotell|h|||Nedre Brunnsvägen 25|372 36||1ki|1el|o
+Äggaboden B&B|mh|||Gärestad 16|372 97||1kx|1se|o
+@se_hudiksvall|61.5|16.9|se|Hudiksvall
+Best Western Hotel Hudik|h|3||Norra Kyrkogatan 11|82430||1rn|1k4|o
+Hotell Glada Hudik|h|||Björnmyravägen|824 32||1ve|1dh|o
+Hotelstuga 1|ch||||||zj|46q|o
+Hotelstuga 2|ch||||||zj|46s|o
+Hotelstuga 3|ch||||||zj|46v|o
+Hotelstuga 4|ch||||||zj|46x|o
+Hotelstuga 5|ch||||||zj|46z|o
+Hotelstuga 6|ch||||||zi|470|o
+Hotelstuga 7|ch||||||zh|471|o
+Hotelstuga 8|ch||||||zh|473|o
+Hotelstuga 9|ch||||||zg|477|o
+Statt|h|4||Storgatan 36|||1r7|1mn|o
+Temperance|h||||||1ql|1l5|o
+@se_vaxjo|56.7|14.6|se|Växjö
+Scandic Växjö|h||123|Hejaragatan 19|||1f2|18o|o
+Nattvilan|ah||4||||zp|1z2|o
+Elite Park Hotel|h||||||1e6|1k7|o
+Elite Stadshotellet|h|||Kungsgatan 6A|351 04||1dg|1m1|o
+Home Hotel Cardinal|h|||Bäckgatan 10|352 30||1dl|1l0|o
+Hotel Esplanad|h||||||1ee|1l9|o
+Hotell Värend|h||||||1er|1m0|o
+Royal Corner|h||||||1dx|1ja|o
+STF Vandrarhem Växjö/Evedal|ah|||L J Brandts väg 11|35263||1ph|1pj|o
+Villa Vik|h|||Lenhovdavägen 72|35249||1pi|20i|o
+Öjaby Herrgård|h|||Öjabyvägen 113|352 50||1nd|11u|o
+Easy livin´apartment|ap||||||15p|1qu|mo
+@se_borgholm|56.7|16.5|se|Borgholm
+Strand Borgholm|h||111|Villagatan 2|387 32||1dl|155|o
+Ebbas Vandrarhem|ah||9|Storgatan 12|387 31||1dv|16s|o
+Gamla Televerket Bed & Breakfast|mh|||Västra Kyrkogatan 20A|387 31||1dy|176|o
+Guntorps Herrgård|h|||Guntorpsgatan 2|38736||1bv|1bt|o
+Hotell Borgholm|h|||Trädgårdsgatan 15|387 31||1dp|17s|o
+Pension Persson|mh|||Skepparegatan 1|||1cq|190|o
+STF Vandrarhem Borgholm Rosenfors|ah||||||1bp|1a6|o
+Villa Ingrid|h|3||Hantverkaregatan 6|387 31||1eg|16z|o
+Villa Verdi|h|||Verdandi Gränd 3|387 32||1dm|164|o
+tullgatan24.se|ah|||Tullgatan 24|387 34||1df|189|o
+Ölands Ro|mh|||Vässbylundsvägen 19|38791||2hr|2sz|o
+Kapelludden Camping o Stugor|ch||||||1et|17m|mo
+@se_boras|57.4|12.6|se|Borås
+Hotell Solhem Park|h||66|Vendelsbergsgatan 42|504 55||2go|2td|o
+Best Western Hotell Borås|h||||||2hl|2n1|o
+CentRum Turistlogi|ah|||Nygatan 4A|50336||2gz|2nd|o
+Comfort Hotel Jazz|h|||Allégatan 21|50332||2hn|2ms|o
+First Hotel Grand|h||||||2gq|2ln|o
+Regementsstadens Vandrarhem Hus 1|ah|||Brigadgatan 16|504 31||2eg|2g0|o
+Regementsstadens Vandrarhem Hus 2|ah||||||2ee|2fy|o
+Regementsstadens vandrarhem|ah|||Brigadgatan 14-16|50431||2ef|2g0|o
+Scandic Hotel Plaza Borås|h|||Allégatan 3|503 32||2i1|2mj|o
+Vandrarhem|ah||||||2m9|2kk|o
+Viskadalens Folkhögskola & Kursgård|ah||||||1gq|15n|o
+Chalet (nom non renseigné)|ch||||||37f|2de|mo
+@se_simrishamn|55.4|14.2|se|Simrishamn
+Baskemölla Vandrarhem|ah||26|Tjörnedalavägen 31|272 94||1is|sj|o
+Apotekarns Bed & Breakfast|mh||||||17g|15e|o
+Aurora Bed & Breakfast|mh||||||16k|13f|o
+Branteviks Viste Rum|mh||||||wn|13s|o
+Hotel Svea|h|3||Strandvägen 3|||184|16e|o
+Kockska Gården|h||||||179|14v|o
+Maritim|h|||Hamngatan 31|272 31||17l|16m|o
+Pizza House|mh|||Storgatan 44|||17b|13n|o
+STF Brantevik Vandrarhem|ah||||||va|14r|o
+Sköllen Gårdshotell|h||||||zb|10c|o
+Turistgården|h||||||17b|155|o
+Auberge de jeunesse (nom non renseigné)|ah||||||16a|13p|mo
+@se_arholma|59.7|18.9|se|Arholma
+STF Bull-August|ah||14|Arholma Södra byväg 8|76454||144|1mf|o
+Arholma Nord|h||||||18i|1pv|o
+Bodskär Arholma Nord|mh||||||18m|1q3|o
+Ovanskär Arholma Nord|mh||||||18g|1pu|o
+Sjöstugan Arholma Nord|mh||||||18w|1q3|o
+Stormladan Arholma Nord|mh||||||18s|1qb|o
+Maison d'hôtes (nom non renseigné)|mh||2||||161|1lu|mo
+Arholma Nord|ch||||||16e|1mc|mo
+Bergstugan|ch||||||1fk|1ae|mo
+Ekstugan|ch||||||1fq|19k|mo
+Huvudbyggnaden|ch||||||1ff|187|mo
+Strandstugan|ch||||||1fp|1a7|mo
+@se_ornskoldsvik|63.0|18.3|se|Örnsköldsvik
+Elite Plaza Hotel|h|||Hotellgatan 9|891 39||27u|36v|o
+First Hotel Statt|h||||||280|379|o
+Hotell Focus|h||||||28d|36r|o
+Hotell Veckefjärden|h||||||283|2x4|o
+Högsnäsgården|ah|||Högsnäs 99|||287|22u|o
+Park Hotell|h||||||293|35r|o
+Rättargården|mh|||Molidenvägen 26|||2x4|17q|o
+STF Vandrarhem Köpmanholmen|ah||||||1bc|29d|o
+Scandic Hotel|h||||||2c0|3by|o
+Strand City Hotel|h||||||27t|38k|o
+Örnsköldsviks vandrarhem|ah|||Viktoriaesplanaden 32|||29r|385|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1zf|3y1|mo
+@se_loderup|55.2|13.9|se|Löderup
+Ales BnB|mh|||Östra Kustvägen 861|27178||1h3|1d2|o
+B&B Vinkille|mh|||Vinkillevägen 54|27178||1i9|166|o
+Backåkra vandrarhem|ah||||||1hw|1st|o
+Borregården Bead & Breakfast|ah||||||1z2|1u2|o
+Kåseberga Gårdshotell & Spa|h||||||1fv|19q|o
+Löderups strandbad - hotell och restaurang|h||||||1fs|1mr|o
+Två hus på Österlen|h|||Österlenvägen 1067|||1rf|1xd|o
+Tygegården scoutgård|ah||||||1ga|1vb|o
+Villa Sandby B&B|h|||Sandbyvägen 90|||1se|23e|o
+Auberge de jeunesse (nom non renseigné)|ah|||Östra Kustvägen 1231|27177||1hw|1su|mo
+Kåseberga Byhus|ap|||Ales väg 15|||1fz|19w|mo
+Mälarhusen|ch||||||1nc|2bc|mo
+@se_stromsbruk|61.7|16.9|se|Strömsbruk
+17 Rum & Kök|mo||||||1rn|2fz|o
+Berggården Inn|mh|||Armévägen 3|82960||2p7|2om|o
+Bergsjö Hotel|h||||||272|18j|o
+Kustleden Vandrarhem|ah|||Harmångersvägen 2|82072||1bo|37c|o
+Mellanfjärden|h||||||1zj|3ex|o
+Rike Per Guesthouse|mh||||||24d|175|o
+Sjömanshemmet|ah||||||1jc|3h9|o
+Chalet (nom non renseigné)|ch||||||11h|3hh|mo
+Chalet (nom non renseigné)|ch||||||10z|3er|mo
+Chalet (nom non renseigné)|ch||||||140|3e1|mo
+Chalet (nom non renseigné)|ch||||||144|3fn|mo
+Chalet (nom non renseigné)|ch||||||15c|3am|mo
+@se_jarbo|60.6|16.3|se|Järbo
+Jädraås Herrgård|mh||||||1vd|19w|o
+Järbo Turism & Ekonomisk Förening|ah|||Halvarsbacken 7|81171||wn|294|o
+Kungsfors Herrgård|ah|||Björkvallsvägen 3|81195||184|1so|o
+Kungslodgen|h|||Kungsbergsvägen 51|81195||18c|1i8|o
+Ski Lodge|h|||Kungsbergsvägen 51|81195||18a|1in|o
+Wild Nordic|mh|||Kungsbergsvägen 60|81195||196|1ds|o
+Chalet (nom non renseigné)|ch|||Prinshöjden 1|||188|1h6|mo
+Chalet (nom non renseigné)|ch||||||17u|1gz|mo
+Chalet (nom non renseigné)|ch||||||18e|1gd|mo
+Chalet (nom non renseigné)|ch||||||1cq|3as|mo
+Solbacken|ch||||||18q|1la|mo
+Åhus A|ch|||Gamla Vintervägen 30|81195||189|1jn|mo
+@se_enkoping|59.4|16.9|se|Enköping
+Anno 1799|mh|||Kryddgårdsgatan 6|||1tj|1f0|o
+Bryggholmens gård|ah||||||10z|1sr|o
+Chiefland|mo||||||20m|39c|o
+Enköpings Vandrarhem Bredsand|ah||||||1r8|1h0|o
+Fagerudd Hotell & Konferans|h|||Bredsandsvägen 63|74948||1fp|1ax|o
+First Hotel Park Astoria|h||||||1tx|1e3|o
+Haga Slott|h||||||1kq|15m|o
+Jädra Gårdshotel|h|||Vårfrukyrka|745 95||23d|17m|o
+Kompassen|h|||Kaptensgatan 4|749 35||1sd|1f0|o
+Marieberg|h||||||1wj|1l6|o
+Sycklinge Rum och Frukost|mh||||||1ar|1nb|o
+Chalet (nom non renseigné)|ch||||||2ho|1w3|mo
+@se_molndal|57.3|11.8|se|Mölndal
+Brasserie X|h|||Göteborgsvägen 91|||2ua|1mh|o
+ET-Home|mh||||||1l5|2jc|o
+Good Morning Mölndal|h||||||2om|1i6|o
+Hotel Mölndals Bro|h|4||Nämndemansgatan 5|431 33||2r3|1p4|o
+Hotell Eken|h||||||2br|1ya|o
+Hotell Halland|h||||||1gj|254|o
+Hotell Nattmössan|h||||||1dd|275|o
+Kungsbacka vandrarhem|ah||||||1t5|2as|o
+Quality Hotel The Weaver|h|||Göteborgsvägen 91|||2u6|1mi|o
+Scandic Mölndal|h|||Barnhemsgatan 23|431 31||2q9|1nm|o
+Str Vandrahem Wendelsberg|ah||||||2t7|2h7|o
+Åby Hotel|h||||||2p0|1kj|o
+@se_eskilstuna|59.0|16.3|se|Eskilstuna
+Comfort Hotel Eskilstuna|h|||Hamngatan 9|63219||2vb|1o3|o
+Elite Stadshotellet Eskilstuna|h|||Hamngatan 11|63220||2ve|1ny|o
+Home Hotel Bolinder Munktell|h||||||2wk|1mo|o
+Hotel Malmköping|h||||||12c|39c|o
+Hotell Plevnagården|h||||||128|3bv|o
+Hållsta Home|ah||||||299|16s|o
+Plaza Hotel|h||||||2v4|1ly|o
+Stenkvistaskolan|ah||||||2h3|1ys|o
+Strand Hotell|h||||||313|3tz|o
+Sundbyholms slott|h||||||3gc|2ht|o
+Tuna Park|h|||Västerleden 58|63346||2zm|19r|o
+Vilsta Sporthotell|ah||||||2po|1me|o
+@se_falkenberg|56.6|12.3|se|Falkenberg
+Falkenberg Strandbad|h||||||28b|1i4|o
+Getinge Restaurang & Pizzeria & Motell|mo||||||1pj|3ee|o
+Grand Hotel|h||||||2cb|1hp|o
+Hallands kustvandrarhem|ah||||||24h|1r7|o
+Hotel Steria|h||||||2dq|1fh|o
+Hotell Hamngatan 27|h|||Hamngatan 27|31174||2bb|1if|o
+Hotell Vesterhavet|h||||||2av|1qe|o
+Pallas hotell|h|||Åke Tottsgatan 5|311 74||2bi|1g3|o
+Steninge Kuststation|ah|||Kustvägen 30|||1al|2jg|o
+Stopover Falkenberg|h|||Mellangårdsvägen 10|||2jz|1p0|o
+Stugebo|mh||||||1ak|2k1|o
+Värdshuset Hwitan|h||||||2cl|1hu|o
+@se_kalmar|56.5|16.2|se|Kalmar
+Calmar Stadshotell|h||132|Stortorget 14|392 32||19m|1ab|o
+Slottshotellet|h||45|Slottsvägen 7|39233||18u|16w|o
+Best Western Hotell Kalmarsund|h||||||19n|18o|o
+First Hotel Witt|h||||||19h|1ag|o
+Frimurarehotellet|h||||||194|18n|o
+Home Hotel Tapto|h||||||18s|1a7|o
+Hotell Hilda|h|||Esplanaden|39234||1a2|175|o
+Rasta Kalmar|mo|||Ölandsleden 7|||1f0|y1|o
+Rockneby Bed & Breakfast|mh||||||2a7|18h|o
+Scandic Kalmar Väst|h|||Dragonvägen 7|392 39||1c0|xc|o
+Svanen|h|||Rappegatan 1|||1by|1am|o
+@se_bro|56.3|14.8|se|Bro
+Villa Aske|h|4|88|Aske allé 2|19792||piu|ly1|o
+Abrahams Camp|ah||||||1dp|3c7|o
+Biskops-Arnö Vandrarhem|ah||||||py7|kq7|o
+Friiberghs Herrgård|h||||||q8b|kuk|o
+Grimsnäs herrgård|mh||||||2ug|44l|o
+Happy Tammsvik|h||||197 91||op1|llo|o
+Korrö Hotell & Vandrarhem|ah||||||2ic|32k|o
+Sjöviksgården|mh||||||1n6|2qi|o
+The Downbeat Hotel Tingsryd|h||||||1po|1ed|o
+Woodstock B&B|mh||||||pq1|ko5|o
+Bro Skola|ch|||16|360 24||25n|32o|mo
+@se_malmby|59.1|16.7|se|Malmby
+Låsta Gårdshotell|mh||13||64594||1ub|30y|o
+Arphus|mh||||||24j|112|o
+Chrisiw Bed & Breakfast|mh||||||27f|2ks|o
+Gripsholms Värdshus|h||||||17y|419|o
+Hotel Bishops Arms|h||||||24u|2iy|o
+Hotell Laurentius|h||||||24j|2lo|o
+Malmgården STF Vandrarhem Strängnäs|ah||||||1tk|2ru|o
+Skäggesta|ah||||||1dm|2yj|o
+Ulvhälls Herrgård|h||||64540||20z|2n5|o
+Östa Gård|mh||||||231|3x2|o
+Maison d'hôtes (nom non renseigné)|mh||||||2kj|2jb|mo
+@se_sorsjon|61.2|12.8|se|Sörsjön
+Norrsjön Gästgifveri & Spa|ah|||Norrsjön 1|78069||1pl|271|o
+Road-Café Nornäs|ah|||Nornäsvägen 70|78069||1sf|3e9|o
+Schweden Aktiv|ah||||||1ti|3er|o
+Blästkojan|ch||||||23m|3du|mo
+Chalet (nom non renseigné)|ch||||||1n9|3ac|mo
+Chalet (nom non renseigné)|ch||||||1e2|136|mo
+Dragonsbygget|ch||||||220|3m3|mo
+Glyfjärdskojan|ch||||||1yj|3yq|mo
+Lövnäsgården|ch||||||15b|4f4|mo
+Rausenkojan|ch||||||20m|3i5|mo
+Älgstugan|ch||||||2f6|27b|mo
+@se_lidingo|59.2|18.0|se|Lidingö
+Ellery Beach House|h||||||19l|1yq|o
+Hotel Ariston|h||||||1aj|15t|o
+Hotel Foresta|h||||||18h|xi|o
+Lidingö Arena Hotell|h|||Stockholmsvägen 35|181 33||19t|zb|o
+Lidingö Hotell & Utbildningscentrum|h|||Kottlavägen|181 41||17c|1b5|o
+Pier16|h|||Värdshusvägen 14-16|||17m|1t0|o
+Ruin retreat|h|||Grävlingsbergsvägen 16|||17t|24u|o
+Rönneberga|h||||||19o|1vf|o
+Skogshem & Wijk Conference Center|h||||||1a1|1qu|o
+Boo Boo Living|ap|||Agavägen 11|18155||14k|16z|mo
+Maison d'hôtes (nom non renseigné)|mh|||Holavedsvägen 17|181 64||172|1pa|mo
+@se_nynashamn|58.6|17.7|se|Nynäshamn
+Landsort Vandrarhem|ah||||||139|1ae|o
+Lövhagens vandrarhem|ah||||||24s|1qq|o
+Nickstabadet|ah||||||2dc|1u9|o
+Nynäs Havsbadet|h||||||28x|1wi|o
+Nåttarö vandrarhem|ah||||||27e|3cr|o
+Skärgårdshotellet|h|||Kaptensgatan 2|14931||2cg|1yg|o
+Sporthotellet|h||||||2i0|1qi|o
+Svedtiljas Livsstilshotell|h||||||13t|1af|o
+Utsikten Meetings|h|||Utsiktsvägen 10|149 41||2ff|1y7|o
+Auberge de jeunesse (nom non renseigné)|ah||||||27c|3d0|mo
+Landsorts Stuguthyrning|ch||||||1av|17i|mo
+@se_alingsas|57.8|12.3|se|Alingsås
+Brobacka B&B|mh||||||1ds|115|o
+Grand Hotel Alingsås|h|||Bankgatan 1|44130||zj|1si|o
+Isak|ah|||1|441 93||180|3bt|o
+Lilla Hotellet i Alingsås|h|||Magasinsgatan 1|44130||zr|1sc|o
+Mathias Kök & Rum|h||||||1si|3x4|o
+Vandrarhem Vårgårda|ah||||||1rv|44e|o
+Villa Plantaget|ah||||||10v|1s2|o
+Chalet (nom non renseigné)|ch||||||1p4|2mu|mo
+Chalet (nom non renseigné)|ch||||||1y0|3de|mo
+Chalet (nom non renseigné)|ch||||||w5|2el|mo
+Chalet (nom non renseigné)|ch||||||un|2be|mo
+@se_gunnarsbyn|65.7|21.4|se|Gunnarsbyn
+Sörbyn Lodge|h||||||2qe|2zb|o
+Chalet (nom non renseigné)|ch||||||33x|1dt|mo
+Chalet (nom non renseigné)|ch||||||34s|1cv|mo
+Chalet (nom non renseigné)|ch||||||2x5|1u5|mo
+Chalet (nom non renseigné)|ch||||||2xj|1sv|mo
+Chalet (nom non renseigné)|ch||||||1ru|21a|mo
+Chalet (nom non renseigné)|ch||||||2qs|2za|mo
+Chalet (nom non renseigné)|ch||||||2qd|2yy|mo
+Chalet (nom non renseigné)|ch||||||17k|2bb|mo
+Hôtel (nom non renseigné)|h||||||17h|2b6|mo
+Rikardsgårdenlodge|ch|||Åträsk 3|96197||33s|1c4|mo
+@se_skelleftea|64.6|20.8|se|Skellefteå
+Elite Wood Hotel|h||205|Torggatan 3|||168|16v|o
+B&B Gränden|mh||||||16f|15m|o
+Brunnsgården|ah||||||15v|10z|o
+Comfort Hotel Skellefteå|h|||Stationsgatan 8-10|931 31||15q|15x|o
+Hotel Victoria|h||||||15t|16k|o
+Hotell Aurum|h||||||11m|1b4|o
+Hotell Stensborg|h||||||16u|187|o
+Malmia Hotel|h||||||15y|16w|o
+Scandic Skellefteå|h||||||164|19i|o
+Vandrarhem Skellefteå|ah||||||16f|wc|o
+@se_sollentuna|59.3|17.8|se|Sollentuna
+Bergendal Kurs & Konferens|h||126|Landsnoravägen 110|19255||106|1es|o
+Good Morning Hotels Sollentuna|h||108||||149|14w|o
+Hotel Sjövillan|h|3|20|Rotebergsvägen 7|19278||1dz|yj|o
+Edsviken Hotell|h|||Sollentunavägen 225A|19135||12y|15n|o
+Ett smart hotell|h|||Sollentunavägen 133A|19144||y6|16z|o
+Holiday Hostel|ah|||Rotebergsvägen 11|19278||1e1|ya|o
+Part-Time Startseite Rotebro|mh|||Kung Hans väg 8|192 68||1cb|vi|o
+Pensionat Norrviken|h|||Stationsallén 3|19270||17y|y4|o
+Scandic Star Sollentuna|h|||Aniaraplatsen 8|19147||z9|161|o
+Magnolia House|ap|||Ryavägen 20|191 63||z9|zf|mo
+@se_skovde|58.0|13.7|se|Skövde
+Quality Hotel Prisma|ah||114|Ekedalsgatan 2|54138||2zs|17o|o
+Knistad Hotell och Konferens|h||79||54192||390|1w9|o
+Billingehus|h||||||341|xq|o
+Hasslum Studenthem|ah|||Kylarvägen 2C|54937||326|1da|o
+Home Hotel Majoren|h||||||30j|15u|o
+Hotel Skövde|h||||||303|15t|o
+Scandic Billingen|h||||||309|15m|o
+Skövde Vandrarhem|ah|||Kaplansgatan 10|54934||318|18o|o
+Tidaholms stadshotell|h||||||1e2|20g|o
+Öhns gård|ah||||||430|1d4|o
+@se_karlskoga|59.0|14.3|se|Karlskoga
+Hotell Alfred Nobel|h||72||||2iz|1qa|o
+Bofors Hotell|h||||||2ja|1vd|o
+Hallagårdens B&B|mh||||||1xf|420|o
+Hotell Grönfeltsgården|h|||Grönfeltsgatan 29|691 41||2hf|1se|o
+Hotell Krey|h|||Kanalvägen 1|69153||2k0|1w7|o
+Karlskoga Hotell|h||||||2ij|1ta|o
+Vandrarhem Udden|ah||||||2e7|1o2|o
+Äventyrslogi Boda Borg|ah||||||2i1|1ft|o
+Naturevents|ch||||||1ev|2pg|mo
+Stenbäcken|ch||||||1rw|3db|mo
+@se_byxelkrok|57.1|16.8|se|Byxelkrok
+STF Böda|ah||25||||122|1zg|o
+Annas Ställe B&B|mh|||Svanugnsvägen 6|||1rf|1mi|o
+Byxelkroks Gästhem|mh|||Neptunivägen 10|387 75||1qz|1mb|o
+Byxelkroks Marina|h||||||1qr|1lt|o
+Hälluddens Stugby & Kursgård|ah||||||1z1|1zk|o
+Pensionat Grankullavik|mh||||||1t2|2an|o
+Pensionat Hornsjön|mh||||||ta|18w|o
+Chalet (nom non renseigné)|ch||||||1z2|1zh|mo
+Hôtel (nom non renseigné)|h||||||18m|1sd|mo
+Kronocamping Böda Sand|ch||||||1cg|1x4|mo
+@se_norrtalje|59.5|18.5|se|Norrtälje
+Pensionat Granparken|h||18|Gjuterivägen 10|761 40||1yr|1o5|o
+Carlberg|mh||||||11c|101|o
+Marholmen|h|||Marholmen 1|||1fs|25z|o
+Sven Fredrikssons Bed & breakfast|mh|||Vasagatan 4G|76131||20j|1jy|o
+Vandrarhemmet Hvilan Norrtälje|ah|||Lundmansgatan 9c|76145||1yp|1gv|o
+Åtellet|h|||Sjötullsgatan 10|761 30||1zn|1lm|o
+Chalet (nom non renseigné)|ch||||||1fg|24z|mo
+Chalet (nom non renseigné)|ch||||||1fn|273|mo
+Chalet (nom non renseigné)|ch||||||1fm|26a|mo
+Chalet (nom non renseigné)|ch||||||1fj|23r|mo
+@se_mariestad|58.5|13.6|se|Mariestad
+Hotel Wictoria|h|3|14|Drottninggatan 7|54234||1l9|1r1|o
+Hotel Wi|h||||||1l9|1r2|o
+Rattugglan|h||||||1hl|201|o
+Rumsuthyrning Finska föreningen|ah||||||1ne|1pb|o
+STF Vandrarhem Mariestad|ah||||||1ml|1p7|o
+STF vandrarhem Lugnåsberget|ah||||||w1|vg|o
+Stadshotellet|h||||||1m6|1qb|o
+Vänerport|h||||||1my|1p5|o
+Waterside Mariestad|ah||||||1m2|1nv|o
+Hôtel (nom non renseigné)|h||||||1me|1r6|mo
+@se_vastervik|57.6|16.5|se|Västervik
+Lilla Hotellet|h||14|Lucernavägen 2|593 50||15k|16i|o
+Ackrells|mh||||||17p|13h|o
+Centralhotellet|h||||||17i|138|o
+Hasselö vandrarhem|ah||||||1tj|1rp|o
+Hotel Slottsholmen|h||||||18v|13u|o
+Hotell Fängelset|h||||||173|13n|o
+Hotell Kungsljus|h|||Bredgatan 13|593 30||17u|12q|o
+STF Vandrarhem Loftahammar|ah||||||2dc|1in|o
+Stadshotellet|h||||||186|139|o
+Hôtel (nom non renseigné)|h||||||190|1ei|mo
+@se_hassela|61.9|16.5|se|Hassela
+Hassela Vandrarhem|ah||5|Sundsvallsvägen 1|82998||1mf|1n2|o
+Franshammars Kraftstation & Vandrarhem|ah||||||1ld|1fd|o
+Pensionat Hassela|ah||||||1me|1mn|o
+Björnen|ch||||||1es|1ph|mo
+Bävern|ch||||||1eb|1rg|mo
+Chalet (nom non renseigné)|ch||||||1dv|1qo|mo
+Chalet (nom non renseigné)|ch||||||1eb|1rg|mo
+Chalet (nom non renseigné)|ch||||||1es|1ph|mo
+Kristallen|ch||||||1dv|1qo|mo
+Maxi|ch||||||1ed|1qp|mo
+@se_gunnebo|57.4|16.4|se|Gunnebo
+Blankaholms Gästgiveri|h|||Nedre Torget 5|59397||1gr|yl|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1hi|uw|mo
+Bjulebo Gård|ch|||2|59093||1qv|zw|mo
+Chalet (nom non renseigné)|ch||||||1vl|19l|mo
+Chalet (nom non renseigné)|ch||||||1rk|zu|mo
+Chalet (nom non renseigné)|ch||||||1r9|10l|mo
+Chalet (nom non renseigné)|ch||||||1r6|zk|mo
+Chalet (nom non renseigné)|ch||||||1gt|ye|mo
+Lyckebo|ap|||1|59374||1qp|10h|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1hh|ux|mo
+@se_angelholm|56.0|12.7|se|Ängelholm
+Hotel Lilton|h|||Järnvägsgatan 29|262 32||1vm|17u|o
+Hotell Erikslund|h|3||Åstorpsvägen 15|262 96||1hw|17a|o
+Hus 57|h|||Östergatan 57|262 31||1wh|1a8|o
+Klitterhus|h|||Klittervägen 45|26263||21d|11s|o
+Restaurang Hotel Rosenberg|h||||||11j|1wt|o
+Turtles Hotel|h|||Svenskehögsgatan 17|||1x2|1c6|o
+Villa Rönne|h|||Västra Kyrkogatan 1|||1vg|17w|o
+Ängelholms Vandrarhem|ah|||Landshövdingevägen 2|262 52||1vb|17j|o
+Chalet (nom non renseigné)|ch|||Fridriksbergvägen|||yj|28e|mo
+Hôtel (nom non renseigné)|h||||||12l|1x7|mo
+@se_arild|56.1|12.3|se|Arild
+Grand Hôtel Mölle|h||||||1fk|1hm|o
+Hotel Kullaberg|h||||||1er|1i2|o
+Kullagårdens Wärdshus|h||||||1ja|1az|o
+Pensionat Krukan|h||||||1eq|1jl|o
+Pensionat Strandgården|h|||Norra Strandvägen 52|||1fk|1h9|o
+Rusthållargården|h|||Stora Vägen 26|263 73||1ch|23c|o
+Skogvaktaregården|ah||||||2kx|21q|o
+Chalet (nom non renseigné)|ch|||Lilla vägen 58|||1a4|24i|mo
+Fyrplatsen|ch||||||2p2|1wc|mo
+SCA Personalstiftelserna|ch||||||1fe|1k2|mo
+@se_virserum|57.0|15.1|se|Virserum
+Bo hos Levisson|ah||||||2g0|3q2|o
+Café Ängeln|mh||||||2g4|3qk|o
+Hotell Dacke|h||||||2fi|3q5|o
+STF vandrarhem Fågelfors|ah||||||1lm|5ni|o
+Stugor B&B|mh||||||36v|1or|o
+Trollebo Gård|mh||||||2er|1gq|o
+Virserums vandrarhem|ah|||Södra Järnvägsgatan 9|57080||2gv|3p6|o
+Wallby Säteri|h||||||2sb|24c|o
+Chalet (nom non renseigné)|ch||||||1dd|5qk|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2ve|22z|mo
+@se_svenljunga|57.1|12.5|se|Svenljunga
+B&B Parksäter|mh||||||1nr|4yv|o
+Hemma på Klev|ah||||||16p|3q8|o
+Mandy´s Inn Motel|mo||||||1m4|2y2|o
+Sångbergs Färs & Bärs|h||||||2z3|6jv|o
+Två Skyttlar|h||||||2pr|1j0|o
+Vandrarhem Kalv|mh||||||14l|4bs|o
+Villa Strömsfors|h||||||2tq|5ks|o
+Chalet (nom non renseigné)|ch|||103|||28i|52i|mo
+Chalet (nom non renseigné)|ch||||||23g|19z|mo
+Stenhult|ch||||||1xg|392|mo
+@se_ed|58.7|11.8|se|Ed
+Alcatraz|ah|||Bruksvägen 10-12|66693||3tf|2d7|o
+Gammelgården|ah||||||2j1|3do|o
+Henneviken bnb|mh|||160|66891||26x|29n|o
+Hotel Carl XII|h||||||1n3|zi|o
+Hotell Dalia|h||||||2jk|3c1|o
+Hotell Dalsland|h||||||1mv|yf|o
+Hotell Hemgården|h||||||2j2|3be|o
+Roynes Sjömagasin|h|||Bruksvägen 7|66693||3t1|2d3|o
+Stationshuset bed and breakfast i Ed|ah|||Norra Moränvägen 6|||1nd|10z|o
+Hålan|ch||||||1jc|w2|mo
+@se_katrineholm|58.8|15.8|se|Katrineholm
+Best Western Hotel Statt i Katrineholm|h||||||1is|35p|o
+Ekbackens vandrarhem|ah||||||1e9|2zk|o
+Hotell Gillet|h|||Tingshusgatan 10|641 45||1j9|35n|o
+Hotell Kungsbacken|h||||||1hf|339|o
+Julita gård vandrarhem|ah||||||2p4|1vr|o
+Minihotell Lindåsen|ah||||||2hz|1g4|o
+STF Vandrarhem Katrineholm|ah||||||1c7|36c|o
+Skogis Bed & Breakfast|mh||||||1ay|4bw|o
+Åsa Folkhögskola vandrarhem|ah||||||1ta|53c|o
+Hultstugan|ch||||||35w|3bv|mo
+@se_tallberg|60.7|14.8|se|Tällberg
+Dalecarlia Hotel & Spa|h|4|||||x0|1ge|o
+First Hotel Klockargården|h||||||yy|1hu|o
+First Hotel Tällberg|h||||||yr|1ju|o
+Green Hotel|h|||Ovabacksgattu 17|79370||xi|1ik|o
+Klockargården Hotell|h|||Siljansvägen 456|793 70||yr|1hm|o
+Sjugare B&B|mh|||Bergsängs backar 30|||sq|216|o
+Tällbergsgården|h|||Holgattu 1|793 70||yc|1i1|o
+Villa Klockarbo|mh||||||yo|1hf|o
+Villa Långbers|h|||Vår Herres gattu 28|||x9|1lc|o
+Åkerblads Hotell|h|||Sjögattu 2|||z5|1he|o
+@se_hallefors|59.5|14.3|se|Hällefors
+Herrgården Grythyttan|h||||||1kw|1xb|o
+Hällefors Herrgård|h|||Svedbergsvägen 2|712 34||278|1m5|o
+Hällefors Vandrarhem Kanot & Kajakcenter|ah|||Saxhyttevägen 2|71234||27j|1kv|o
+Källebacken|ah||||||td|1di|o
+Loka brunn - Reception|h||||||t3|1dr|o
+Nyhyttan Eatates AB|h||||||1c5|3xn|o
+Nyhyttans Kurort Vandrarhem|ah||||||1c8|3xw|o
+Sävenfors Lodge & Vineri|h||||||2xu|1tl|o
+Sävsjön Bönde|ah||||||34v|1xl|o
+Vandrarhem Loka Brunn|ah||||||t4|1dj|o
+@se_kista|59.2|17.8|se|Kista
+Scandic Victoria Tower|h||299|Arne Beurlings Torg 3A|||1li|17r|o
+Comfort Hotel Kista|h||194||||1ka|15l|o
+The Studio Hotel|h||160|Skalholtsgatan 2|||1jj|16i|o
+Connect Hotel Kista|h||112||||1jy|161|o
+Aiden Hotel|h||||||1k0|161|o
+Memory Hotel|h|||Borgarfjordsgatan 3|164 40||1lh|153|o
+Scandic Kista|h|||Färögatan 9|16440||1k3|158|o
+StayAt Kista|h||||||1kl|13p|o
+Ирма|ah|||143|||1jm|103|o
+@se_varnamo|57.0|13.7|se|Värnamo
+Scandic Värnamo|h||121|Storgatsbacken 20 E|331 30||1fc|2mn|o
+Hotel Vidöstern|h||114|1|331 34||19l|2vt|o
+Best Western|h|3|70|Storgatan 28|33130||1f5|2nc|o
+Rasta|h|3|35|Bredastensvägen 3|331 44||18o|2wo|o
+Hotell Apladalen|mh||18|Växjövägen 5B|331 32||1er|2q6|o
+Smedtorps B&B|mh||9||||1eu|2kx|o
+Bäckaskogs bed & breakfast|ah||||||1ke|2w2|o
+Lövö|ah||||||20u|1do|o
+Värnamo Folkhögskolas vandrarhem|ah||||||1gu|2jq|o
+@se_kristianstad|55.9|14.0|se|Kristianstad
+Home Hotel Christian IV|h||86|Västra Boulevarden 15|29131||10a|16k|o
+Annas Hotell|h|||Näsbychaussén 35|291 35||15w|178|o
+Charlottsborgs Vandrarhem|ah||||||xb|z9|o
+Hotel Anno 1937|h|||Västra Storgatan 17|29132||10r|16q|o
+Hotel Bishops Inn|h||||||10s|169|o
+Hotel Park Allé|h|||Västra Boulevarden 35|29131||zt|16y|o
+Kong Christian Hotell & Pub|h||||||zt|180|o
+Quality Hotel Grand|h|||Västra Storgatan 15|29132||10t|16r|o
+Stadshotellet Kristianstad|h|3|||||10f|173|o
+@se_tanndalen|62.4|12.0|se|Tänndalen
+Ski Lodge Tänndalen|h||65|Fäbodvägen 12|84698||1c4|1qb|o
+Fjällnäs Högfjällshotell|h||||||1j3|1d2|o
+Siljeströms stugby|h|||Rörosvägen 532|840 98||14y|2hu|o
+Strandgården|h||||||1i4|1eo|o
+Tänndalen Högfjällshotell - Röstavallen|h||||||190|212|o
+Tänndalen/ Skarvruet|ah||||||12o|359|o
+Björkhöjden|ch|||Björkstigen 3|840 98||148|2kk|mo
+Skarven|ch|||Tänndalsvallen 625|||133|2d9|mo
+Storstugan|ch|||Tänndalsvallen 646|||12r|2cz|mo
+@se_trelleborg|55.2|13.0|se|Trelleborg
+Palm Tree Hotel|h|3|42|Corfitz-Beck-Friisgatan 3|231 42||1cb|17b|o
+Cronia Living Bed & Breakfast|mh|||Järnvägsgatan 29|231 44||1bj|19t|o
+Home Hotel Magasinet|h|||Hamngatan 9|||1c2|16t|o
+Night Stop|h||||||1bi|1aq|o
+Smygehuk Vandrarhem|ah||||||12i|2pz|o
+Smygehus|h||||||155|2yk|o
+Systrar & Bönor|mh|||Algatan 28|23142||1cd|17l|o
+Willow Hotel|h||||||1c5|17f|o
+Äspögarden|mh||||||1cp|31t|o
+@se_lidkoping|58.3|13.0|se|Lidköping
+Hotel Rådhuset|h||33|Nya Stadens torg 8|531 31||1ku|17r|o
+Best Western Edward Hotel|h||||||1k7|19l|o
+Broholm Bed & Breakfast|mh||||||1i5|15c|o
+De la Gardie Park vandrarhem|ah||||||1jv|1d3|o
+Lidköpings vandrarhem|ah||||||1k9|18u|o
+Park hotell|h|||Mellbygatan 24|531 51||1jj|16a|o
+Stadt|h||||||1kh|18r|o
+Vandrarhem Tändstickan/MyHostel Lidköping|ah|||Kinnegatan 15|||1kc|1ax|o
+Hôtel (nom non renseigné)|h||||||1kd|194|mo
+@se_undersaker|63.0|12.9|se|Undersåker
+STF Södergården Vandrarhem Åre|ah||21|Fjällfararvägen 2|83796||2fs|2w4|o
+Gårdhuset Vandrarhem|ah||7|Byvägen 76|837 95||2fu|2li|o
+Hållandsgården|h||||||2hb|3k1|o
+Ottsjö Fjällhotell|h||||||1nv|170|o
+Per Olsgården|ah||||||17p|1be|o
+Trillevallens Högfjällshotell|h||||||20a|27i|o
+Vallbo fjällgård|ah||||||17m|1bk|o
+Vandrarhem Are|ah||||||2nt|2cu|o
+Åre Fjällsätra|h||||||2g5|2lm|o
+@se_dalaro|58.9|18.2|se|Dalarö
+Svinnock|mh||8||||1l5|200|o
+Thielska villan|ah||5||||11x|2g6|o
+Skärgårdsboende på Ornö|mh||3|Torsnäsudd 15|||16l|156|o
+Dalarö hotell Bellevue|h||||||1ss|1mo|o
+Familjestugan|ah||||||10u|2gf|o
+Grundet|ah||||||21v|2z6|o
+Vandrarhemmet Lotsen|ah|||Tullbacken 4|13770||1ry|1li|o
+Norrötorpet|ch||1||||172|2fy|mo
+Gålö Havsbad|ch||||||1i2|w8|mo
+@se_skillingaryd|57.1|13.8|se|Skillingaryd
+Villa Vilan B&B|mh||3|Galtås|56892||215|1uq|o
+Götaströms värdshus|h||||||2p9|2b9|o
+Hotel Småland|h|||Åkaregatan 2|568 92||1xo|2ao|o
+Kittlakull|ah||||||1gp|10l|o
+Stiftsgården Tallnäs|ah||||||2aq|2u4|o
+Svänö|ah||||||1o5|1bo|o
+Chalet (nom non renseigné)|ch||||||203|10b|mo
+Ekkulle Holiday Home|ch|||1|56892||20w|1u5|mo
+Äppellund Holiday Home|ch|||1|56892||213|1uy|mo
+@se_laholm|56.3|12.8|se|Laholm
+Freden Hotell & Wärdshus|h||||||1p5|3zd|o
+Lögnäs gård|h|||Lögnäsvägen 62|312 96||1cg|1h9|o
+STF Vandrarhem Laholm|ah|||Tivolivägen|||1mc|1vy|o
+Solstickans vandrarhem|ah||||||1hj|13p|o
+Stadshotell|h||||||1nf|1vh|o
+Tallhöjden|h||||||38l|2h1|o
+Vallåsens värdshus|mh|||Rössjöholmsvägen 20|||sp|2fu|o
+Maison d'hôtes (nom non renseigné)|mh||1|Göstrop 145|31292||2e8|2py|mo
+Motel (nom non renseigné)|mo||||||194|2b4|mo
+@se_obbhult106|57.0|12.5|se|Obbhult 106
+Backa Loge|ah||||||1jg|4ze|o
+Gunnarsjö Natur: Rum och Frukost|mh||||||2ek|11c|o
+Lia Hof|h||||311 62||1il|2c2|o
+Route 154 Motell|mo||||||1uh|2rj|o
+Villa Manhem|mh||||||1un|2t9|o
+Auberge de jeunesse (nom non renseigné)|ah||||||tm|43u|mo
+Chalet (nom non renseigné)|ch|||7|||yg|3gj|mo
+Chalet (nom non renseigné)|ch||||||1pg|4gi|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1vi|2tv|mo
+@se_morbylanga|56.1|16.2|se|Mörbylånga
+Allegården Kastlösa|h|||Kastlösa bygata 2|386 61||2rs|1rh|o
+Brukshotellet Degerhamn|h||||||1z1|1mi|o
+Hotell Magasin 1|h||||||3av|1co|o
+Ottenby vandrarhem|ah||||||12c|1yd|o
+STF Stora Frögården|h|||Stora Frögårdsvägen 12|386 60||3ny|1li|o
+Segerstad Fyr|mh||||||22m|2tv|o
+Chalet (nom non renseigné)|ch||||||1ch|1jh|mo
+Hôtel (nom non renseigné)|h||||||1z2|1mj|mo
+O192016|ch||||||1zn|1pg|mo
+@se_arvika|59.5|12.2|se|Arvika
+Bristol|h||||||171|319|o
+Guesthouse Eleven|h|||Jösseforsvägen 34|67160||1b5|25a|o
+Home Hotel Bristol|h||||||172|319|o
+Hotel Arkaden|h||||||16z|323|o
+Jennys Hotell och restaurang|h||||||17m|2z2|o
+Scandic Arvika|h||||||179|311|o
+Vita Älgen|h||||||22q|1a2|o
+Hôtel (nom non renseigné)|h||||||17a|30z|mo
+Maison d'hôtes (nom non renseigné)|mh||||||17d|30w|mo
+@se_abisko|68.2|18.5|se|Abisko
+Abisko Guesthouse|ah|||Kalle Jons väg 5|98107||15l|2kr|o
+Abisko Hostel|mh||||||15a|2lq|o
+Abisko Mountain Lodge|h|||Lapportsvägen 35|||14s|2kc|o
+Abisko.net|ah|||Lapportsvägen 34A|98107||14w|2kz|o
+Gammelgården|ah||||||1ko|1ft|o
+Hotell Fjället|h||||||1lf|1cn|o
+STF Abisko Turiststation|h||||98107||182|26t|o
+Vandrarhem Keron|ah||||||184|27f|o
+Chalet (nom non renseigné)|ch||||||1s7|14w|mo
+@se_sorunda|58.7|17.4|se|Sorunda
+Hotell Vega|h||||||1i4|15z|o
+Körunda Golf & Konferenshotel|h||||||2e2|3qa|o
+STF Trosa Lagnö Studio|ah||||||1b5|146|o
+STF Vandrarhem Trosa/Lagnö Studio|ah||||||1ai|14r|o
+Trosa Stadshotell|h||||||1if|14q|o
+Trosa Vandrarhem|ah||||||1hm|15g|o
+Chalet (nom non renseigné)|ch|||Grönviks sjöväg 62|148 97||2c2|2r4|mo
+Chalet (nom non renseigné)|ch|||Nöckna Hage 30|||28b|1rw|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ny|17m|mo
+@se_ljungbyhed|55.9|13.1|se|Ljungbyhed
+Hunseröd's Bed & Breakfast|mh||||||1b6|2c4|o
+Jen's B&B|mh|||Riseberga 1122|26454||1dk|1k8|o
+Pensionat Söderåsen|h||||||13r|17p|o
+Röstånga Gästgiveri|h||||||sh|1gs|o
+Söderåsens Skafferi|mh||||||12h|16s|o
+Villa Söderåsen|mh||||||si|1g0|o
+Vuxenutbildningen Perstorp|h||||||1th|2as|o
+Chalet (nom non renseigné)|ch||||||18p|1cg|mo
+Liden|ch||||||111|16y|mo
+@se_bastad|56.2|12.5|se|Båstad
+Hjorten|mh||||||1r7|2t9|o
+Hotel Riviera Strand|h||||||1sl|2vb|o
+Hotel Skansen|h|||Kyrkogatan 2|269 33||1t9|2m2|o
+Hovs Hallar|h||||||22f|1lt|o
+Ramsjögård Hotell|h||||||1i3|1at|o
+Rasta Hallandsåsen|mo|3|||||1gr|3db|o
+Torekov Hotell|h||||||1mm|10w|o
+Appartement touristique (nom non renseigné)|ap||||||182|35n|mo
+Haga Gård|ch||||||1zn|1ty|mo
+@se_garsnas|55.4|13.8|se|Gärsnäs
+Bo i Gärsnäs|ah|||Torggatan 11|272 61||14t|2y0|o
+Gyllengården|mh||||||126|2ga|o
+Gärsnäs Komstad 1155|mh||||||18x|2tq|o
+Quadambra Park|mh|||Vemmerlövstorpsvägen 109|272 96||1a6|2sm|o
+STF Vandrarhem Skåne Tranås|ah||||||1nh|1hn|o
+Smedjan kafé & logi|mh||||||z5|2at|o
+Tryde1304|mh||||||1a0|xa|o
+Vita Huset i Gärsnäs|mh|||Järnvägsgatan 29|272 61||14h|2xb|o
+Wiroth B&B|mh|||Hannasvägen 41|||rw|2cn|o
+@se_nassjo|57.5|14.4|se|Nässjö
+Hotel Ullinge|h|||Orrarp Ullinge 1|||xx|3lf|o
+Hotell Högland|h||||||16c|2a9|o
+Lilla Castellet|ah|||Lättarp 1|||1n1|xr|o
+Stuga 1|ch|||Lövhult 7|571 29||175|2sg|mo
+Stuga 2|ch|||Lövhult 7|571 29||174|2si|mo
+Stuga 3|ch|||Lövhult 7|571 29||174|2sk|mo
+Stuga 4|ch|||Lövhult 7|571 29||173|2sf|mo
+Stuga 5|ch|||Lövhult 7|571 29||173|2sh|mo
+Stuga 6|ch|||Lövhult 7|571 29||172|2sj|mo
+@se_sala|59.8|16.4|se|Sala
+Hotell Tinget|h|3||Södra Esplanaden 6|73333||ws|1kt|o
+Möklintagården|ah||||||26m|149|o
+Pensionat Åsgården|ah||||||281|13t|o
+STF Sala Silvergruva|ah||||||tl|1d4|o
+Sala Stadshotell|h||||||x1|1ku|o
+Sofielund|ah||||||wi|1ds|o
+Svea Hotel|h||||||yo|1kt|o
+Åsgården|mh||||||286|13k|o
+Leas Källare|ch||||||1ix|23g|mo
+@se_farjestaden|56.5|16.3|se|Färjestaden
+Hotell Skansen|h|4|172|Tingshusgatan 1|38630||15d|1ah|o
+Mormors pensionat Strandhagen|h||||||1xx|1rc|o
+STF/HI Vandrarhem i Ölands Skogsby|ah||||||yo|1lz|o
+skansen|h||||||15i|1ac|o
+Chalet (nom non renseigné)|ch||||386 95||1g0|1eq|mo
+Chalet (nom non renseigné)|ch||||||14w|19c|mo
+Hôtel (nom non renseigné)|h||||||15c|1ad|mo
+Möllstorps Camping o Stugor|ch|||Turistvägen 14|386 33||19f|1cp|mo
+@se_pitea|64.9|21.3|se|Piteå
+Skoogs City BnB|h||47|Uddmansgatan 5|94132||37v|1dp|o
+Campus Holmen|ah||||||3gw|vq|o
+Furunäset Hotell & konferens|h|||Belonasvängen 2B|941 52||30w|1gc|o
+Kust Hotell|h|||Hamngatan 60|94132||37x|1d2|o
+Piteå Stadshotell|h|||Olof Palmes gata 1|94133||38b|1ej|o
+STF Pite-Rönnskär Kuststuga|ah||||||11k|1zc|o
+Vandrarhem Pitea|ah||||||36y|1gp|o
+ahmae eos|ah||||||3ao|16q|o
+@se_sigtuna|59.5|17.5|se|Sigtuna
+STF Sigtuna Hostel|ah||38|Manfred Björkquists allé 20|19322||wb|1j1|o
+32 rum & kök|h||||||vq|1n7|o
+Fågelsången|mh||||||wp|1ou|o
+Hotell Anstalten|h||||||15z|1p4|o
+Hotell Kristina|h||||||wx|1r4|o
+Sigtuna Stadshotell|h|||Stora Nygatan 3|193 30||vv|1p1|o
+Sigtunastiftelsen|h||||||w6|1mb|o
+Stora Brännbo konferenscenter|h|||Stora Brännbovägen 2-6|||x6|1mu|o
+@se_santaanna|58.1|16.4|se|Santa Anna
+Hotell Viken|h||||||tk|1ij|o
+Stegeborgs Trädgårdshotell|h||||||2ji|1io|o
+Stegeborgsgården|ah||||||2oa|1it|o
+Änghästhagens Bed & Breakfast|mh||||||122|12f|o
+St. Anna Resort|ap||20|Stenbrinken 1|614 98||1wu|2co|mo
+Breviks lägergård|ch|||Breviksvägen 1|610 30||2q8|1cu|mo
+Kristineberg|ch||||||11n|10o|mo
+Änghästhagen|ch||||||124|12i|mo
+@se_hassleholm|55.9|13.6|se|Hässleholm
+Hotell City|h||16|Goodtemplaregatan 13B|281 31||1zd|1a6|o
+Almaån Bed and Breakfast|mh||3||||248|15p|o
+Byskolans Vandrarhem|mh||||||1eb|s0|o
+Hotel Göingehof Hässleholm|h|||Frykholmsgatan 23|281 31||1z6|19t|o
+Hotell Statt Hässleholm|h|4|||||1zl|1a1|o
+Hässleholmsgården|ah||||||1y3|14w|o
+Rallarhustruns Hotell & Bistro|mh||||||1d5|11m|o
+Hôtel (nom non renseigné)|h||||||1z5|19t|mo
+@se_trollhattan|58.0|12.1|se|Trollhättan
+Spirans Rum och Logi|ah||12|Kapellgatan 35|46157||262|1bk|o
+Trollhättans Bed & Breakfast|mh||5|Magnus Åbergsgatan 32|||267|1iu|o
+Albert Hotel|h|3||Kvarnliden|46157||279|1dt|o
+Home Hotel Kung Oscar|h|||Drottninggatan 17|46132||27f|1hv|o
+Hotel Trollhättan|h||||||26u|1fx|o
+Hotell Bele|h|3||Kungsgatan 37|||276|1gq|o
+Pensionat Stenliden|h||||||1j9|y8|o
+Scandic Swania|h|||Storgatan 47-49|46130||271|1fg|o
+@se_tolg|57.0|14.5|se|Tolg
+Café Sergel|mh||5||||1p3|4z1|o
+Asa Vandrarhem|ah||||||1a4|29n|o
+Plymska Huset Vandrarhem|ah||||||22h|3a5|o
+Ramkvilla Hotell & Konferens|h||||||1kd|3j2|o
+STF vandrarhem Asa|ah||||||1et|16h|o
+Sjöanas 3|mh|||Sjöanäs 3|363 35||ux|2c2|o
+Vänhem Cafe & Vandrarhem|ah||||||2fi|4s5|o
+Maison d'hôtes (nom non renseigné)|mh||||||wp|3l5|mo
+@se_fagelmara|56.1|15.8|se|Fågelmara
+Kristianopel Gästgifveri|mh|||Storgatan 23|373 78||187|1uy|o
+Pensionat Stensvik|mh||||||17m|1u2|o
+STF Vandrarhem Bergkvara|ah||||||280|26x|o
+Stålemara Gård Bed & Box|mh|||Stålemara Gård 1 1|370 45||109|1nr|o
+Bond Gården|ch||4|Olsäng 715|||vh|1gn|mo
+Fågelmara Gård|ch|||Fågelmara|370 45||10q|1lt|mo
+Maison d'hôtes (nom non renseigné)|mh||||||28m|2j9|mo
+Stålemara Gård Bed & Box|ch|||Stålemara Gård|373 78||xw|1i4|mo
+@se_ullared|56.9|12.5|se|Ullared
+Hotellet|h|||Danska vägen 1|||1tu|1nr|o
+Ullared Paradise|h||||||1sk|28q|o
+Kvarnhagen|ap||4|215|310 60||239|21h|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1re|1lm|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1uj|1j6|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1u1|1ms|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ij|2se|mo
+Motel (nom non renseigné)|mo||||||23e|20z|mo
+@se_kopparberg|59.6|14.8|se|Kopparberg
+Wilderness Lodge|ah||4|Handelsbobacken 1|714 91||29y|3rj|o
+Wilderness Cottage|ah||3|Lokstallsvägen 3|714 91||2a6|3ro|o
+Bångbro herrgård|h|||Herrgårdsvägen 10|714 32||1zn|1um|o
+Hyttsnåret|mh|||Hyttnåret 749|71494||1l2|2x0|o
+Lillebrew|mh|||Kyrkogårdsgatan 33|||260|1l2|o
+Nyberget vandrarhem|ah||||||14q|1gc|o
+Kloten Fritid & Konferens|ch||||||2bg|3s3|mo
+Rif Kojan|ch||||||1n3|4b7|mo
+@se_gysinge|60.0|16.5|se|Gysinge
+Gysinge Herrgård|h|||Benedicks väg 4|81197||280|2xz|o
+Gysinge Vandrarhem|ah|||Kölnavägen 27|81197||289|32d|o
+Gysinge Wärdshus & Hotell|h|||Värdshusvägen 8|81197||28g|2xv|o
+Hus Balans|mh|||Färjuddsvägen 2|81197||26u|2v9|o
+Chalet (nom non renseigné)|ch||1||||1go|14w|mo
+Chalet (nom non renseigné)|ch||||||2pp|417|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1is|3yu|mo
+Östa Stugby|ch||||||1bv|29w|mo
+@se_vanersborg|58.2|12.2|se|Vänersborg
+Arena Hotell|h||||||1bu|y9|o
+Brålanda hotell & vandrarhem|ah||||||2rm|159|o
+Hotell 46:an|h|||Kyrkogatan 46|46230||1f2|zg|o
+Quality Hotel Vänersborg|h||||||19i|wq|o
+Strand hotell|h||||||1du|x7|o
+Vänersborgs Vandrarhem|ah||||||1da|zg|o
+Chalet (nom non renseigné)|ch||||||1n8|xy|mo
+Hôtel (nom non renseigné)|h||||||1ah|167|mo
+@se_huddinge|59.0|17.8|se|Huddinge
+Attendo Park Hotell|h||||||1q1|121|o
+Forenom Aparthotel|ap|||Regulatorvägen 20|||1ox|15m|o
+King Hotel|h|||Gymnasievägen 22|141 38||1vy|1jt|o
+Ansgarsstugan|ch||||||1g7|231|mo
+Chalet (nom non renseigné)|ch|||Allfadersvägen 6|141 33||1qf|1cv|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1vm|1ah|mo
+Solgård 3:38 Hus|ch|||Allfadersvägen 9|141 33||1qd|1ce|mo
+Solgård 3:39 Stuga|ch|||Allfadersvägen 11|141 33||1qe|1c7|mo
+@se_hedemora|60.1|15.8|se|Hedemora
+Garpgårdens logi|ah|||Rafshyttevägen 1|||1g5|34r|o
+Handelsboden|h||||||236|2t6|o
+Ingelsbo gård|ah||||||244|3ig|o
+Klosters Herrgård|mh||||||23m|2ry|o
+Panget|ah|||Olshyttan 106|77691||1p9|2cd|o
+Stadshotellet|h|||5|||1dt|1g1|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1g4|34u|mo
+Chalet (nom non renseigné)|ch||||||1px|2j9|mo
+@se_gallivare|67.0|20.5|se|Gällivare
+Bed & Breakfast|mh|||Laestadiusvägen 18|982 36||13h|17h|o
+Grand Hotel Lapland|h|||Lasarettsgatan 1|||117|16j|o
+Hotell Björnfällan|h||||||vg|zt|o
+Hotell Dundret|h||||||11f|175|o
+Scandic hotel|h|||Klockljungsvägen 2|98235||127|1a2|o
+Skogshotellet|h||||||1fl|20t|o
+Vandrarhem Youth Hostel|ah||||||zj|1c5|o
+Chalet (nom non renseigné)|ch|||43|||za|1cq|mo
+@se_froskog|58.8|12.3|se|Fröskog
+Dalhall|mo||||||1w4|2xe|o
+Fengers Husrum|mh||||||1hl|1b3|o
+Hagenberg bygdegård|mh||||||1v2|2iz|o
+Nordic Refuge|mh|||Hensbyvägen 15|662 95||1cy|1a5|o
+Tössestugan|h||||||1a9|2fc|o
+Bara vara garden|ch||||||14y|2lb|mo
+Chalet (nom non renseigné)|ch||||||11e|2pp|mo
+Chalet (nom non renseigné)|ch||||||11s|2q0|mo
+@se_vannas|63.7|19.6|se|Vännäs
+By the River|ah|||Östra Spöland 82|||1wc|24f|o
+Eriksbo 25|mh||||||3eu|3tr|o
+Fridhem|ah||||||1mc|12j|o
+Hotell Vindelngallerian|h||||||3v8|zf|o
+Hotell Vännäs|h|||Vegagatan 1|911 31||1m0|16n|o
+Wallhalla|ah||||||25q|28r|o
+Chalet (nom non renseigné)|ch||||||yd|2ck|mo
+Torrbergsstugan|ch||||||2dh|2rm|mo
+@se_varnhem|58.2|13.5|se|Varnhem
+Flämslätt Stifts- och Kursgård|mh||||||20d|1ej|o
+Gröna Huset i Eggby|ah||||||1s8|12r|o
+Klostergården vandrarhem|ah|||Axvallavägen 10|532 73||1fl|16s|o
+Sjöbacken Gård|mh||||||1y3|1k2|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1ie|ue|mo
+Chalet (nom non renseigné)|ch||||||1ib|ua|mo
+Chalet (nom non renseigné)|ch||||||22b|1fm|mo
+Maison d'hôtes (nom non renseigné)|mh||||||15e|x5|mo
+@se_vissefjarda|56.4|15.3|se|Vissefjärda
+Bussamåla Vandrarhem|ah||||||10n|2pc|o
+Hotell Amigo|h||||||1rq|1us|o
+Moshults Vandrarhem|ah|||Moshult 120|||1zr|14i|o
+Pensionat Prästgården|mh|||Kyrkogatan 1|36154||10z|29p|o
+STF vandrarhem Långasjö|ah||||||1dz|14t|o
+The Dutch Dream Catcher|mh||||||29a|1v1|o
+Ödevata FiskeCamp|mh||||||1pu|2uv|o
+Chalet (nom non renseigné)|ch||||||z0|28n|mo
+@se_vemdalen|62.3|13.7|se|Vemdalen
+Floda Gård|mh||||||zk|yz|o
+Hovde hotell|h||||||1eh|24c|o
+Klövsjöfjäll|h||||||1kc|3pd|o
+Vemdalsskalets Högfjällshotel|h||||||1en|23v|o
+Åsarna Skicenter|ah||||||2mj|56a|o
+Chalet (nom non renseigné)|ch||||||1gk|374|mo
+Chalet (nom non renseigné)|ch|||Vårbroddstigen 17|84694||1gv|36j|mo
+Storkvista|ch|||Björkstigen|||1e1|38v|mo
+@se_docksta|62.8|18.0|se|Docksta
+Nätra Motell & Restaurang|mo||||||34x|3s8|o
+Salsåker Herrgård|mh||||||1ih|25u|o
+Skuleskogens Pensionat|mh|||Dal 303|||289|3cq|o
+Skuleskogens Pensionat|mh||||||27p|3cc|o
+Villa Orrbacken|mh|||Näs 103|87033||1zk|2nd|o
+Appartement touristique (nom non renseigné)|ap|||Nordingråvägen 8|||1lh|1gn|mo
+Chalet (nom non renseigné)|ch||||||21c|2mc|mo
+Skulebergets Frestelse|ap|||Järngatan 6|87396||1z1|2iv|mo
+@se_ammarnas|65.8|16.0|se|Ammarnäs
+Ammarnäs Wärdshus|ah||||||18j|1my|o
+Ammarnäsgården|h||||||17p|1l6|o
+Ammarnäsgårdens Vandrarhem|ah||||||17s|1kl|o
+Fjällhästens vandrarhem|ah||||||17q|1k0|o
+Chalet (nom non renseigné)|ch||||||1a1|1hz|mo
+Grundströms Stugby|ch|||Blomsterdalsvägen 5|92495||1c2|1p8|mo
+Lillstugan|ch||||||19y|1i8|mo
+Vindelåforsens Stugby|ch||||||1c0|1ln|mo
+@se_lenhovda|56.7|15.0|se|Lenhovda
+Art Hotel|h||||||15g|31j|o
+Bergdala Wärdshus|ah||||||11x|1nz|o
+Cosi house|mh|||Östra vägen 24|36543||132|33f|o
+Hotel Kosta Lodge|h||||||113|33d|o
+Hotell Gästis & Restaurang|h|||Bäckgatan 4|36073||2ab|27t|o
+Lugna Rum|mh||||||3mg|2nk|o
+Olof Hotell & Restaurang|h||||||3mp|2nt|o
+STF Vandrarhem Klavreström|ah||||||3dm|12j|o
+@se_stockholmarlanda|59.5|17.8|se|Stockholm-Arlanda
+Clarion Hotel Arlanda Airport|h|||Tornvägen 2|||15e|10i|o
+Comfort Hotel Arlanda Airport|h|||Tornvägen 19A|||156|116|o
+Forenom Hotel Arlanda|h|||Kabinvägen 5|190 60||131|13m|o
+Good Morning Hotels Arlanda|h|||Lindskrogsvägen 7|190 60||14s|1av|o
+Lundby Gård|mh||||||1gx|v4|o
+Radisson Blu Arlandia Hotell|h|||Kabinvägen 3|190 60||12s|13c|o
+Radisson Blu SkyCity|h||||19045||15i|103|o
+RestAndFly|ah||||||155|zq|o
+@se_vaxholm|59.2|18.1|se|Vaxholm
+Grinda Wärdshus|h||||||1nc|3jg|o
+Kastellets Bed & Breakfast|ah||||||1km|1zt|o
+Ljungbergsgården|ah||||||1ac|2d2|o
+STF Bogesunds Vandrarhem|ah||||||1i3|1g6|o
+Skeviks gård|h|3|||||15d|25p|o
+Vaxholm Bed&Breakfast|mh|||Drottninggatan 7|||1k7|1vf|o
+Väsby Gård|h||||||2cs|3mn|o
+Waxholms Hotell|h|||Hamngatan 2|||1k6|1yt|o
+@se_halleviksstrand|58.0|11.2|se|Hälleviksstrand
+Handelshuset|h||||||vf|1ad|o
+Hotell Käringön|h||||||vi|1ae|o
+Hotell Strana|h|||100|47494||wr|1zh|o
+Käringön Logi & Bastu|h||||||v1|1b8|o
+Käringöns Logi & Bastu|h||||||v4|1ba|o
+Stephans Käring Hotell|h||||||va|1ah|o
+Tofta Gård|ah||||||16q|1s4|o
+Vandrarhem Trollhummern|ah||||||vd|1af|o
+@se_soderkoping|58.1|16.0|se|Söderköping
+Johannas Guest House|mh||||||2xj|2iq|o
+Kanalmagasinet Mem|ah||||||2xb|36y|o
+Lapphem|h||||||1d4|1ek|o
+Mangelgården|ah||||||2x1|2kr|o
+Slussen rum|h||||||2y4|2i8|o
+Söderköpings Brunn|h|||Skönbergagatan 35|614 30||2xe|2jv|o
+Söderköpings Camping & Vandrarhem|ah||||||30q|2d6|o
+Yxnerum hotel & conference|h||||||1e5|1nd|o
+@se_alvsjo|59.1|17.9|se|Älvsjö
+Motel L Älvsjö|h||169|Götalandsvägen 209|12544||1e5|vp|o
+Best Western Royal Star Hotel|h|||Mässvägen 1|125 30||1d2|uu|o
+Hotel Expo|h|||Johan Skyttes Väg 190|12534||1dn|u0|o
+Quality Office|h||||||1bq|ts|o
+Scandic Talk Hotel|h|||Mässvägen 2|||1d5|w7|o
+Stockholm Best Residence|mh|||Herr Stens Väg 13|||1cz|tc|o
+Sure Hotel by Best Western|h|||Götalandsvägen 218|125 44||1e8|vj|o
+@se_nykvarn|58.9|17.0|se|Nykvarn
+Vidbynäs Gård & konferens|h|4|80||15591||2bo|3e2|o
+Björnlunda Vandrarhem|ah||||||196|14t|o
+Södertuna Slott|h||||||1at|2cr|o
+Turinge Hotel|h|||Gamla Strängnäsvägen 335B|||29n|3fx|o
+Vindhammar|mh||||||29q|3fs|o
+Chalet (nom non renseigné)|ch|||2|15594||21l|2jw|mo
+STF Myssjö Gård|ch||||||1pu|31m|mo
+@se_farosund|57.7|18.9|se|Fårösund
+STF Bunge/Fårösund Vandrarhem|ah||42|Bunge Änge 512|624 64||16i|11r|o
+Fårösunds Fästning|h||||||14o|1dm|o
+Gotlands Idrottscenter vandrarhem|ah|||Kustparksvägen 10|||1a5|12u|o
+Kustparken B&B|mh|||Kustparksvägen 1|624 70||19h|156|o
+Royhuset|h||||||19k|15v|o
+STF Östra Flygeln Bunge Vandrarhem|ah|||Kustparksvägen 2|||19l|150|o
+Hôtel (nom non renseigné)|h||||||19c|17v|mo
+@se_paarp|55.8|12.6|se|Påarp
+Hotel 1622|h||34||||1aq|18f|o
+Alberga herrgård|h||||||1tr|1ds|o
+Sundsgården folkhögskola|h||||||1g1|180|o
+Villa Maria Garden Cottages|h||||||1zv|1ut|o
+Appartement touristique (nom non renseigné)|ap||||||1dd|273|mo
+Appartement touristique (nom non renseigné)|ap|||Rausvägen 620|253 51||1sh|1ht|mo
+Stuga|ch||||||1df|277|mo
+@se_karlsborg|58.4|14.4|se|Karlsborg
+Kanalhotellet|h||26|Storgatan 94|||13a|tp|o
+Hotell Rödesund|h||25|Storgatan 41|||125|t0|o
+Nymans café & keramik|h||6|Strandvägen 39|||11n|tr|o
+Edith's Pensionat|ah||||||10g|y0|o
+Hotell Wettern|h|||1|||10e|w5|o
+Idas Strandgård|h|2||Ringvägen 9|546 31||107|tt|o
+Tivedens Vandrarhem|ah|||Bergsjövägen 5|54695||1sw|13j|o
+@se_marstrand|57.7|11.3|se|Marstrand
+Grand Hotel Marstrand|h||23|Rådhusgatan 2|44267||1g1|26n|o
+Båtellet|h||||||1gf|25e|o
+Carlstens Soldathotell|mh||||||1fm|25i|o
+Hotell Nautic|h|||Långgatan 6|44267||1g9|25z|o
+Marstrands Havshotell|h|||Varvskajen 2|44266||1fq|28q|o
+Pater Noster|h||||||1id|1a8|o
+Villa Marstrand|h|||Hamngatan 35|44030||1ff|272|o
+@se_kalix|65.7|22.5|se|Kalix
+Filipsborgs Herrgård|h||21|Nyborgsvägen 195|95291||138|52i|o
+Motell Töre|mo||5||||1mm|17r|o
+Hotell Gamla Staden|h|||Köpmannagatan 4|952 34||171|4wb|o
+Hotell Valhall|h|||Strandgatan 21|952 33||178|4yr|o
+Nils Hotel|h|||Strandgatan 10|952 33||175|4y1|o
+Chalet (nom non renseigné)|ch|||Brattland 130|95292||1t8|2vw|mo
+Maison d'hôtes (nom non renseigné)|mh||||||148|1e3|mo
+@se_hoganas|56.0|12.4|se|Höganäs
+Fridas Hotell|h||15|Småbåtshamnen 18E|263 39||1j7|15h|o
+Hotellet & co|h||10|Köpmansgatan 7|263 38||1ju|16e|o
+Destination Strandbaden|ah|||Kullagatan 135B|26339||1o0|153|o
+Solgården|mh||||||1c2|18t|o
+The Pale Pink Villa|ah|||Hamngatan 11|26339||1js|15f|o
+The Photographer's House|mh||||||1kd|15v|o
+Örestrand|h||||||1ql|13f|o
+@se_hallekis|58.4|13.1|se|Hällekis
+Naturum - Victoriahuset|h||15||||23n|wf|o
+Trolmens Bed & Breakfast|mh||2|Trolmen Norberga 1|53394||1gt|20f|o
+Kinnekulle vandrarhem & Konferensanläggning|ah||||||1s4|2lh|o
+Kulturum Bed & Breakfast på Kinnekulle|mh||||||1jj|21t|o
+Lurö Gästhärbärge|ah||||66191||33h|x8|o
+Läckö Strand|ah||||||1vn|uz|o
+Läckö Strand Bed & Breakfast|mh||||||1vn|uz|o
+@se_larbro|57.6|18.5|se|Lärbro
+Gamla Jernvägshotellet|ah||||||11w|st|o
+Ihre Gård|ah||||||1s9|u5|o
+Ihre Gård|ah|||Ihre Gård|624 54||1so|u0|o
+Krutbrännaren|mh||||||11r|v7|o
+STF Lärbro Vandrarhem|ah||||||1hg|27b|o
+STF Lärbro Vandrarhem|ah||||||1hp|286|o
+Mavens Kustnära Stugor|ap||14|Hangvar Flenvike 923|62454||205|24q|mo
+@se_mullsjo|57.7|13.3|se|Mullsjö
+Årås kvarn vandrarhem|ah||12|Kölingared Årås 112|56593||1fs|2ot|o
+Björkhaga hotell|h||||||1pj|4h3|o
+Mullsjö Hotell & Konferens|h|||Sjövägen 90|||1ko|4f3|o
+Sjöhaga pensionat|mh||||||1rn|52t|o
+Vip|mo||||||1kg|4c9|o
+Chalet (nom non renseigné)|ch||||||20i|3l8|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1sd|1gy|mo
+@se_vittaryd|56.8|13.7|se|Vittaryd
+Lagadalen|h||11||||vn|27t|o
+Dannäs Väffelcafe Bed&Breakfast|ah||||||20c|15k|o
+Flattinge B&B|mh|||Flattinge Skattegård 1|341 55||1cm|2mz|o
+Lagans vandrarhem|ah||||||ws|2cb|o
+Motell Lagan|mo||||||wz|23f|o
+Toftaholm Herrgård|h||||||1rd|2f1|o
+Chalet (nom non renseigné)|ch||||||16k|1qp|mo
+@se_tived|58.6|14.4|se|Tived
+Aktivera Ösjönäs|mh|||Ösjönäs|69597||vp|18n|o
+Hamgården Nature Resort Tiveden|mh||||||1ik|11i|o
+Kolarkojorna Tived|ah||||||1np|1dg|o
+STF Vandrarhem Tivedstorp|ah||||||182|1hp|o
+Edenhill Tiveden|ap||10||695 97||14n|tp|mo
+Hôtel (nom non renseigné)|h||||||14n|tn|mo
+Maison d'hôtes (nom non renseigné)|mh||||||14m|tr|mo
+@se_robertsfors|63.9|20.3|se|Robertsfors
+Överklintens Kvarn|h||7|Kvarnvägen 22|91591||2pe|2s9|o
+Brukshotellet|h||||||29d|48s|o
+Dalkarlså Folkhögskola|ah|||Dalkarlså 30|915 98||14b|4ah|o
+Spiran|h|||51|91593||22c|4sx|o
+Österlundstorpet|mh||||||2t6|1dv|o
+Auberge de jeunesse (nom non renseigné)|ah||||||27l|4ap|mo
+Chalet (nom non renseigné)|ch||||||1z6|57l|mo
+@se_ludvika|59.8|15.0|se|Ludvika
+River Lodge Sweden|ah||4|Nyforsgården 32|77190||1fk|27o|o
+Backgården|h||||||2mz|1ds|o
+Brunnsvik Hotell & Konferens|h|||Brunnsvik Grangärdevägen 79|771 92||33w|103|o
+Grand Hotel Elektra|h|||Eriksgatan 6|771 31||2pi|1fu|o
+Räfsnäsgården|ah||||||2cb|1ob|o
+Stadshotellet|h|2|||||2p9|1fr|o
+X Hotell|h|1||Engelbrektsgatan 9|771 30||2oy|1ft|o
+@se_orrefors|56.6|15.5|se|Orrefors
+Alsterbro minihotell|h||||||2n2|36v|o
+Orrefors Hotellet|h||||||1t8|1vb|o
+STF Vandrarhem Boda Glasbruk|ah||||||zr|1bz|o
+STF Vandrarhem Orrefors|ah||||||1we|216|o
+Chalet (nom non renseigné)|ch|||224|||1yp|1yc|mo
+Eminenta Hem|ch||||||2pb|286|mo
+Maison d'hôtes (nom non renseigné)|mh||||||24l|1co|mo
+@se_kage|64.7|20.8|se|Kåge
+Byske Gästgivargård|mh|||Hotellgatan|||1xz|329|o
+Koi Garden|mh|||Drängsmarksvägen 164|93491||1g2|1uc|o
+Chalet (nom non renseigné)|ch||||||3ga|x8|mo
+Chalet (nom non renseigné)|ch||||||1wi|3d0|mo
+Chalet (nom non renseigné)|ch||||||1wt|3e0|mo
+Chalet (nom non renseigné)|ch||||||1x7|3cs|mo
+Motel (nom non renseigné)|mo||||||1y1|323|mo
+@se_sorsele|65.2|17.3|se|Sorsele
+Gästhus Bjärdakken|mh||||||3l4|rt|o
+Holmen B&B|mh|||Strandvägen 33|||2mh|1oy|o
+Outdoor-Ticket|mh|||Idbäckheden 10|92494||328|1jc|o
+Sorsele|ah||||||sj|2xn|o
+Sorsele River Hotel|h|||Hotellgatan 2|920 70||2kc|1tn|o
+Chalet (nom non renseigné)|ch||||||13b|25q|mo
+Chalet (nom non renseigné)|ch||||||3hg|1ib|mo
+@se_johannesberg|61.6|16.3|se|Johannesberg
+Hofra Bed & Breakfast|mh||||||1ug|26e|o
+Strömbacka B&B|h||||||2rx|392|o
+Svanbacken Strandhotell|h|||51|||1u7|21h|o
+Ylvagården|mh||||||29r|1wj|o
+Chalet (nom non renseigné)|ch||||||1ji|1tw|mo
+Chalet (nom non renseigné)|ch||||||2of|15a|mo
+Chalet (nom non renseigné)|ch||||||2hb|35x|mo
+@se_oregrund|60.1|18.2|se|Öregrund
+Ankargården i Öregrund AB|ah|||Telegrafgatan 12|74242||1ur|1un|o
+Gräsö Gårds Vandrarhem|ah||||||1w6|22d|o
+Johanssons Gårdshotell|h|||Kyrkogatan 4|||17v|1ck|o
+Strandhotellet|h||||||1uy|1ui|o
+Auberge de jeunesse (nom non renseigné)|ah||||||3a8|1c6|mo
+Chalet (nom non renseigné)|ch||||||1ms|34t|mo
+Chalet (nom non renseigné)|ch||||||1n8|34h|mo
+@se_enanger|61.3|17.0|se|Enånger
+STF hotell Kungsgården Långvind|h||||825 96||17l|va|o
+Chalet (nom non renseigné)|ch||||||1rr|1h4|mo
+Chalet (nom non renseigné)|ch||||||1sz|1cr|mo
+Chalet (nom non renseigné)|ch||||||1rh|1jd|mo
+Chalet (nom non renseigné)|ch||||||1rg|1hu|mo
+Chalet (nom non renseigné)|ch||||||1qy|1hz|mo
+Chalet (nom non renseigné)|ch||||||1ql|1i8|mo
+@se_oskarshamn|57.1|16.3|se|Oskarshamn
+Adels hotell|h|||Adelsgatan 4|57235||18u|18q|o
+Best Western Corallen|h|||Grondalsgatan 35|57235||18w|1e8|o
+Best Western Sjöfartshotellet|h||||||1ar|15z|o
+Home Hotel Post|h|3||Östra Torggatan|572 33||19r|15h|o
+Logi Tuppen|ah||||||1at|139|o
+STF Vandrarhem Oskarshamn/Oscar|ah||||||19b|14f|o
+Chalet (nom non renseigné)|ch||||||1nt|1x6|mo
+@se_hultsfred|57.2|15.6|se|Hultsfred
+Hotel Hulingen|h||||||282|1vj|o
+Hultsfreds vandrarhem|ah||||||27w|1v1|o
+Skaderad|ah||||||1bp|3ch|o
+Vena Värdshus|h|||Sockenvägen 1|57790||2hk|2tt|o
+Chalet (nom non renseigné)|ch|||Bruksgatan 7A|||2nh|16g|mo
+Klostergård|ch||||||2c1|24t|mo
+Modal stugor|ch||||||2bv|24y|mo
+@se_grebbestad|58.5|11.1|se|Grebbestad
+Charlottenlund Vandrarhem|ah|||Lundenvägen|457 72||1hx|156|o
+Everts Sjöbod|mh|||Grönemadsvägen 61|457 95||1it|x6|o
+Grebbestads vandrarheim & minihotell|ah||||||1h5|176|o
+Rosenhill Bed & Breakfast|mh|||Sövallsvägen 5|45772||1ht|15s|o
+Rum mitt i stan !|mh|||Nedre Långgatan 39|45772||1gu|17g|o
+Tanumstrand|h||||457 95||1c2|19j|o
+Chalet (nom non renseigné)|ch||||||16w|28c|mo
+@se_lindesberg|59.4|14.9|se|Lindesberg
+B & B|mh|||Kungsgatan 16|||1gt|2je|o
+Lindesbergs Stadshotell|h|3||Kungsgatan 24|71130||1h5|2j2|o
+Uskavigården|ah||||||1tj|14s|o
+Aspen|ch|||54|||1tn|14t|mo
+Rällen|ch|||53|||1tn|14v|mo
+Usken|ch|||52|||1tm|14x|mo
+Ösaren|ch|||51|||1tm|14z|mo
+@se_tibro|58.1|14.0|se|Tibro
+Hammarskioskens stugby|ah||||||1n9|24t|o
+Hjo Camping|ah||||||1mb|2c8|o
+Hotel Bellevue|h|||Bangatan 2|||1kp|298|o
+Röda Stallet Bed and Breakfast|mh||||||1f0|25t|o
+STF Vandrarhem Hjo|ah||||||1l5|2a0|o
+Strand Vandrarhem|ah||||||1jo|280|o
+Tärnan|ah|||Breviksvägen 2|||2fb|1e6|o
+@se_arjeplog|65.9|17.7|se|Arjeplog
+Hornavan|h||||||178|1gc|o
+Hotell Silverhatten|h||||||12c|183|o
+Pensionat Fjellström|mh||||||169|1h5|o
+Silver Lodge|h||||||1oh|1rl|o
+Silverhatten|h|3|||||12c|181|o
+Simloc Hotell|h||||||168|1gz|o
+Vandrarhem Arjeplog|ah|||Lugnetvägen 4|||15w|1hg|o
+@se_graddo|59.6|18.8|se|Gräddö
+Lidö Värdshus|h||||760 15||1bl|25s|o
+STF vandrarhem Kapellskär|ah|||Riddersholmsvägen 4|760 15||ya|1tt|o
+Vätö vandrarhem|ah||||||1lw|18z|o
+Kärlekshuset|ch||||||1b7|25n|mo
+Lidö Zero Cabin|ch||||||1br|25j|mo
+Slipen glamping|ch||||||1b5|25x|mo
+Udden glamping|ch||||||1bt|250|mo
+@se_hisingsbacka|57.6|11.8|se|Hisings Backa
+Scandic Backadal|h||236|Bäckebolsvägen 4|42253||15h|1gg|o
+Sankt Jörgen Park Resort|h|4|82||||13y|144|o
+Treetop Spa, Hangout & Hotel|h||||||14g|16c|o
+Vandrarhem|ah||||||18u|16g|o
+Hôtel (nom non renseigné)|h|3|19|Gamla Lillhagsvägen 127|||14h|16c|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||17n|1r5|mo
+@se_akersberga|59.3|18.1|se|Åkersberga
+Runö Möten & Events|h||220|Näsvägen 100|184 44||1a0|1g9|o
+Runö möten och events|h||||||19z|1g0|o
+Skåvsjöholm konferens & möten|h||||||117|18s|o
+The Public Hotel|h||||||1e4|1je|o
+Chalet (nom non renseigné)|ch|||Västergårdsbacken 8|||2f2|2id|mo
+Chalet (nom non renseigné)|ch|||Bergbovägen 6B|||1la|2ve|mo
+@se_skarholmen|59.1|17.8|se|Skärholmen
+Scandic Skärholmen|h||208|Oxholmsgränd 2|127 48||1c4|u9|o
+Bredängs Vandrarhem|ah|||Stora Sällskapets Väg 51|127 31||1i2|yq|o
+Danshe Hostel|ah||||||1fi|xd|o
+Hotel Dialog|h||||||1a2|w2|o
+Hotell Månen|h||||||19g|ti|o
+Sätra Hotel|mh||||||1fj|xe|o
+@se_tranas|57.9|14.7|se|Tranås
+Best Western Hotel Tranås Statt|h||52|Storgatan 22|||11c|24o|o
+Trehörna Wärdshus|h||22|Ribbings väg 1|57399||1yt|13s|o
+Badhotellet|h|4|||||10s|24h|o
+Brukshotellet|h||||||29p|2om|o
+Hotel Åberg|h|||Storgatan 53|||128|25d|o
+Olstorp gård B&B|mh||||||1lv|yh|o
+@se_eksjo|57.3|14.8|se|Eksjö
+Vaxblekaregården|h||18|Arendt Byggmästares gata 8|575 32||2u9|1bi|o
+Eksjö Stadshotell|h|||9|||2tw|1b7|o
+Eksjö vandrarhem|ah||||||2ui|1av|o
+Kvarndammens vandrarhem|ah||||||117|23x|o
+Rasta|mo||||||2ot|15h|o
+Kyrkans stuga|ch||||||2um|1jr|mo
+@se_lottorp|56.9|16.7|se|Löttorp
+Hotell Persnäs|h||17|Lundebyvägen 77|387 70||1at|1qs|o
+Pensionat Alvaret|h||||||224|29k|o
+Pensionat Haga|mh|||Stenninge bygata 11|387 73||1bx|1dl|o
+STF Hagaby Lantgården Vandrarhem|ah||||||1wt|2er|o
+Chalet (nom non renseigné)|ch||||||26q|2pm|mo
+Nyby torp|ch||||||1ug|23p|mo
+@se_mala|64.9|18.4|se|Malå
+Thornégården|ah||11||||18y|1cj|o
+Dungers|mh||||||26v|2mc|o
+Hotell Källan|h||||||zd|4tl|o
+Hotell Tjamstan Malå|h|||Hotellgatan 6|939 31||267|2o8|o
+Fritidstuga|ch||||||3id|1lf|mo
+Maison d'hôtes (nom non renseigné)|mh||||||26i|2mv|mo
+@se_grisslehamn|59.9|18.5|se|Grisslehamn
+Folk och Fä|h||6|Gamla landsvägen 57|76456||1cv|23x|o
+Hotell Havsbaden|h|||Skatuddsvägen 18|764 56||1jf|2fd|o
+Häverödals hotell|h|3||Edebovägen 9|763 43||z0|tb|o
+Pensionat Grisslehamn|h||||||1ju|2dh|o
+Solgården|mh||||760 45||1k9|2dq|o
+Chalet (nom non renseigné)|ch||||||1u1|14v|mo
+@se_sandhamn|59.1|18.6|se|Sandhamn
+B&B Hotel|h||5||||1g8|2ee|o
+Bullerö Gästhem|ah||||||rx|1x8|o
+Sandhamn Seglarhotell|h||||130 39||1g7|2gi|o
+Sands Hotell|h||||||1g8|2fe|o
+Vita Villan|mh||||||t3|18j|o
+Chalet (nom non renseigné)|ch||||||te|192|mo
+@se_skara|58.2|13.3|se|Skara
+Marielund B&B|h||4||||1d6|17k|o
+Brunsbo Gästgifveri & Hotell|h||||||1ht|1ib|o
+Järnvägshotellet|h|||Järnvägsgatan 11|532 39||1f0|12t|o
+Skara Konsthotell|h||||||1gp|18y|o
+Skara Stadshotell|h||||||1f8|12s|o
+Skara vandrarhem|ah||||||1ga|zd|o
+@se_rada|59.9|13.3|se|Råda
+Björnbyn|mh||||68393||w8|2b1|o
+Hotell Monica|h||||||13e|31b|o
+Råda hotel|h|||Rådavägen 11|683 93||u2|29n|o
+Värmland Hotel|h||||||yl|2g6|o
+Värmlandsgården|ah||||||165|4d1|o
+Wärdshuset Pilgrimen|h||||||254|1ic|o
+@se_tystberga|58.6|17.0|se|Tystberga
+Bränneriet|ah||||||1lw|2ud|o
+Horsvik|ah||||||1b4|2y0|o
+STF Vandrarhem Sävö|ah||||||1ac|3o5|o
+Solbuska Bed and Breakfast|mh||||61199||1uo|1z1|o
+Öster Malma|ah||||||2pe|17y|o
+Maison d'hôtes (nom non renseigné)|mh||||||2h6|2vf|mo
+@se_borensberg|58.4|14.9|se|Borensberg
+Borensbergs Gästgivaregård|h||||||18v|2yb|o
+Göta Hotell|h|||Götagatan 2|59031||18i|2yn|o
+Rex Rumshuthyrning|mh||||||150|185|o
+STF Vandrarhem Borensberg/Glasbruket|ah|||Kanalvägen 17|59031||188|343|o
+Auberge de jeunesse (nom non renseigné)|ah||||||154|1ac|mo
+Maison d'hôtes (nom non renseigné)|mh||||||28x|478|mo
+@se_arboga|59.0|15.4|se|Arboga
+Arboga Hostel – Räntmästaregården|ah||||||31j|3d0|o
+Arboga Stadshotell|h|3||Nygatan 39|73230||31i|3dh|o
+Hjälmargården|ah||||||10k|360|o
+Auberge de jeunesse (nom non renseigné)|ah||||||2zc|36n|mo
+Hôtel (nom non renseigné)|h||||||260|3w9|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2hi|12o|mo
+@se_malung|60.4|13.5|se|Malung
+Myckelbyns Gästgiveri och Spa|mh|||Kyrkvägen 2|||234|1pq|o
+Sankt Olof|h|||Moravägen 11|782 31||27e|1p8|o
+Vargheden Bed & Breakfast|mh||||||283|1ee|o
+Värdshuset Lugnet|h|||Lugnet 4|782 91||1qo|209|o
+Auberge de jeunesse (nom non renseigné)|ah||||||35l|2si|mo
+Chalet (nom non renseigné)|ch||||||1e9|2he|mo
+@se_nora|59.4|14.8|se|Nora
+Jerle Gård B&B|mh||||||wy|2ou|o
+Lilla Hotellet|h|||Rådstugugatan 14|||wo|1ul|o
+Nora Stadshotell|h||||||x1|1uh|o
+Vreten|mh||||||1km|1ng|o
+Åkerby Herrgård|h||||||1er|1by|o
+Chalet (nom non renseigné)|ch||||||za|1vx|mo
+@se_alvsbyn|65.4|20.8|se|Älvsbyn
+Guesthouse (Arctic-Mountain-Team)|mh||||||26t|1ho|o
+Hotel Villa Sparta|h|||Storgatan 29|||24h|1kn|o
+Sikfors Konferens & Fritidsby|h||||||zm|33v|o
+Wärdshuset Bergsparken|h|||5|||25b|1uc|o
+Hôtel (nom non renseigné)|h||||||zm|33v|mo
+Hôtel (nom non renseigné)|h|||Storgatan 29|942 32||24h|1km|mo
+@se_degeberga|55.6|13.9|se|Degeberga
+Cocoon Eating & Meeting|h||||||1tq|19b|o
+Degeberga Stugby|ah||||||1ph|1cg|o
+Drakamöllans gårdshotell|h||||||18g|1rg|o
+Trollebo-Björshus|mh|||Tingalyckevägen 225|297 95||193|1ly|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1p9|1ct|mo
+Chalet (nom non renseigné)|ch||||||1d5|26c|mo
+@se_henan|58.1|11.4|se|Henån
+Haere Mai B&B|mh||||||131|1nn|o
+Henåns Vandrarhem / Lägenheten|ah|||Ängsvägen 16 16|47333||12w|24v|o
+Hotell & Konferens Bokenäset|h||||||18p|1ja|o
+Hotell Henån|h||||||11t|25n|o
+Vandrarhem|ah||||||1im|28a|o
+Maison d'hôtes (nom non renseigné)|mh||||||157|2hx|mo
+@se_uddevala|58.2|11.8|se|Uddevala
+Carlia|h|||Norra Drottninggatan 26|451 31||164|11g|o
+Hotel Riverside|h|||Museigatan 2|451 50||15c|yv|o
+Hotell Uddewalla|h||||||16i|za|o
+Hotell Viking|h||||||16d|yl|o
+Örtagården|mh|||Kyrkebyn 118|451 93||1i2|200|o
+Chalet (nom non renseigné)|ch||||||22m|se|mo
+@se_glava|59.2|12.0|se|Glava
+Hotell Årjäng|h|||Claras Torg|672 30||1hx|119|o
+Kirl XXLs Källare Bed & Breakfast|mh||||||1he|11e|o
+Silleruds station|h||||||x4|2ej|o
+Appartement touristique (nom non renseigné)|ap||||||2dh|2vl|mo
+Appartement touristique (nom non renseigné)|ap||||||2eb|2u8|mo
+Stuga Glaskogen|ch|||Hedene Där Öste|67197||26a|366|mo
+@se_ockero|57.5|11.5|se|Öckerö
+Havskattens Vandrarhem|ah||||||1iz|132|o
+Nimbusgården|ah|||Björnhuvudsvägen 49|47531||1ma|18r|o
+Västerhav Hotell & Konferens|h||||||1hi|1ee|o
+ÖMC Kurshotel|h||||||1m5|19v|o
+Appartement touristique (nom non renseigné)|ap||||||1mc|19a|mo
+Chalet (nom non renseigné)|ch||||||1j7|14f|mo
+@se_overtornea|66.2|23.5|se|Övertorneå
+Hotell Prästgården|h|||Matarengivägen 58|957 32||1i3|149|o
+Matarengi Lodge|h|||Sockenvägen 1|957 31||1er|15a|o
+Norrsken Lodge|h||||||1id|13z|o
+The Friendly Moose|mh||||||1hi|189|o
+Tornedalens Bed & Breakfast|mo|||Matarengivägen 24|||1gv|18t|o
+Appartement touristique (nom non renseigné)|ap||||||1i9|155|mo
+@se_hammar|58.5|14.7|se|Hammar
+Aspa herrgård|h||||||24m|t0|o
+Hargebadens vandrarhem|ah||||||26a|25r|o
+Hargebadens vandrarhem|ah||||||26e|24w|o
+STF Vandrarhem Medevi Brunn|ah||||||1bo|21i|o
+Vätternterassen|h|||411|69694||2by|1sh|o
+Hôtel (nom non renseigné)|h||||||26r|2ah|mo
+@se_avesta|60.0|16.0|se|Avesta
+Avesta Stadshotell|h|||Köpmangatan 14|774 30||14d|1bd|o
+Bjurfors Hotell & Konferens|h||||||10l|yv|o
+Kolarbo gård|ah||||||1sn|29o|o
+Lilla Älvbrogården i stan|h|||Kungsgatan 5A|774 30||147|1cm|o
+Vandrarhemmet Älvbro|ah||||||171|15m|o
+Chalet (nom non renseigné)|ch||||||1gn|1vh|mo
+@se_arlandastad|59.5|17.7|se|Arlandastad
+Aiden by Best Western Stockholm Arlanda Airport|h|||Lindberghs gata 10|||v1|1gd|o
+Arlanda Hotellby|h|3||Bristagatan 22|195 60||xm|1c6|o
+First Hotel Arlanda-Airport|h|||Pionjärvägen 81|||up|1i8|o
+Park Inn|h||||||x1|1ch|o
+Quality Hotel Arlanda XPO|h|||Cederströms slinga|||tx|1j4|o
+Stockholm Hotel Apartments Arlanda XPO|ap||||||ty|1iq|o
+@se_vasterhaninge|58.9|17.8|se|Västerhaninge
+Almåsa Havshotell|h|||Almåsavägen 20|13791||161|27o|o
+Ludvigsbergs herrgård|mo||||||tw|2hm|o
+Quality Hotel Winn|h|||Rudsjöterrassen 3|||21s|2l3|o
+Sälstationen|ah||||||1c6|3bp|o
+Gästhem|ap|||Tempelvägen 4|137 42||1q3|2ee|mo
+Pettersberg Scoutstuga|ch||||||18t|u9|mo
+@se_vellinge|55.3|12.9|se|Vellinge
+Anderslövs gästgivargård|h||||||12g|38c|o
+Bruksparkens Vandrarhem AB|ah|||Bruksvägen 15|||1j1|ug|o
+Fontänens Bed & Breakfast|mh||||||17c|2ft|o
+Hotell Wellingehus|h|||Järnvägsgatan 7|||1bb|xm|o
+Ängavallen|h||||||12u|10p|o
+Östra Grevie konferenser & möten|h|||Gamla Landsvägen 39|23599||1a3|1us|o
+@se_landskrona|55.7|12.5|se|Landskrona
+Backafallsbyn|h||||||1o6|1if|o
+Hamnhotellet Kronan|h||||||1aa|2ig|o
+Hotel Öresund|h||||||1as|2ib|o
+Maryhill estate|h||||||1uv|25o|o
+STF Landskrona|ah|||Sankt Olovsgatan 15|||1db|2m0|o
+Turistgården|h||||||1lw|1hq|o
+@se_koping|59.3|15.7|se|Köping
+Best Western Hotel Scheele|h|3||Hultgrensgatan 10|731 50||1mo|272|o
+Hotell Gillet|h||||||1mc|2b1|o
+Kohlswa Herrgård|h||||||2bt|10j|o
+Kungsörs torp|h||||||10e|30k|o
+Stationshusets hotell|h||||||1lj|2ci|o
+Vandrarhem Tre Knektar Köping|ah||||||1nd|26w|o
+@se_haparanda|65.7|23.9|se|Haparanda
+Cape East|h||||||xh|1vz|o
+Haparanda Stadshotel|h|||Torget 7|95331||11o|1tc|o
+Hotell Kukkolaforsen|h||||||20i|13a|o
+Norrskens gårdshotell|h||||||1bo|1mk|o
+River Motell vandrarhem|mo|||Strandgatan 18|95332||120|1v1|o
+Svefi Hotell|h|||Torget 3|95332||11k|1te|o
+@se_jarpen|63.3|12.9|se|Järpen
+Hotell Kallgården|h|||Kallgården 10|83793||1cg|2kq|o
+Lilla Härbret|ch||||||1ku|1ia|mo
+Lillstugan|ch||||||1kr|1if|mo
+Sportstugan|ch||||||1kt|1i2|mo
+Stora Härbret|ch||||||1kt|1ib|mo
+Torpet|ch||||||1ks|1ht|mo
+@se_brohaller|58.3|11.3|se|Bro Häller
+Häller Klättercamping|mh|||303|||zg|19f|o
+Håby Motell|h||||||1g6|2jy|o
+Munkedals Herrgård|h||||||1f7|32n|o
+Nordens Ark Hotell|h||||||13r|11u|o
+Vann Spa Hotell|h||||||140|24j|o
+Ängens Gård|ah||||||1kg|22e|o
+@se_arvidsjaur|65.4|19.0|se|Arvidsjaur
+Laponia|h||200|Storgatan 45|93333||1gu|1fp|o
+Clarion Collection Arvidsjaur|h||||||1ie|1di|o
+Hotel Edström|h|4||Stationsgatan 9|933 32||1gy|1bs|o
+Lapland Lodge|h|||Östra Kyrkogatan 18|||1i3|1a8|o
+Campgielas|ch||||||1f2|1ja|mo
+@se_taby|59.3|17.9|se|Täby
+Scandic Hotel Täby|h||122|Näsbyvägen 4|183 30||11d|19r|o
+Hotell Norrort|h|||Fågelsångsvägen 1|||1nk|1h0|o
+Part-Time Hotel Täby|h|||Hägerneholmsvägen 2|187 68||1br|1op|o
+Såstaholm|h|||Såstaholms allé 12|187 70||1er|12g|o
+Vallentuna Sporthotell|h||||||1t6|1hq|o
+@se_rosersberg|59.4|17.6|se|Rosersberg
+Gällöfsta Konferens|h||80|70a|||174|1hr|o
+Crew Hotels Arlanda|h|||Norrsunda Kyrkby 112|||1i0|28t|o
+Rosersbergs slottshotell|h||||||1ce|1vt|o
+The Land Inn Hotel|h||||||1fq|25s|o
+Tre Rosor Pensionat & Konferens|h|||Tre rosors väg 131|195 95||1ci|1y3|o
+@se_arsta|59.1|17.9|se|Årsta
+Älvsjö Stadshotell|h||61|Brunnbyvägen 20|||1he|10a|o
+2home Stockholm South|h|||Åbyvägen 20|||1h1|yd|o
+Brunnby Hotell|h|||Brunnbyvägen 7|||1i6|10v|o
+Capital Hotel|h|||Marknadsvägen 6|||1id|110|o
+Årstaberg|h||||||1jj|10l|o
+@se_jarfalla|59.2|17.5|se|Järfälla
+Görvälns slott|h||38||175 46||1t9|27u|o
+HOOM Home & Hotel Järfälla|ap||||||1le|2h7|o
+Kallhällsbadet vandrarhem|ah||||||1xx|29s|o
+Sånga-Säby Kurs & Konferens|h||||||1ag|15c|o
+Vandrarhemmet Lenvik i Järfälla|ah||||||1sa|2hp|o
+@se_travad|58.1|12.8|se|Tråvad
+Bjertorp Slott|h|4|35||||19q|2ez|o
+Bikers Bead & Breakfast|mh|||Tråvad Solrosen|534 92||144|27t|o
+Lumber & Karle|h||||||1jn|2y6|o
+Vara Motel Motoristen|mo||||||w8|ve|o
+Vara folkhögskola vandrarhem|ah||||||17w|190|o
+@se_ockelbo|60.7|16.3|se|Ockelbo
+Raggsocka Logi|mh||34|Vigatan 2|81630||1fe|35i|o
+Hotel Hundfjallet-Salbacksheden|h||||||1qc|372|o
+Mobygården|ah||||||1uy|2qy|o
+Stiftelsen Wij Trädgårdar|ah||||||1fv|33u|o
+Hôtel (nom non renseigné)|h||||||20r|17o|mo
+@se_hammarstrand|62.8|16.1|se|Hammarstrand
+Hotell Hammarstrand|h||33|Gullbacksvägen 16|84432||2f8|1pu|o
+Ammeråns Fiskecamp AB Camping Hammarstrand Ammer|h|||Ammer 322|||2sg|w0|o
+Lergodset|ah||||||2dk|1vz|o
+Älggårdsberget Konferens|h||||||1m1|4er|o
+Si9am|ch||||||16t|4f1|mo
+@se_ahus|55.8|14.1|se|Åhus
+Hotell Briggen|h||14|Lotsgatan 46|296 32||zf|1kx|o
+B&B Åvägen|mh|||Åvägen 71|296 38||vk|1et|o
+Sandsnäckan Bed and Breakfast|mh|||Knottvägen 20|||12o|1l2|o
+Åhus Gästgivargård|h||||||xt|1i7|o
+Åhus Vandrarhem|ah||||||z0|1k8|o
+@se_furudal|61.0|14.8|se|Furudal
+Furudals Vandrarhem och Camping|ah||9|Järnvägsgatan 1|79070||1b5|2k5|o
+Furudals Herrgård|h||||||1ib|2vw|o
+Hockeyborg|ah||||||1aq|2mb|o
+Näsets Marcusgård Furudal|h|||Timmervägen 28|795 97||1ff|2h4|o
+Rosentorps Bageri och Touristcamp|mh||||||2zx|xo|o
+@se_finspang|58.6|15.5|se|Finspang
+JOS eXperience|mh||8|Flasbjoerke 11|61295||1eb|234|o
+Gästflygeln|h|||Slottsvägen 2A|612 31||ug|231|o
+Lotorps vandrarhem|ah||||||123|2j9|o
+STF Vandrarhem Regna|ah||||||299|1i7|o
+Vingåkers hotell|h||||||3ez|2vy|o
+@se_holmon|63.6|20.7|se|Holmön
+STF Stora Fjäderägg|ah||5||||1lq|2b7|o
+Holmögården|ah||||||1k3|19x|o
+Kaplangården|ah|||Holmö byaväg 107|||1ga|1bu|o
+Prästgården|ah||||||1hl|1ac|o
+STF Berguddens Fyrvaktarbostäder|ah|||Berguddsvägen 50|91803||1h2|123|o
+@se_alvesta|56.7|14.3|se|Alvesta
+Hjortsbergagården|ah||||||1oy|156|o
+Hotell Rådmannen|h|||Centralgatan 2|342 30||1jh|1yu|o
+Kronobergshed vandrarhem & kursgård|ah||||||22o|232|o
+Villa Gransholm|h||||||14h|2ci|o
+Appartement touristique (nom non renseigné)|ap||3||||1pl|wu|mo
+@se_jarna|58.9|17.4|se|Järna
+Håknäs vandrarhem|ah|||Höknäs 3|15381||1fv|1m9|o
+Kulturhuset Hotell|h||||15391||1ar|1nx|o
+Ytterjärna Hotel|h||||||1ak|1nv|o
+Charlottendals gård|ap||||15395||1gx|10y|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1la|2k3|mo
+@se_edsvalla|59.2|12.9|se|Edsvalla
+Apertins Hotell|h||||||2g8|3mf|o
+Kils Hotel & Restaurant|h||||||2co|395|o
+Sköna Rum Fryksta|mh||||||2ix|3bs|o
+Starkerud 1 i Flokerud|ah||||||1du|122|o
+Chalet (nom non renseigné)|ch|||rudsta 403|66052||23x|2eo|mo
+@se_hamburgsund|58.3|10.9|se|Hamburgsund
+Bottna Inn|h|||Kvarnen Gerlesborg|450 70||1hc|3ky|o
+Villa Akvarellen|mh|||Övre Hogslättsvägen 19|||1h8|3eq|o
+Väderöarnas värdshus|mh||||||24w|1af|o
+Appartement touristique (nom non renseigné)|ap|||Storemyrsvägen 3|||1zb|2rz|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1ro|566|mo
+@se_ramsjo|61.8|15.2|se|Ramsjö
+Ramsjö Vandrarhem|ah|||Vikenvägen 2|82776||2s2|3oy|o
+Appartement touristique (nom non renseigné)|ap||||||2rm|3ov|mo
+Chalet (nom non renseigné)|ch||||||1d3|zt|mo
+Chalet (nom non renseigné)|ch||||||2rm|3ou|mo
+Maison d'hôtes (nom non renseigné)|mh||||||zp|2r2|mo
+@se_soderhamn|61.1|16.6|se|Söderhamn
+Best Western Hotell SöderH|h|3|||||1k8|3c6|o
+First Hotel Statt|h|||Oxtorgsgatan 17|82632||1jy|3go|o
+Hotell Linblomman|h||||||1k0|3eo|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1fq|10m|mo
+Chalet (nom non renseigné)|ch||||||15l|4m3|mo
+@se_smogen|58.2|11.1|se|Smögen
+Hotell Kungshamn|h|||Hotellgatan 6|45631||18r|15o|o
+Pensionat Bryggan|mo||||||16m|yj|o
+Sea Lodge|h|||Nordmandshuvud 1|45043||170|108|o
+Smögens Hafvsbad|h|||Hotellgatan 26|456 51||17p|xo|o
+Auberge de jeunesse (nom non renseigné)|ah||||||119|w8|mo
+@se_svappavaara|67.3|20.9|se|Svappavaara
+Hotel Aurora|h||||||4k5|1eh|o
+Lappeasuando|h||||||1h0|1ox|o
+VIP Room|mh||||||2pu|144|o
+Chalet (nom non renseigné)|ch||||||2t1|ww|mo
+Maison d'hôtes (nom non renseigné)|mh|||Sofia Lindmarks väg 8|98020||2md|1ak|mo
+@se_asenhogagranstorp|57.3|13.7|se|Åsenhöga, Granstorp
+Kyllesjöns Vildmarksby|ah||||||145|1kv|o
+Herrgård|ch|||Sörgården 1-3|||189|114|mo
+Maison d'hôtes (nom non renseigné)|mh||||||140|1qw|mo
+Söderstuga|ap|||Sörgården 1-3|||18a|11d|mo
+Österstuga|ap|||Sörgården 1-3|||18b|11e|mo
+@se_brosarp|55.5|13.8|se|Brösarp
+Alunbrukets B&B|mh||||||1op|1ce|o
+Brösarp Gästisgifveri & Spa|h|||Albovägen 21|273 50||1qn|2ce|o
+Hallamölla Gård|mh||||||1lv|1lx|o
+Tastecelebration Residence|h||||||1n3|1eq|o
+Maison d'hôtes (nom non renseigné)|mh||||||1ba|w1|mo
+@se_fjallbacka|58.4|11.1|se|Fjällbacka
+Badholmens Vandrarhem|ah|||1|450 71||1ik|1d1|o
+Fjällbacka Pensionat och Vandrarhem|h|||Falkevägen 2B|457 40||1jf|1fg|o
+Stora Hotellet|h|||Galärbacken 2|457 40||1j4|1et|o
+Åsleröds Vandrarhem|ah||||||1nl|1mu|o
+Maison d'hôtes (nom non renseigné)|mh||||||1mn|1em|mo
+@se_almhult|56.4|13.8|se|Älmhult
+IKEA Hotell|h|||IKEAgatan 1|34336||16a|2kb|o
+Sjöstugans Hotel|h||||||1ay|2ka|o
+Sjöstugans Vandrarhem|ah||||||1ao|2ke|o
+Sofia Lägenhetshotel|h||||||14u|2m4|o
+Chalet (nom non renseigné)|ch||||||1rh|un|mo
+@se_lesjofors|59.6|14.0|se|Lesjöfors
+Esperanto-Gården Vandrarhem|ah|||Stiftelsevägen 1|682 60||2xw|1cn|o
+Hertig Karl|h||||||v2|1b7|o
+Lertorpets Kursgård|h||||||1co|13a|o
+Chalet (nom non renseigné)|ch||||||10j|1jb|mo
+Maison d'hôtes (nom non renseigné)|mh||||||3d7|14e|mo
+@se_jarnforsen|57.2|15.5|se|Järnforsen
+Bed & Breakfast Järnforsen|ah|||Storgatan 2|57081||1n4|ws|o
+Hotell Moliljan|h||||||1h8|254|o
+Hotell Målilla|h||||||1gz|2i1|o
+Chalet (nom non renseigné)|ch|||Sockenvägen 6|||wd|2s1|mo
+Maison d'hôtes (nom non renseigné)|mh||||||16e|27v|mo
+@se_lycksele|64.4|18.4|se|Lycksele
+Hotell Lappland|h||||||1hb|281|o
+Larsens vandrarhem|ah||||||1i4|2cu|o
+Lycksele Inn|h|||Storgatan 47A|92132||1iv|23z|o
+Park Hotell|h|||Hantverkaregatan 20|921 31||1io|259|o
+Maison d'hôtes (nom non renseigné)|mh||||||1ez|1ch|mo
+@se_ljungskile|58.1|11.6|se|Ljungskile
+Gästuga Lanesund|mh||||||1uc|z5|o
+STF Vandrarhem Ljungskile|ah||||||yp|2j7|o
+Slussens Pensionat|mh||||||18x|18s|o
+Ulvön Vandrarhem & Stugor|mh||||||wb|27i|o
+Maison d'hôtes (nom non renseigné)|mh|||252|45994||1a7|1w0|mo
+@se_saltsjoboo|59.2|18.1|se|Saltsjö-Boo
+Blå Blom|h||||||yj|26u|o
+Ett litet hotell|h|||Stenhuggarvägen 1|13238||11y|15q|o
+Skepparholmen|h||||||14n|16h|o
+Yasuragi Hasseludden|h|||Hamndalsvägen 6|132 81||14g|135|o
+Hôtel (nom non renseigné)|h||||||14l|16h|mo
+@se_tavelsas|56.5|14.5|se|Tävelsås
+Herrgård De Luxe|ah||||||236|23f|o
+STF Vandrarhem Osaby Säteri|ah||||||22y|241|o
+Solvikens pensionat|mh||||||1wk|397|o
+Chalet (nom non renseigné)|ch||||||1ii|rx|mo
+Stjärnvik Säteri|ch||||35595||235|2i2|mo
+@se_skarhamn|57.8|11.4|se|Skärhamn
+Hotell Nordevik|h|||Hamngatan 60|47132||1fb|15l|o
+Hotell Port Sud|h|||Södra Hamnen 8|47132||1gf|12x|o
+Rovor och Rum|mh|||Toftenäsvägen 4|47131||1jb|16d|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1bd|16v|mo
+Chalet (nom non renseigné)|ch||||||1bk|16c|mo
+@se_stenungsund|57.9|11.7|se|Stenungsund
+Solliden|h|||Strandvägen 22-24|44431||1bl|wm|o
+Stenungsbaden|h||||||19n|ty|o
+Surfviken|h||||||16c|w0|o
+Älgbergets Bed & Breakfast|mh||||||1dc|1s9|o
+Chalet (nom non renseigné)|ch||||||1ib|1z8|mo
+@se_stomne|59.2|12.4|se|Stömne
+Aktivcenter Stömnegarden - Rucksack Reisen|ah||||67195||1rh|2qu|o
+Hotell Vildmarken|h||||||z5|1u0|o
+Klaraborg|ah||||||15n|493|o
+Kungskvarnen|h||||||16y|4b0|o
+Auberge de jeunesse (nom non renseigné)|ah||||||12w|189|mo
+@se_gimo|60.0|17.7|se|Gimo
+Gimo herrgård|h|||Bruksgatan 24|747 44||1dr|3nj|o
+Gimo vandrarhem|ah|||Långgatan 42|747 43||1ck|3ot|o
+Chalet (nom non renseigné)|ch||||||1e3|1cc|mo
+Chalet (nom non renseigné)|ch||||||1dn|15w|mo
+Chalet (nom non renseigné)|ch||||||1dm|12f|mo
+@se_lyrestad|58.6|13.9|se|Lyrestad
+BriQ Hotell, Hova|h|||Finells Väg 14|||1zd|2gf|o
+Lyrsta R B& B|mh||||||1km|18t|o
+Norrqvarn Hotell & Konferens|h|||1|548 93||1ft|1en|o
+Åsgårdens Wärdshus|h||||||1kp|18h|o
+Chalet (nom non renseigné)|ch||||||1g2|1f2|mo
+@se_ljusdal|61.6|15.6|se|Ljusdal
+Borrgården|mh|||Borrvägen 78|827 94||1rw|3dp|o
+Gästgiveri|mh||||||1j2|1sn|o
+Hovra STF vandrarhem|ah||||||224|104|o
+Stadshotellet Ljusdal|h|||Norra Järnvägsgatan 41|82732||1r8|3u3|o
+Motel (nom non renseigné)|mo||||||1q8|3y4|mo
+@se_herrljunga|57.8|12.8|se|Herrljunga
+Herrljunga Hotell och Konferens|h|||Järnvägsplatsen 4|524 30||25d|1pu|o
+Herrljunga vandrarhem|ah||||||24v|1la|o
+Chalet (nom non renseigné)|ch||||||20t|1vd|mo
+Chalet (nom non renseigné)|ch||||||115|2vv|mo
+Chalet (nom non renseigné)|ch||||||2dw|xg|mo
+@se_vittsjo|56.2|13.2|se|Vittsjö
+Höjalens Vandrarhem|ah|||5028|280 22||10q|31z|o
+Kaptensgården Bed & Breakfast|mh||||||ts|1ai|o
+Ubbalt Gårdshotell|mh||||||143|3ua|o
+Wärdshuset Furuliden|mh|||Furuliden 1|282 67||117|3m4|o
+Maison d'hôtes (nom non renseigné)|mh||||||117|3m5|mo
+@se_pajala|67.1|23.2|se|Pajala
+Lapland River Hotel|h|||Soukolovägen 2|984 32||v3|19u|o
+Smedjan|h|||Fridhemsvägen 1B|984 31||u6|1bt|o
+Chalet (nom non renseigné)|ch||||||sq|1lm|mo
+Chalet (nom non renseigné)|ch||||||t4|1lm|mo
+Chalet (nom non renseigné)|ch||||||si|1mj|mo
+@se_nacka|59.2|18.0|se|Nacka
+Home Hotel Tapetfabriken|h||||||sy|xh|o
+Marina Tower|h||||||vv|ud|o
+Park Inn Hammarby Sjöstad|h||||||s7|ta|o
+ProfilHotels Nacka|h|||Värmdövägen 84|131 54||tq|wv|o
+ApartDirect Hammarby Sjöstad|ap||||||s7|te|mo
+@se_bjarred|55.6|12.8|se|Bjärred
+Badhotellet Barsebäckstrand|h||||246 57||1b9|ze|o
+Barsebäcks vandrarhem|ah||||||15k|yk|o
+Best Western Hotel 23|h||||||1ab|1h3|o
+Borgeby Gårdshotell|h|||Borgeby slottsväg 6|13791||15s|1uh|o
+Gamla Gästgiferiet (övergivet)|mh||||||183|1oa|o
+@se_fagersta|59.7|15.4|se|Fagersta
+Baggå Skola|mh||||||1ih|1ce|o
+Fagersta Brukshotell Best Western|h||||||2bl|31w|o
+Rosenlund|ah|||68|||29d|3aq|o
+STF Vandrarhem Kolarbyn/Skinnskatteberg|ah||||||u2|2js|o
+Wärdshuset C. Dickens'|mh|||Norbergsvägen|||2dv|2zo|o
+@se_smedjebacken|60.0|15.3|se|Smedjebacken
+Barken Lodge|h||||||17t|1mk|o
+Barkens Hotell och konferens|h||||||17w|1mo|o
+Hattkalles Vandrarhem|ah|||Kyrkogatan 9|77730||12t|vb|o
+Jobsbo Vandrarhem|ah|||Jobsbovägen 59|77790||19h|131|o
+Wanbo herrgård|h||||||wm|1f7|o
+@se_sjobo|55.4|13.5|se|Sjöbo
+Bjurmangården Recycled Glass Design|mh|||Snogeholmsvägen 1336-72|27596||1jh|1h3|o
+Göteshus|mh|||spissavägen 99-1|||28r|1zr|o
+Husargården B&B|mh|||Hörbyvägen 301-15|27591||200|1kf|o
+Järnvägshotellet|mh||||||1s8|1jx|o
+Hörjelgården|ch||||||1i8|36n|mo
+@se_ljugarn|57.0|18.3|se|Ljugarn
+STF Vandrarhem Ljugarn|ah||||||2hv|36s|o
+Smakrike Logi|h||||||2jq|35m|o
+Vandrarhem Koburg|ah||||||2kp|33d|o
+Änggårde|mh||||||1gq|1fs|o
+Borgvik|ch||||||3co|49l|mo
+@se_vendelso|59.0|18.0|se|Vendelsö
+Brandbergens Vandrarhem|ah||||||1bo|1ar|o
+Ev|mh||||||1nu|14e|o
+Janssongården|ah|||Tyrestavägen 2|||1ai|1ul|o
+Vega stadshotell|mo||||||1f1|14q|o
+Scoutkåren Wallinums stugby Lyckan, vid Lycksjöhagen|ch||||136 59||1d2|1op|mo
+@se_solleftea|62.9|16.8|se|Sollefteå
+City Hotell|h||||||22k|3lu|o
+Hotell Appelberg|h|||Storgatan 51|88130||22g|3ly|o
+Hotell Hallstaberget|h|||Hallsta|88135||203|3du|o
+Schweden-Ferien|mh||||||1b6|1dr|o
+Strömsborg|ah||||||22y|3lz|o
+@se_trensum|56.0|14.8|se|Trensum
+Eriksberg Vilt och Natur|h|||Guöviksvägen 353|374 96||1e5|1ka|o
+Gullkråkan Pensionat|mh||||374 94||12b|1fb|o
+Riksdagsmannagården|ah|||Törnerydsvägen 302|374 96||1sa|1q6|o
+Stockrosen B&B|mh|||Bjärnösundsvägen 103|374 96||1i4|1st|o
+Destination Tärnö|ch|||Tärnö Byväg 89-1|374 94||xg|19m|mo
+@se_soderfors|60.2|17.1|se|Söderfors
+Dragon Gate|h||||||212|2fp|o
+Söderfors Herrgård|h|||Söderfors Herrgård|815 76||1ex|127|o
+Villa Granvik|mh|||Strömgatan 16|||1fo|13m|o
+Älvkarlebö Herrgård|h||||||2l2|2d8|o
+Åskarbygården|mh||||||157|3a2|o
+@se_kyrkhult|56.2|14.4|se|Kyrkhult
+Ebbamåla Bruk B&B|mh|||Hovmansbygdsvägen|293 94||1bg|264|o
+Hälsokällan i Kyrkhult|ah|||Torgvägen 5|293 74||17o|1fo|o
+Tillfälligt boende för asylsökande|h||||||173|11e|o
+Fornebodastugan|ch|||Hovmansbygdsvägen 47|293 74||182|1kf|mo
+Svarta huset|ch|||Björkefallsvägen 21-22|290 60||1gz|1bq|mo
+@se_rapplinge|56.6|16.4|se|Räpplinge
+Ekerum Resort|h||||||1fd|1dg|o
+John's Art Residency|mh||||||1en|2br|o
+Mellangården i Äpplerum|mh|||Äpplerums bygata 12|||1rg|24t|o
+Tyras Pensionat|mh|||Störlinge 35|||1k5|2md|o
+N. Gärdslösa Airbnb|ap||||||1hi|2m6|mo
+@se_yngsjo|55.7|14.1|se|Yngsjö
+Furuboda Konferensgård|mo||||||13r|w6|o
+Kastanjelunds Wärdshus|h|||Kastanjelundsvägen 2|296 72||1eo|101|o
+Linda Gård|mh|||Yngsjövägen 420|296 92||1i5|13x|o
+Yngsjö Havsbad|mh||||||1eh|16x|o
+Ängshyddan|mh|||Yngsjövägen 462|296 62||1h1|13o|o
+@se_alghult|56.8|15.4|se|Älghult
+My Little Bed & Breakfast & Holiday Home|mh|||Kullavägen 3|364 95||1lo|1bn|o
+Målerås Vandrarhem och B&B|ah||||||vt|1b5|o
+Vandrarhemmet Grönskan|ah||||||24m|2li|o
+Värdshuset Smeden|h||||||1ca|208|o
+Gamla Skolan|ch|||Lindvägen 51|57993||231|2o4|mo
+@se_jokkmokk|66.4|19.7|se|Jokkmokk
+Hotel Jokkmokk|h|4||Solgatan 45|962 32||1k7|10a|o
+Hotell Akerlund|h||||||1lf|10y|o
+Jokkmokks Camping Center|ah||||||1if|1ht|o
+Jokkmokks Camping Center|ah|4|||||1i2|1hm|o
+Vandrarhem Jokkmokk/ Asgard|ah||||||1km|11a|o
+@se_leksand|60.5|14.8|se|Leksand
+Hotell Leksand|h||||||1sm|1iq|o
+Korstäppans Herrgård|h||||||1ui|1es|o
+Leksands Folkhögskola|ah|||Siljegårdsvägen 21|793 33||1rf|1g8|o
+Moskogen|h|||Insjövägen 50|793 33||1p2|1li|o
+Molnbyggen strand|ch||||||1dk|12y|mo
+@se_vikingstad|58.1|15.0|se|Vikingstad
+Mjölby Stadshotell|h||||||1pv|112|o
+STF Vandrarhem Mjölby|ah||||||1rj|100|o
+Sjögestad motell|mo||||59048||22y|2na|o
+Stuga Olstorp|mh||||||2g5|13r|o
+Åsbogården|ah||||||131|tg|o
+@se_upplandsvasby|59.3|17.7|se|Upplands Väsby
+Scandic Hotel|h||156|Hotellvägen 1|||1ny|1pt|o
+First Hotel Stockholm North|h||152||||1ld|1pw|o
+Scandic Infra City|h||||||1jg|1rk|o
+stuguthyrning|ch||||||1kp|vd|mo
+@se_vrango|57.2|11.6|se|Vrångö
+Kusthotellet Styrsö|h||50||||353|1gn|o
+Pensionat Strandkullen|h||12||||1ic|36l|o
+Kajkanten Vrångö|ah||11|Vrångö Hamnväg 24|43083||2vr|1dz|o
+Säröhus|h||||||2e3|2kh|o
+@se_lannavaara|67.9|21.5|se|Lannavaara
+STF Lannavaara|ah||15|Guldvaskarvägen 4|98013||14p|3rk|o
+Aurora Mountain Lodge|ah|||Guldvaskarvägen 22|980 13||15i|3s2|o
+Lannavaara Lodge|ah|||Byvägen 82|98013||14v|3nz|o
+Sopperogården|ah||||||1h3|1id|o
+@se_vikbolandet|58.3|16.8|se|Vikbolandet
+Arkösund Sköldviks Vandrarhem|ah||14|Världens Ände 107|61025||1cs|131|o
+Arkösund vandrarhem|ah||||||1cs|131|o
+Arkösunds Hotell|h|||Världens Ände 3|61025||1gj|12u|o
+Maison d'hôtes (nom non renseigné)|mh||||||1g6|12f|mo
+@se_vastrafrolunda|57.5|11.6|se|Västra Frölunda
+Brännö Värdshus & Bageri|h||12||||134|1dd|o
+Blå Huset B&B|mh||4|Torgny Segerstedtsgatan 36|426 69||1d6|29d|o
+At Home|mh|||Göta Älvsgatan 13|426 76||1bt|22z|o
+Dockyard Hotel|h|||Skeppet Ärans Väg 23|||1fm|29m|o
+@se_ammeberg|58.7|14.9|se|Åmmeberg
+Hotell Montagne|h||12|Zinkgruvevägen 1|696 75||19x|rx|o
+Hotel PerOlofGården|h||||||1zw|19i|o
+Talludden|ah||||||29h|1h1|o
+Vita Krala|mh||||||1np|3nu|o
+@se_angelsberg|59.6|15.7|se|Ängelsberg
+Vandrarhemmet Tallbacka Ängelsberg|ah||8|Tallbacksvägen 8|737 90||2rf|2ef|o
+Färna Herrgård & Spa|h||||||1ds|19m|o
+Auberge de jeunesse (nom non renseigné)|ah||||||2ri|2ec|mo
+Hôtel (nom non renseigné)|h||||||22j|2ni|mo
+@se_hammenhog|55.3|14.0|se|Hammenhög
+Glivarpagården|h||5|Glivarpsgården|276 56||1hx|1qc|o
+B&B Hannasa Gard|mh||||||1h4|v1|o
+Hoby B&B|mh||||||1bz|1s7|o
+Maison d'hôtes (nom non renseigné)|mh||||||1cp|yb|mo
+@se_torsaker|60.2|16.1|se|Torsåker
+Mårtens i Hästbo B&B Bed andbreakfast|h||5|Spjutängsvägen 3|81395||1xb|2tx|o
+Hotel Golden Hof|h||||||2m3|1iu|o
+Hotell Bergsmannen|h||||||2o0|1g0|o
+Rossgården|ah|||Sibirienvägen 1|||sz|2g5|o
+@se_tarnaby|65.6|15.1|se|Tärnaby
+Tärnaby Rooms & Apartments|ah||5|Blå Vägen 18|92064||uq|1cr|o
+Tärnaby Fjällby|h||||||v2|15t|o
+Tärnaby Fjällhotell|h||||||vr|1i0|o
+Vandrarhem Tärnaby|ah||||||vs|1hb|o
+@se_djuras|60.3|14.9|se|Djurås
+Wikgården Bädd & Frukost|h||3|Österforsbron|||29q|z7|o
+Gagnefs IF:s klubbstuga|ah|||Hebacksvägen 8|||2cw|184|o
+Prästbodarna|ch||||||u5|1bj|mo
+Ratt och Roder|ch|||Lundin Oskars väg 15|785 60||1t0|194|mo
+@se_thorskog|57.8|12.0|se|Thorskog
+Rasta Lilla Edet|h||||||2om|117|o
+Thorskogs slott|h|||100|463 93||1sw|11x|o
+Chalet (nom non renseigné)|ch||||||1av|1bz|mo
+Ryrsjöns Fritidsby|ch||||||2em|1ar|mo
+@se_surte|57.7|11.8|se|Surte
+Hotell Fars Hatt|h||||||19s|1ii|o
+Surte|h|||Göteborgsvägen 66|44557||xe|1nz|o
+Chalet (nom non renseigné)|ch||||||14c|2e4|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1a4|1jx|mo
+@se_linderod|55.7|13.5|se|Linderöd
+Himlastallet|mh||||||1a2|1bs|o
+Linderöds Motell|mo|||Tollarpsvägen 66|29894||1t3|2l3|o
+Motel (nom non renseigné)|mo||||||1jo|1s9|mo
+Olarp|ch|||Bagaretorpsvägen 156|||21l|2te|mo
+@se_hasslo|56.0|15.3|se|Hasslö
+Hasslö Vandrarhem Skärgårdsvilan|ah|||Hornvägen 24|370 23||wf|1du|o
+Auberge de jeunesse (nom non renseigné)|ah||||||wb|1di|mo
+Chalet (nom non renseigné)|ch||||||sb|1di|mo
+Hasslö Stugby|ch|||Fiskaregårdsvägen 2|373 65||sd|1di|mo
+@se_svanskog|59.0|12.4|se|Svanskog
+SvanBo Vandrarhem|ah||||||1ec|165|o
+Svaneholm Hotel|h|||Herrgårdsgatan 2|662 50||1fc|161|o
+Svanskogs värdshus|h||||||1cj|155|o
+Maison d'hôtes (nom non renseigné)|mh||||||1hm|1kv|mo
+@se_norsborg|59.1|17.5|se|Norsborg
+Skytteholm|h||||||1p1|1av|o
+Slagsta Gate Hotell|h|||Fågelviksvägen 1|14553||16n|2r5|o
+Slagsta Motell & Wärdshus|h|||Slagsta gårdsväg 1|145 74||166|2p6|o
+Hôtel (nom non renseigné)|h||||||16i|2u0|mo
+@se_jamjo|56.0|15.6|se|Jämjö
+OKQ8 Minimotell|mo|||Riksvägen 2|373 00||1hi|1u8|o
+Lantluft Café och Stugor|ch|||Orranäs|373 75||1fz|2nu|mo
+Maison d'hôtes (nom non renseigné)|mh||||||249|1f8|mo
+Maison d'hôtes (nom non renseigné)|mh||||||24f|1gm|mo
+@se_alvdalen|61.0|13.9|se|Älvdalen
+Tre Björnar|ah|||Dalgatan 31|796 31||1om|15l|o
+Älvdalens Hotell|h|||Dalgatan 77|796 30||1rk|127|o
+Auberge de jeunesse (nom non renseigné)|ah||||||we|256|mo
+Wäsa Stugby|ch||||||1dg|1fb|mo
+@se_arlov|55.5|12.9|se|Arlöv
+Arlöv Park Hotel|h|||Kronetorpsvägen 10|||14r|1e9|o
+Scandic Segevång|h|4|||||wy|19d|o
+Appartement touristique (nom non renseigné)|ap||||||yt|1b2|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||yr|1b3|mo
+@se_siljansnas|60.6|14.6|se|Siljansnäs
+Olandersgården|ah||||||1fa|1df|o
+Siljansnäs hotell|h||||793 60||1fl|20y|o
+Chalet (nom non renseigné)|ch||||||1rx|24j|mo
+Siljansnäs Stugby|ch|||Buffils Annas väg 20|793 60||1g1|20i|mo
+@se_dalslanged|58.8|12.1|se|Dals Långed
+Baldersnäs Herrgård|h||||||19d|1d9|o
+Kanalvillan|ah||||||11r|1ec|o
+Hôtel (nom non renseigné)|h||||||19m|1d6|mo
+Stora Huset Nilsbyn|ch|||10|66010||rx|28i|mo
+@se_osby|56.2|13.8|se|Osby
+Malmö Stads villa|mh||||||1fq|1sc|o
+Stora Hotellet Osby|h|||Västra Järnvägsgatan 17|28331||1e2|1hr|o
+Chalet (nom non renseigné)|ch||||||1a3|1jr|mo
+Hôtel (nom non renseigné)|h|||Västra Järnvägsgatan 17|||1e3|1hp|mo
+@se_salbohed|59.6|16.0|se|Salbohed
+Ramnäs hotell och konferens|h||||||1gz|1dm|o
+Schenströmska Herrgården Hotell & Konferens AB|h||||||1e5|1eo|o
+Sätra Brunn|h||||||20p|3iy|o
+Maison d'hôtes (nom non renseigné)|mh|||Kopparbergsvägen 40|73363||2f1|2ou|mo
+@se_hoting|64.0|15.8|se|Hoting
+Dentas Hotell|h|||Storgatan 13|83351||w5|34a|o
+Dorotea Logi B&B|h|||Bergsvägen 2|91732||20m|4sz|o
+STF Vandrarhem Kyrktåsjö|ah||||||1nu|xb|o
+Chalet (nom non renseigné)|ch||||||1ub|yn|mo
+@se_stromsholm|59.4|16.1|se|Strömsholm
+B & B Sörhamra Vandrarhem|ah||||||yb|vz|o
+Strömsholms vandrarhem|ah||||||10j|140|o
+Appartement touristique (nom non renseigné)|ap||||||14a|171|mo
+Sängen på Ängen|ap|||Strömsholm Ängen 2|734 94||wk|139|mo
+@se_bottnaryd|57.7|13.6|se|Bottnaryd
+Penzion Anneberg|h|||Tokebo 16|565 96||vy|1gz|o
+Brittebo Lägergard|ch||||||ug|1ce|mo
+Brittebo Lägergard Annex|ch||||||ui|1cb|mo
+Chalet (nom non renseigné)|ch||||||188|1hy|mo
+@se_hestra|57.2|13.5|se|Hestra
+Hestraviken hotel|h||||33027||1oq|z9|o
+STF vandrarhem Gnosjö|ah||||||18k|1y5|o
+Chalet (nom non renseigné)|ch||||||1u1|xn|mo
+Chalet (nom non renseigné)|ch||||||1u9|z5|mo
+@se_sveg|61.9|14.2|se|Sveg
+Hotell Härjedalen|h||||||11e|1b3|o
+Lilla Hotellet|h||||||11i|19n|o
+Mysoxen|h|||Fjällvägen 12|84232||10t|17o|o
+Chalet (nom non renseigné)|ch||||||10l|199|mo
+@se_vegby|57.5|13.2|se|Vegby
+Ekeliden Bed & Breakfast|mh|||107|52362||1dl|1mb|o
+Villa Vegby|mh|||235|52362||1i5|1f1|o
+8|ch|||107|52362||1d7|1c9|mo
+Chalet (nom non renseigné)|ch|||106|52362||1d8|1ca|mo
+@se_krylbo|59.9|16.1|se|Krylbo
+Fallängetorp|mh||||||vn|12a|o
+Folkarbo Vandrarhem & Konferens|ah||||||1k7|we|o
+Parkgatan villa|ah|||Parkgatan 6|77552||1rq|uu|o
+Hôtel (nom non renseigné)|h|||Gärdesvägen 18|775 71||1qa|161|mo
+@se_kopingsvik|56.7|16.6|se|Köpingsvik
+Drei Jahreszeiten|h||||||13c|1gt|o
+Solberga Gård|mh|||Ramsättravägen 45|387 90||1an|ze|o
+Chalet (nom non renseigné)|ch||||||1lw|10t|mo
+Chalet (nom non renseigné)|ch||||||1m1|104|mo
+@se_dyron|57.8|11.5|se|Dyrön
+Annika på Dyrön|mh|||Grinneberget 1|47143||zv|v7|o
+HalUdden natur & logi|mh|||Hamnvägen 2|47143||zx|s9|o
+Rösseliden 28|mh||||||yy|vo|o
+Kawels La'a - Dyrön|ch|||Röllekevägen 6|47143||zh|um|mo
+@se_vrigstad|57.1|14.1|se|Vrigstad
+Best Western Hotell Vrigstad Värdshus|h|||Kyrkogatan 2|57003||1yz|2u4|o
+Granbackens Familjecenter|h|||Kristina Nilssons Väg 3|57003||1za|2vu|o
+Talludden|ch||||||25k|1hl|mo
+Touristcamp "Adventure of Smaland"|ch||||||1d9|26u|mo
+@se_veberod|55.4|13.2|se|Veberöd
+Best Western Sturup Airport Hotel|h|||Bramstorpsvägen 25|||13l|18m|o
+Körsbärsdalen Bed & Breakfast|ah|||Enelyckan 712|247 96||1lp|2fi|o
+Trollebergs bed & breakfast|mh|||1101|24796||1eb|29r|o
+Frisksportstugan|ch||||||1hb|22z|mo
+@se_bromolla|55.9|14.2|se|Bromölla
+Bäckaskog slott|h||||||1fe|157|o
+Hotell Iföhus|h|||Ivögatan 3|29531||1cr|22g|o
+Rasta|mo||||||19g|2ax|o
+Tiny House in Sävedal|ch||||||17h|1ae|mo
+@se_harryda|57.5|12.1|se|Härryda
+Ekgården Kursgård och Vandrarhem|ah||||||1tt|3a9|o
+Flygplatshotellet|h|||Prästgärdevägen 1|438 92||1h5|1mf|o
+Landvetter Airport Hotel|h||||||1aw|1k1|o
+Scandic Landvetter|h||||||1b1|1io|o
+@se_mollosund|57.9|11.3|se|Mollösund
+Emmas Kök & Boende|ah||||||1ca|1b1|o
+Kvarnstugan|mh|||Kvarnvägen 11|47470||1bj|1db|o
+Mollösunds Hotell & Wärdshus|h|||Kyrkvägen 9|47470||1c7|1bs|o
+Prästgårdens Pensionat|h|||Kyrkvägen 1|47470||1c9|1d8|o
+@se_funasdalen|62.4|12.3|se|Funäsdalen
+Eriksgårdens Fjällhotell|h|||Vintergatan 3|||15v|1rh|o
+Grönländaren|ah||||||13q|1aq|o
+Hotell Funäsdalen|h|||Strandvägen 2A|84095||14a|1vt|o
+Tänndalen Vandrarhem|ah||||||138|15d|o
+@se_skillinge|55.3|14.1|se|Skillinge
+Gislövsdals Vandrarhem|ah||||||1hj|1ci|o
+Sjöbacka Gård B&B|mh|||Gislöv 1832|27603||1e6|1dv|o
+Vyn|h||||||1ih|1n9|o
+Semesterhus Kyhlstrand|ch|||Kyhls skogsväg 13|||133|12f|mo
+@se_norberg|59.9|15.7|se|Norberg
+Gruvbyn, STF Vandrarhem Norberg|ah||||||1bv|1in|o
+Hotell Engelbrekt|h||||||19o|1qd|o
+Klackbergsgården|h||||||1cc|1hb|o
+Pensionat Kryp Inn|h|||Järnvägsgatan 32|||18e|1sj|o
+@se_nackastrand|59.2|18.0|se|Nacka Strand
+Hobbit Stockholm|mh|||Lillängsvägen 91|||t6|1cn|o
+Hotel J|h||||||wy|19u|o
+Hotell J|h|||Augustendalsvägen 36|131 52||wx|19u|o
+Njuta Spa & Klinik|h|||Fabrikörvägen 16|131 52||wj|174|o
+@se_hunnebostrand|58.3|11.1|se|Hunnebostrand
+Hotel Caprifol|h||||||10w|1j5|o
+Hunnebostrands vandrarheim|ah||||||10k|1je|o
+Ramviksgården|ah|||25|||11y|1ak|o
+Ramsviks Övergård|ch||||||zp|1a4|mo
+@se_lundsbrunn|58.3|13.2|se|Lundsbrunn
+Kollängens vandrarhem|ah||||||1ln|1a2|o
+Lundsbrunn Resort & Spa|h|||Brunnsvägen 32|53372||1cv|1xj|o
+Lundsbrunns B&B|mh|||Ledsjövägen 6|53372||1ck|1xb|o
+Äventyrsgården Vandrarhem|ah||||||1nf|yu|o
+@se_sater|60.2|15.6|se|Säter
+Mellanbergsäng|mh||||||1ck|1ca|o
+Stadshotellet|h|||Västra Långgatan 10|783 30||14x|152|o
+Storgården|mh||||||12l|v1|o
+Säters vandrarhem|ah||||||14o|x7|o
+@se_nybro|56.4|15.8|se|Nybro
+Nybro Vandrarhem|ah||||||2l9|wq|o
+Påryds Lantcafé B&B|mh||||||1ax|yd|o
+Stora Hotellet|h|||Mellangatan 11|382 30||2nu|uq|o
+Villa Nostalgia|h||||||2o0|vl|o
+@se_charlottenberg|59.6|12.1|se|Charlottenberg
+Hotell Charlottenberg|h|4|150|Charlottebergsvägen 4|||26e|1g3|o
+Järnvägshotell|mh||||||26u|1j7|o
+Ånnebol B & B|mh||||||1d3|1hz|o
+@se_jukkasjarvi|67.7|20.4|se|Jukkasjärvi
+Ice Hotel|h|3|72|Marknadsvägen 63|981 91||15q|1ia|o
+Icehotel|h|||Marknadsvägen 63|981 91||15w|1ic|o
+Chalet (nom non renseigné)|ch||||||15t|1ia|mo
+@se_monsteras|56.9|16.1|se|Mönsterås
+Munken Hotell & Konferens|h||36|Timmernabbsvägen 2|383 92||yi|2jz|o
+Hornsögården|ah||||||tj|x0|o
+Munken|h|||Timmernabbsvägen 2|383 92||yj|2jz|o
+@se_gotene|58.4|13.3|se|Götene
+Hotell Gustaf|h||19|Järnvägsgatan 2|53330||zt|1hg|o
+Brännebrona Gästis|h||||||1d6|2cw|o
+Motel (nom non renseigné)|mo||||||1d8|2d0|mo
+@se_bohusbjorko|57.6|11.5|se|Bohus-Björkö
+STF Bohus,Björkö|ah||18|Skarviksvägen 46|475 37||112|1d9|o
+Källö-Knipplas vandrarhem|mh||||||15w|16i|o
+Maison d'hôtes (nom non renseigné)|mh||||||12z|1ss|mo
+@se_furusund|59.5|18.8|se|Furusund
+Hotell Furusund|h||16|Furusunds Strandväg 2|76019||186|wa|o
+Blidö vandrarhem|ah||||||11p|ye|o
+Villa Dagmar|mh||||||18s|vo|o
+@se_ryssa|60.6|14.0|se|Ryssa
+Siknäs Fyrklöver|ah||8||||1e3|16z|o
+Ryssagården|mh|||Borstnäsvägen 16|||2fe|3um|o
+Stora Härbret|ch||||||2fe|3uj|mo
+@se_ydre|57.6|15.2|se|Ydre
+Kalvefalls|mh||5||57060||24c|tj|o
+Trollmarker spa|mh||||||1ec|tf|o
+Chalet (nom non renseigné)|ch||||||1i4|2mp|mo
+@se_porjus|66.8|18.6|se|Porjus
+Arctic Colors Vandrarhem Northern Lights och Midnight Sun accommodation och restaurang|ah||4|Strömgatan 43|98260||19y|9hg|o
+Björkudden|ah|||björkudden 1|982 60||4l2|v1|o
+Stationshuset|mh||||||1a3|9hn|o
+@se_genarp|55.5|13.3|se|Genarp
+Trollskogens gästhus/vandrarhem|mh||4||||1e8|t0|o
+Dorisberg B&B|mh||||||26i|1kk|o
+The Lodge|h|||621|24798||11p|118|o
+@se_grycksbo|60.5|15.3|se|Grycksbo
+Grycksbomässen|mh||3|Björkstigen 2|79020||1gc|1ff|o
+Längbyggningen|ap|||Gamla Bingsjövägen|||3ej|1u8|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1u7|14r|mo
+@se_mariannelund|57.4|15.4|se|Mariannelund
+Sov Gott B&B|mh||3|Västra Storgatan 5 A|589 97||1o5|1bh|o
+Kullagården|mh||||||1nm|1ef|o
+Lönneberga Vandrarhem / Hostel|ah|||Lönnebergavägen 7|||17i|2fr|o
+@se_savsjo|57.2|14.5|se|Sävsjö
+Wonderful Home|mo||3||||2d4|1hq|o
+Sävsjö Vandrarhem|ah||||||1ic|1gu|o
+Chalet (nom non renseigné)|ch|||Sjöberg 10|||1d4|1fr|mo
+@se_storuman|64.9|17.0|se|Storuman
+Hotell Luspen|h|||Järnvägsgatan 13|92331||1if|uz|o
+Hotell Toppen|h|||Blåvägen 238|923 31||1i4|w5|o
+Maison d'hôtes (nom non renseigné)|mh||||||1b1|14u|mo
+@se_ljungdalen|62.5|12.6|se|Ljungdalen
+Fjällhornet resort|ah||||||32x|y4|o
+STF Ljungdalen vandrarhem och badhus|ah|||Ljungdalen 805|84599||2pf|1h1|o
+Auberge de jeunesse (nom non renseigné)|ah||||||19a|25q|mo
+@se_lyckeby|56.0|15.5|se|Lyckeby
+Lyckåhem Logi|ah|||Afvelsgärdevägen 31|371 62||1l3|158|o
+Chalet (nom non renseigné)|ch||||||18x|1rx|mo
+Säljöbrygga-Stugor|ch|||Knösö Udde 4|371 64||17s|1dd|mo
+@se_brunskog|59.5|12.7|se|Brunskog
+B&B Edane|mh|||14|||zw|wd|o
+Sandvikengården|ah||||||vv|151|o
+Auberge de jeunesse (nom non renseigné)|ah||||67194||14g|1gk|mo
+@se_insjon|60.5|14.9|se|Insjön
+Insjöns Hotell|h|||Hotellvägen 14|793 41||1cw|1jr|o
+Vintergatans|h||||||1du|1ke|o
+Appartement touristique (nom non renseigné)|ap||||||1de|1dn|mo
+@se_unnaryd|56.8|13.2|se|Unnaryd
+Alebo Pensionat|h||||310 83||14e|2hp|o
+Charlottenlunds vandrarhem|ah||||||1sm|16a|o
+Appartement touristique (nom non renseigné)|ap||||||1sa|2ko|mo
+@se_knivsta|59.6|17.6|se|Knivsta
+Nova Park|h|||Gredelbyvägen 138|74171||12u|1nu|o
+Särsta Wärdshus|h||||||yb|1h6|o
+Hôtel (nom non renseigné)|h|||138|74171||12t|1nr|mo
+@se_lovstabruk|60.1|17.5|se|Lövstabruk
+Fyrvakterbostaden|mh||||||45p|3qu|o
+Gamla Brukshandeln|mh|||Stora gatan 48|819 66||2ee|2ww|o
+Hôtel (nom non renseigné)|h||||||st|1jf|mo
+@se_sanktanna|58.2|16.7|se|Sankt Anna
+Yxnögården|ah||||614 98||1ey|uw|o
+Chalet (nom non renseigné)|ch||||||1kk|1bt|mo
+Chalet (nom non renseigné)|ch||||||1jp|1bb|mo
+@se_anderstorp|57.1|13.5|se|Anderstorp
+Hotel Big Bengt|h||||||194|2j8|o
+Hotell Åsen|h|||Storgatan 20|334 32||1ev|11n|o
+Chalet (nom non renseigné)|ch||||||19n|20b|mo
+@se_vejbystrand|56.2|12.5|se|Vejbystrand
+Margretetorp Gästgifvaregården|h||||||11r|303|o
+Vejbystrands Vandrarhem|ah|||Skogsvägen 37|26654||u6|234|o
+Chalet (nom non renseigné)|ch||||||1fd|19a|mo
+@se_sydkoster|58.7|10.9|se|Sydkoster
+Ateljé Lövås|mh||||||1gz|zv|o
+Pensionat Bergdalen|mh|||Bergdalen 1|45205||1f8|12z|o
+Ankaret Stugby|ap||||||1au|14s|mo
+@se_harads|65.9|20.6|se|Harads
+Arctic Bath|h||||||1gg|2lm|o
+Treehotel|h|||Edeforsvägen 2A|961 78||1c1|2y3|o
+Logger's Lodge|ch||||||1sh|1ex|mo
+@se_hagersten|59.1|17.9|se|Hägersten
+Avanti Hotel|h|||Cedergrensvägen 16|126 36||1kd|s9|o
+Hotel Metro Stockholm AB|h|||Vretensborgsvägen 14|||1jf|wl|o
+Liljeholmens Stadshotell|h||||||1m4|w9|o
+@se_laxa|58.8|14.2|se|Laxå
+B&B Hotel|h|||Herrgårdsvägen 18|69532||1e5|3cl|o
+Rastpunkt Laxå|h||||||1et|3a6|o
+Åtorps vandrarhem|ah||||||2g2|19w|o
+@se_bracke|62.4|15.2|se|Bräcke
+Björknäsgården|h||||||34n|16g|o
+Hotell Mittlandia|h||||||yv|3jt|o
+Jämtkrogen|h|||Riksvägen 1|84060||2qf|1oa|o
+@se_alfta|61.2|15.9|se|Alfta
+Bollegården|ah||||||1cl|3gg|o
+Grand Hotel|h|||Östra Stationsgatan 15|||150|3tw|o
+Hotell Gästisbacken|h|||Gästisbacken 5|82230||14y|1at|o
+@se_reftele|57.0|13.4|se|Reftele
+Bredaryds Wärdshus & Bryggeri|h||||||1ck|2kk|o
+Reftele Wärdshus|h|||Torggatan 1|330 21||1cq|1hu|o
+STF vandrarhem Stora Segerstad|ah||||||14n|17u|o
+@se_lomma|55.5|12.9|se|Lomma
+Brohuspark Bed & Breakfast|mh|||Brohusvägen 7|23440||1dp|1b0|o
+Gröna Fruns Bed & Breakfast|mh||||||1lq|11y|o
+Vragerup Bed and Breakfast|mh||||||1f5|1o7|o
+@se_aneby|57.6|14.4|se|Aneby
+Brovillan|ah||||||1co|1fb|o
+Sunhults gästgiveri|h||||||2j9|3yb|o
+Wiredaholm|h||||578 92||2ef|1wa|o
+@se_undenas|58.5|14.2|se|Undenäs
+Bruksgården Bed & Breakfast|mh|||Wallinvägen 1A|54694||1gy|16i|o
+Heidis pensionat|mh||||||17t|1jk|o
+Undenäs vandrarhem|ah||||||182|1js|o
+@se_dalahusby|60.2|15.8|se|Dala-Husby
+Dala-Husby Hotel och Restaurang|h||||||1i3|1i9|o
+Husby Wärdshus|mh|||Smedbyvägen 27|||1h7|1ij|o
+Rappens Stuga,Självhushåll|ah|||Myckelby 271|776 97||1s4|13d|o
+@se_grangesberg|59.9|14.8|se|Grängesberg
+Disponentvillan|h|||Bergsmansvägen|||1dv|1fu|o
+Fridhem Forest Relax|mh|||Silverhyttan 103|772 94||xu|16u|o
+Stopet|h||||||1d0|1lp|o
+@se_faro|57.8|19.0|se|Fårö
+Fårö kursgård|ah||||||w0|za|o
+Fåröhus|mh||||||vj|z8|o
+Slow Train Bed & Breakfast|mh|||1119|624 66||11g|19w|o
+@se_nordingra|62.7|18.1|se|Nordingrå
+GaviksTorpet|mh||||||1gn|v7|o
+Körningsgården|h||||||1ss|19c|o
+Pelle Åbergsgården|mh|||Björnås 113A|87399||1l3|1x7|o
+@se_skanor|55.3|12.7|se|Skanör
+Gässlingen|h||||||x5|15n|o
+Skanörs Gästgifvaregård|h|||Dykerigatan 5|||wu|14y|o
+Spelabäcken|h|||Mellangatan 58|239 30||vi|143|o
+@se_moholm|58.5|14.0|se|Moholm
+Halnagårdens gästhem|mh||||||17j|1ug|o
+STF Vandrarhem Tåtorp/Göta kanal|ah||||||u3|1gh|o
+Tåtorps café & logi|ah||||549 93||uf|1gr|o
+@se_heby|59.7|16.6|se|Heby
+Heby Wärdshus|mo|||Brogatan 1|74431||1tm|224|o
+Hårsbäcks Bed & Breakfast|mh|||Norr Hårsbäck 313|744 91||1f7|2e1|o
+Rosenberg gård|mh||||||wp|1e7|o
+@se_enskede|59.1|17.9|se|Enskede
+Helens Bed and Breakfast|mh|||Östrandsvägen 15|12243||1e8|170|o
+Maudes hotel|h|||Svedmyraplan 3|||1de|1ba|o
+Ta Inn|mo||||||195|1ju|o
+@se_hemavan|65.7|14.9|se|Hemavan
+Hemavan Fjällstation|ah|||Fjällstigen 2|920 66||wm|1gx|o
+Hemavans Fjällcenter|ah|||Renstigen 1|||v4|1fz|o
+Hemavans Högfjällshotell|h|||Kungsvägen 18|||wg|1ja|o
+@se_nordmaling|63.4|19.2|se|Nordmaling
+Hotel Levar|h|||Riksvägen 12|91433||1bg|2i8|o
+Likstugan (Risbergskojan)|ch||||||13x|14g|mo
+Likstugan (Risbergskojan)|ch||||||1hw|19i|mo
+@se_ulricehamn|57.6|13.3|se|Ulricehamn
+Hotell Bogesund|h|||Sturegatan 7|523 30||1i4|v7|o
+Hotell Lassalyckan|h|||Sanatoriebacken 10A|52333||1et|12k|o
+Nyboholm Hotell & Vandrarhem|ah||||||1l1|xr|o
+@se_marsfjall|64.7|14.9|se|Marsfjäll
+Hotell Borgafjäll & Spa|h||||||120|1eo|o
+Marsfjäll Mountain Lodge|mo|||Kyrkvägen 1|91088||237|3b5|o
+Saxnäsgården|h|||Axel Arons väg 4|91088||23c|3jg|o
+@se_kittelfjall|65.1|15.3|se|kittelfjall
+Hotell Granen Kittelfjäll|h|||Vitterstigen 1|92395||167|219|o
+Hotell Kittelfjäll|h||||||15t|1g5|o
+STF - Kittelfjäll Värdhus - Vandrarhem|mh||||||15v|1ix|o
+@se_vargon|58.2|12.2|se|Vargön
+Hotell Hehrne|h||||||12u|18j|o
+Hunnebergs Gård|ah|||Bergagårdsvägen 9|46831||15f|1mx|o
+Ronnums Herrgård|h||||||16u|1fq|o
+@se_persasen|62.6|14.2|se|Persåsen
+Hotell Sydjemten|h||||||1ak|1uc|o
+Silke’s Nature Farm|mh|||Hoverberg 468 468|||1o8|1wi|o
+Wikners i Persåsen|h|||Persåsen 336|83024||2cr|uo|o
+@se_ulvohamn|62.8|18.4|se|Ulvöhamn
+Hotell Ulvön|h|||Ulvö Hamngata 105|89399||1pr|1zl|o
+Norrfällsviken hotell och konferens Vandrarhem|h||||||1dx|ub|o
+Villa Dalbo|mh||||||1py|1xv|o
+@se_kungshamn|58.3|11.2|se|Kungshamn
+Lyckans vandringshem|mh||||||wu|1eq|o
+Tossene vandrarhem|ah||||||14c|1ee|o
+Hus Pärm|ch|||18|45691||w1|xw|mo
+@se_huskvarna|57.6|14.1|se|Huskvarna
+Huskvarna Stadshotell|h|||Erik Dahlbergsgatan 20|56132||1h6|1cn|o
+Slottsvillan|h||||||1fn|1fr|o
+Smedbyn|mh||||||1fg|1er|o
+@se_landvetter|57.5|12.0|se|Landvetter
+Hällsnäs Hotell & Konferens|h||||||1cs|1ds|o
+Nytt & modernt hus|ch|||Nybyggarevägen 2|43832||1gb|1o6|mo
+Teodorosa|ch||||||1lv|1yq|mo
+@se_sjotorp|58.7|13.8|se|Sjötorp
+Kajutan|mh|||Slussvägen 105|54266||11s|1e3|o
+Sjötorps Hostel|ah||||||12j|1dw|o
+Sjötorps Vandrarhem & Rum|ah||||||12j|1do|o
+@se_tanumshede|58.6|11.2|se|Tanumshede
+Klein Battum Bed & Breakfast|mh|||3|457 91||10s|z9|o
+Tanums Gestgifveri|h|||Apoteksvägen 1|||xy|yi|o
+Tillfälligt boende för asylsökande|h||||||vy|123|o
+@se_torhamn|55.9|15.7|se|Torhamn
+Långörens Lotshus|ah|||Långören 118|370 42||19a|xc|o
+Tärnans Vandrarhem|ah|||Torhamns hamn|370 42||1hl|yn|o
+Ungskärs Skolhus|ap|||227|373 71||134|sr|mo
+@se_dio|56.5|13.8|se|Diö
+Möckelsnäs Herrgård|h|||Möckelsnäs|||vj|2r5|o
+Pensionat Björkelund|mh|||Stenbrohult Björkelund 1|34371||ul|2xw|o
+Södra Ljunga Vandrarhem|ah||||||1uj|1aq|o
+@se_tyringe|56.0|13.4|se|Tyringe
+Möllegårdens Bed and Breakfast|mh||||||184|1gh|o
+Skyrupsgården|h||||||103|22u|o
+Tyringe Kurhotell|h|||Sanatorievägen 15|28231||177|1i9|o
+@se_nosund|58.0|11.4|se|Nösund
+Nösunds Havshotell|h|||Boxviksvägen 3|47496||tb|u1|o
+Nösundsgården Hotell & Vandrarhem|h||||||td|up|o
+Tavlebords Honungsgård|mh||||||156|1dk|o
+@se_markaryd|56.3|13.4|se|Markaryd
+STF Vandrarhem Strömsnäsbruk|ah||||||1uq|2ij|o
+Stora Hotellet Markaryd|h|||Kungsgatan 3|||18c|1i7|o
+Villa Linéa|ah||||||18j|1i8|o
+@se_johanneshov|59.1|17.9|se|Johanneshov
+Quality Hotel Globe|h||527|Arenaslingan 7|121 26||1hj|1f3|o
+Hotel City Living|ah||||||19m|1sp|o
+@se_sundbyberg|59.2|17.8|se|Sundbyberg
+Story Hotel Signalfabriken, Part of JdV by Hyatt|h|4|83|Sundbybergs torg 1|172 67||18w|1ah|o
+ApartDirect|h||36|Sturegatan 35|17231||19b|1an|o
+@se_askersund|58.7|14.7|se|Askersund
+Hotell Norra Vättern|h||61|Södra infarten 3|696 30||1dv|1j3|o
+Värdshuset Garvaregården|h||19|Sundsgatan 4|69693||1du|1js|o
+@se_dalajarna|60.4|14.2|se|Dala-Järna
+Snöå Bruk|mh||14|Snöån 9|786 92||126|1ww|o
+Dala-Järna Hotell|h||||||14z|19s|o
+@se_kyrkesund|57.9|11.4|se|Kyrkesund
+Pilane Bed & Breakfast|mh||9|11|47190||11d|16m|o
+Chalet (nom non renseigné)|ch||||||14r|1kc|mo
+@se_grabo|57.7|12.1|se|Gråbo
+Gråbogården|h||8|Ljungslättsvägen 95|44373||1av|1h9|o
+Lövsjöstugan|ch||||||19r|160|mo
+@se_boxholm|57.8|15.0|se|Boxholm
+Malexander Pub & Pensionat|mh||5|Kisavägen 12|595 73||1su|252|o
+Solvikens Vandrarhem & Konferens|ah||||||18u|159|o
+@se_halanda|57.9|12.1|se|Hålanda
+Mauritzberg|mh||4|575|44696||194|1qy|o
+Prässebo vandrarhem|ah||||||1i7|1aw|o
+@se_bramhult|57.6|12.9|se|Brämhult
+Stop at the cross|mh||4||||ym|1jh|o
+Lages Motel & Restaurang|h|||Kornellgatan 2|507 31||zd|tg|o
+@se_sunnemo|59.5|13.6|se|Sunnemo
+The Green House Guesthouse|mh||4|Viljamsbol 7|683 95||2qg|tw|o
+Brattfors vandrarhem|ah||||||1a0|38e|o
+@se_vansbro|60.1|13.8|se|Vansbro
+Route 26|mh||3|Laxtjärn 17|||169|2vy|o
+Tyngsjö vildmark|ch||||||1eu|sk|mo
+@se_kvissleby|62.1|17.1|se|Kvissleby
+Hotell Aina|h|||Svartviksvägen 39|862 33||1ns|22u|o
+Chalet (nom non renseigné)|ch||||||16f|16g|mo
+@se_bohusmalmon|58.2|11.2|se|Bohus-Malmön
+Bohus-Malmöns Pensionat|h|||Myrvägen 47|456 55||13u|10p|o
+Chalet (nom non renseigné)|ch||||||13s|10w|mo
+@se_overkalix|66.2|22.7|se|Överkalix
+Grand Arctic Hotel|h|||Bulandsgatan 4|956 31||100|12h|o
+Chalet (nom non renseigné)|ch|||Överkalix Camping 6|||zs|10x|mo
+@se_vittinge|59.7|16.8|se|Vittinge
+Elsas koja|ah|||215|744 95||1e7|14n|o
+Maison d'hôtes (nom non renseigné)|mh||||||190|2rl|mo
+@se_bullaren|58.6|11.4|se|Bullaren
+Tingvall B&B eco-lodge|h||||45751||138|16p|o
+Chalet (nom non renseigné)|ch||||||13g|2tm|mo
+@se_hok|57.4|14.1|se|Hok
+Hooks Herrgård|h||||56013||12q|1bi|o
+Chalet (nom non renseigné)|ch||||||zb|1go|mo
+@se_holmsjo|56.3|15.3|se|Holmsjö
+Amazing Dream|mh||||||x2|167|o
+Skogstorp Gård|ch|||Skopstorpgard|373 46||10d|1zw|mo
+@se_vretakloster|58.3|15.3|se|Vreta kloster
+Bergs slussar vandrarhem|ah|||Oscars slussar 2|590 77||1fk|1s2|o
+Freja vandrarhem|ah||||||19j|18c|o
+@se_segeltorp|59.1|17.8|se|Segeltorp
+Best Western Plus Kungens Kurva|h|||Gamla Södertäljevägen 214|141 70||1ck|xh|o
+Scandic Kungens kurva|h|||Ekgårdsvägen|141 75||1bz|wm|o
+@se_kallinge|56.2|15.0|se|Kallinge
+Bikers Rest Schweden|mh||||||1gl|s9|o
+Karlsnäsgården Vandrarhem|ah|||Skärvgöl 2|372 92||ue|24y|o
+@se_ingatorp|57.3|15.2|se|Ingatorp
+Regnbågsdalens Café & Guesthouse|mh|||Storgatan 24|57031||2lr|1n2|o
+Björkelund|ch||||||1h4|1iu|mo
+@se_glommen|56.8|12.2|se|Glommen
+Björkängs Vandrarhem|ah||||||1m5|1cb|o
+Söndre Gårds Haväng|mh|||Söndre Gård 108|31198||yo|1b6|o
+@se_blentarp|55.4|13.5|se|Blentarp
+Blentarps Gästgifveri|mh|||Gamla Vägen 2|27561||1ex|sn|o
+Vandrarhem Blentarp|ah||||||1du|us|o
+@se_rodeby|56.2|15.4|se|Rödeby
+Bo på Spjutsbygds Gård B & B|mh|||Ekekullevägen 1|373 41||um|1jl|o
+Bottnansmåla Gård|ch|||Bottnansmåla 105|373 44||10r|1jj|mo
+@se_uddevalla|58.2|11.8|se|Uddevalla
+Bohusgården Hotell & Konferens|h|||Nordens väg 6|451 43||12e|ul|o
+Gustafsberg Vandrarhem|ah||||||105|sn|o
+@se_boliden|64.7|20.2|se|Boliden
+Boliden Brukshotell|h|||Kullen 14|93632||19r|1hl|o
+Hotell Annexet|h|||Kullen 16|93632||19k|1hn|o
+@se_borghamn|58.2|14.5|se|Borghamn
+Borghamn Strand|ah|||Borghamnsvägen 1 A|592 93||1ek|1eb|o
+Stocklycke vandrarhem|ah||||||uq|11s|o
+@se_kladesholmen|57.8|11.4|se|Klädesholmen
+Bremerska huset|mh|||Sillgränd 6|47151||147|13v|o
+Salt & Sill|h|||Rytterholmen 3|47151||15o|15k|o
+@se_killeberg|56.3|14.0|se|Killeberg
+Villa Luna breakfast hotel|h||||||1gt|tz|o
+Casa Bartke|ap|||Fornahässlevägen 2|28963||1k5|vc|mo
+@se_drottningskar|56.0|15.4|se|Drottningskär
+Drottningskärs Vandrarhem|ah|||Kolonnvägen|373 64||wl|zs|o
+Lotstornet Aspö - Skärgårdshotell och stugor|mh|||Lotsbackavägen 20|373 64||tx|17h|o
+@se_hollviken|55.2|12.8|se|Höllviken
+EFS-Gården Höllvikstrand|ah|||Falsterbovägen 106|23638||1mx|13c|o
+Strandvillan Ljunghusen|h|||Västra Kanalvägen 2|236 41||1j0|13w|o
+@se_edsbyn|61.2|15.7|se|Edsbyn
+Edsbyns Hotell|h||||||1c4|x9|o
+STF Vandrarhem Edsbyn|ah|||Hogatan 15|82894||18g|1l5|o
+@se_holjes|60.8|12.2|se|Höljes
+Finnskoga Wärdshus|h|||Wärdshusvägen 16|680 65||t2|2yt|o
+Klemensgården|ch|||Aspberget 12|68065||1j7|1j4|mo
+@se_limhamn|55.4|12.8|se|Limhamn
+Havshotellet Limhamn|h|||Strandgatan 50|216 12||1en|xt|o
+First Camp Malmö Sibbarp|ch|||Strandgatan 101|216 11||1bv|tn|mo
+@se_tannas|62.1|12.3|se|Tännas
+STF Tännäskröket|ah||||||2fd|36x|o
+Fjällstuga Storrödingtjärnen|ch||||||wp|1id|mo
+@se_langshyttan|60.3|15.9|se|Långshyttan
+Fridhems kursgård och vandrarhem|ah|||Bruksallén 16|77071||119|2cy|o
+Långshyttans Brukshotell|h|||Holmgatan 4|770 70||16p|12s|o
+@se_tyreso|59.1|18.1|se|Tyresö
+Grand Hotel Saltsjöbaden|h||||||1dd|1mv|o
+STF Prinsvillan|ah|||Kyrkvägen 5|13560||11g|1jd|o
+@se_grangarde|60.1|14.8|se|Grangärde
+Grangärde Hotell & Konferenscenter|h|||Gamla vägen 21|770 13||18g|1d9|o
+Villa Sjöhästen|ah|||Rättarvägen 2|770 13||191|1dj|o
+@se_toreboda|58.6|14.0|se|Töreboda
+Hajstorps Slusscafé & Vandrarhem|ah||||54590||154|u1|o
+Prästgården Restaurang & pensionat|h|||Nygatan 2|545 30||ua|y3|o
+@se_dalhem|57.4|18.3|se|Dalhem
+Hotell Dalhem|mh|||Dalhem Nygårds 639|622 56||113|1l4|o
+Mallas Stenstugu|mh||||||1iy|14x|o
+@se_kagerod|55.9|13.0|se|Kågeröd
+Hotell Pausa|h||||||1tp|zz|o
+Klåveröds vandrarhem|ah|||Klåveröd 1714|268 76||12d|19v|o
+@se_spekerod|57.8|11.7|se|Spekeröd
+Hotell Spekeröd|h|||304|444 39||1q5|14t|o
+Ranebo Bed & Breakfast|mh||||||1cv|1xk|o
+@se_morrum|56.0|14.6|se|Mörrum
+Hotell Walhalla|h|||Walhallavägen 15|375 30||1gr|146|o
+Kronolaxfisket Vandrarhem|ah|||Kvarnvägen 1|375 21||1hf|14z|o
+@se_norrahammar|57.5|14.0|se|Norrahammar
+Hyltena Stugby|mo||||||1aj|1ek|o
+Spånhults herrgård|ah|||Spånhultsvägen|||1n9|106|o
+@se_junosuando|67.3|22.4|se|Junosuando
+Junosuando Guesthouse|ah|||Folketshusvägen 37|98496||zr|uc|o
+Pinetree lodge|ah||||||1ut|1um|o
+@se_slite|57.6|18.6|se|Slite
+Kalkbrottets vandrarhem|ah|||Vikhagsvägen 2|||uf|1he|o
+Slitebaden hotell och restaurang|h|||Kronbrunnsgatan 2|62448||t4|1ll|o
+@se_vinslov|55.9|13.9|se|Vinslöv
+Knislinge Rumsuthyrning|ah|||Brobyvägen|||299|1fk|o
+Nordanå Gård|mh|||Kålabergavägen 130-51|288 90||1jf|so|o
+@se_jamshog|56.1|14.4|se|Jämshög
+Villa Liljenborg|mh|||Kulltorpsvägen 7|293 72||13j|zf|o
+Korsning-ruin|ch||||||14q|tc|mo
+@se_drottningholm|59.2|17.7|se|Drottningholm
+Kärsögården|mh||||||y5|1nz|o
+L13|ch||||||zc|up|mo
+@se_vilshult|56.2|14.2|se|Vilshult
+La Maison Rouge de Slätten B&B|mh|||Höghultsvägen 223-6|293 95||19z|25l|o
+Lönsboda vandrarhem|ah||||||1hq|x9|o
+@se_fagerfjall|57.8|11.5|se|Fagerfjäll
+Lekanders Bär & Boende|mh|||21|471 98||1d8|13f|o
+Rösselviks Gård|mh|||Rösselviksvägen 364|47198||1ac|19h|o
+@se_bjorbo|60.3|14.5|se|Björbo
+Länsmansgården|ah||||||17u|1p5|o
+Sörens palats|ch|||kanalvägen 9|780 45||19l|1fs|mo
+@se_sunnansjo|60.1|14.8|se|Sunnansjö
+Morhagen Fäbodhotell|mo|||Morhagsvägen 92|770 12||ug|1jq|o
+Tallmogården|h||||||vy|1av|o
+@se_nattavaara|66.5|20.9|se|Nattavaara
+Vildmarksbyn Solberget|mh|||Solberget 1|982 06||17z|2n9|o
+Nattavaara Hembygdsgård|ch||||||209|14b|mo
+@se_sjovik|57.7|12.2|se|Sjövik
+Nääs Fabriker Hotell|h||||||xb|1o7|o
+Sjöviksgården|h|||Sörviksvägen 47|||1li|1dm|o
+@se_odeshog|58.1|14.5|se|Ödeshög
+Ombergs Turisthotell|h||||||1in|16a|o
+STF Ödeshög/Hembygdsgården Vandrarhem|ah|||Södra Vägen 63|59931||z8|18a|o
+@se_partille|57.5|12.0|se|Partille
+Partille Vandrarhem Bed & Breakfast|ah|||Landvettervägen 50|||1oj|13h|o
+Wendelsbergs hotell & vandrarhem|ah||||||19g|y8|o
+@se_munkfors|59.6|13.3|se|Munkfors
+Perrongen Guesthouse|mh|||Uddeholmsvägen 15|684 31||1uu|1ue|o
+Prästmyrens vandrarhem|ah||||||1ge|10u|o
+@se_tumba|59.0|17.6|se|Tumba
+Rönninge gårds kungsgård|h||||||1j7|zk|o
+Vreta Hotel|h|||Kottestigen 2|147 43||1mz|1q4|o
+@se_vastraamtervik|59.6|13.0|se|Västra Ämtervik
+STF Medskog/Östra Ämtervik vandrarhem|ah||||||15v|2rd|o
+Sillegården|h|||Brunnsvägen 21|686 95||yq|15f|o
+@se_kavlinge|55.6|13.0|se|Kävlinge
+Torget Vandrarhem & Lågprishotell|ah|||Torget 47|244 30||1hv|uj|o
+Wirketorp Bed and Breakfast|mh||||||1om|1cj|o
+@se_fredriksberg|60.0|14.1|se|Fredriksberg
+Tyforsgården|mh|||Tyfors 31|77010||16z|uk|o
+Tyforsgården B&B|ch||||||178|xh|mo
+@se_hedekas|58.5|11.5|se|Hedekas
+Ulkeröds gård|h||||||18x|2ox|o
+Wauglen Kynnefjäll|ah|||12|455 96||z1|1ik|o
+@se_varby|59.1|17.7|se|Vårby
+Övernattningsrum Soluret|mh|||Myrstuguvägen 41|143 32||14d|1e8|o
+Övernattningsrum Stora Stenen|mh|||Myrstuguvägen 211|143 32||14s|1el|o
+@se_indal|62.4|17.0|se|Indal
+Östanskär Hotel och Konferens|h||56|Östanskär 153|860 40||15m|19t|o
+@se_jonsered|57.6|12.0|se|Jonsered
+Gibsons Hotell|h|3|27|William Gibsons väg 1A|43376||15d|1cx|o
+@se_klovedal|57.9|11.4|se|Klövedal
+Björholmen Hotell och Restaurang|h||24|102|47191||168|xw|o
+@se_jonstorp|56.1|12.5|se|Jonstorp
+Bläsinge Gård / Vandrarhem Jonstorp|h||15|Gamla Södåkravägen 127|263 92||128|177|o
+@se_viken|56.0|12.4|se|Viken
+MAVI Restaurang och Hotell|h||10|Bööse Backe 6|263 61||13u|1de|o
+@se_bergby|60.8|16.9|se|Bergby
+Hedenstugan B&B Hotell|h|4|7|Heden 74|81740||12z|155|o
+@se_munkaljungby|56.1|12.9|se|Munka Ljungby
+Sjöborg Säng & Bassäng|h||6|Axtorpsvägen 155|266 94||13v|101|o
+@se_nyhamnslage|56.1|12.5|se|Nyhamnsläge
+Tunnby gårdshotell|h||5|Tunnbyvägen 110|26375||142|v4|o
+@se_gastrikehammarby|60.4|16.4|se|Gästrike-Hammarby
+The Old Mill|h|||Skommarstensvägen 7|81241||13a|1ch|o
+@se_svanesund|58.0|11.6|se|Svanesund
+Chalet (nom non renseigné)|ch|||334|47293||17a|1bk|mo
+@se_lerum|57.6|12.1|se|Lerum
+Aspenäs herrgård|h|||Seatons allé 33|44332||1cw|111|o
+@se_svangsta|56.1|14.6|se|Svängsta
+Astensmåla Mat & Vingård|mh|||Svängstavägen 1255-15|376 93||1gv|zb|o
+@se_redslaredbrannabo|57.3|12.8|se|Redslared Brännabo
+Brännabo|ch|||1a|51292||1iw|1g0|mo
+@se_dalafloda|60.4|14.7|se|Dala-Floda
+Dala-Floda Värdshus|h|||Badvägen 6|786 95||vg|u1|o
+@se_ljungsarp|57.4|13.5|se|Ljungsarp
+Erikson cottage|mh|||8|514 55||zy|13d|o
+@se_skaret|56.1|12.4|se|Skäret
+Falkamöllans gästhus|mh|||Törnrosvägen 49|263 72||199|1h3|o
+@se_forsbacka|60.5|16.8|se|Forsbacka
+Forsbacka Wärdshus|h|||Värdshusvägen 22|81842||v6|vh|o
+@se_gustafs|60.3|15.4|se|Gustafs
+Gustafs Bed & Breakfast|mh|||Stationsvägen 8|783 50||sf|1ho|o
+@se_kungsgarden|60.5|16.5|se|Kungsgården
+Kungsgården BnB|mh|||Svärdsjövägen 3|81240||u0|se|o
+@se_halta|57.7|11.6|se|Hålta
+Lökeberg Konferenshotell|h|||Lökebergsvägen 21|442 95||1ib|1e4|o
+@se_torso|58.6|13.7|se|Torsö
+Mellgårdshage 4|ch|||Mellgårdshage 4|54291||1gb|12q|mo
+@se_murjek|66.3|20.7|se|Murjek
+Murjeks Hembygdsförening|ah|||Skolgränd 5|962 06||1eo|1cz|o
+@se_nygard|56.9|16.4|se|Nygård
+Nygårds Herrgård|mh|||106|||1fa|vr|o
+@se_nyhammar|60.1|14.8|se|Nyhammar
+Nyhammars herrgård|mh|||Gamla bruksvägen 1|770 14||1fs|1bl|o
+@se_storvik|60.4|16.4|se|Storvik
+Näsbygården|ah|||Hammarbyvägen 25|81290||1bx|11u|o
+@se_vaddo|59.8|18.7|se|Väddö
+Pensionat Kanalvillan|mh|||Elmsta udde 2|76431||1c6|v3|o
+@se_falsterbo|55.2|12.7|se|Falsterbo
+Pensionat Olympia|mh|||Skolgatan 3|239 40||1hg|11j|o
+@se_ranas|59.6|18.1|se|Rånäs
+Rånäs Slott|h||||762 96||1h2|1ic|o
+@se_rofors|58.8|14.5|se|Röfors
+Röfors vandrarhem|ah|||Bruksgatan 28|695 72||12w|xg|o
+@se_forsvik|58.4|14.3|se|Forsvik
+STF Vandrarhem Forsvik|ah|||Bruksvägen 9-11|54673||1e1|11q|o
+@se_nattraby|56.0|15.3|se|Nättraby
+Selmas Hus och Runes Stugby|ch|||Almö|237 04||17j|15s|mo
+@se_sifferbo|60.4|15.1|se|Sifferbo
+Sifferbo Stugby och B&B|ch|||Gimmenvägen 1|785 63||16v|vq|mo
+@se_tvarred|57.6|13.2|se|Tvärred
+Sjöbostuga|ch|||135|523 94||15y|1bt|mo
+@se_arsunda|60.4|16.6|se|Årsunda
+Sjösunda vandrarhem|ah|||Storsjövägen 20|81196||y1|zs|o
+@se_viksjofors|61.0|15.7|se|Viksjöfors
+Skålsjögården Timber Lodge|h|||Skålsjön 302|82895||17f|1el|o
+@se_granum|56.1|14.5|se|Gränum
+Southern Sweden Holidays|ch|||Havagårdsvägen|293 93||118|111|mo
+@se_brunflo|62.9|14.6|se|Brunflo
+Sörbygården|mh|||Grytan 112|834 98||1io|1h6|o
+@se_ronnang|57.8|11.4|se|Rönnäng
+Tjörns havspensionat|h|||Kyrkvägen 22|47141||11l|1ey|o
+@se_svardsjo|60.6|15.8|se|Svärdsjö
+Trollnäs Hotell & Vandrarhem|h|||Trollnäs 101|790 23||18l|we|o
+@se_almsta|59.8|18.7|se|Älmsta
+Turistgården Haga|mh|||Hagavägen 11|76040||1c4|s5|o
+@se_ramdala|56.0|15.6|se|Ramdala
+Vallby Gård|mh|||Valby 10 10|373 53||1ft|1i7|o
+@se_garsas|60.8|14.7|se|Garsås
+Vandarhemmet Utsikten|ah|||Garsås Bygata 26|79298||xc|ym|o
+@se_horvik|55.9|14.6|se|Hörvik
+Villa Sharevik|mh|||Kustvägen 460|294 74||13d|1bk|o
+@se_hallstahammar|59.5|16.1|se|Hallstahammar
+Åsby Hotell & Konferens|h|||Skantzgatan 7|734 40||vn|uz|o

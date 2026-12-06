@@ -1,0 +1,20 @@
+@se_vadstena|58.2|14.6|se|Vadstena
+Starby Hotell|h||60|Ödeshögsvägen 2|592 40||1v3|25i|o
+STF Vandrarhem Vadstena|ah||17|Skänningegatan 20|592 31||1wc|2b4|o
+Dahlströmska gården|h||12|Lastköpingsgatan 3 B|592 32||1xl|29w|o
+Sjögården Vadstena|mh||3||||1wp|27r|o
+27ans Nattlogi|h|||Storgatan 27|592 30||1x2|297|o
+Best Western Motala Stadshotell|h||||||2lk|3ds|o
+Bjälbo Guest house|mh||||||1c6|34i|o
+Furulid|ah||||||2oa|35c|o
+Hotell Carl Friman|h|||Akasialiden 22|59135||2m3|3fq|o
+Hotell Slottsgården|h||||||1w0|26f|o
+Hotell Östermalm|h||||||2m8|3gh|o
+Kungs Starby gård Bed & Breakfast|mh||||||1ur|256|o
+Norrstens Gästboende Bed and Breakfast|mh||||||28j|37d|o
+STF Vandrarhem Motala/Varamon|ah||||||2q1|34l|o
+Simones Hotel|h|||Margaretavägen 6|592 31||1w5|29w|o
+Svanshals församlingshem|mh||||||yp|1kz|o
+Vadstena Klosterhotell|h|4||Lasarettsgatan 5|592 32||1xr|28s|o
+Villa Vik|mh|||Herrestad 137|592 92||1i0|1i1|o
+Chalet (nom non renseigné)|ch||||||2nd|32v|mo

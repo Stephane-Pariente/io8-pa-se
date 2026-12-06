@@ -1,0 +1,5 @@
+@se_vastrafrolunda|57.5|11.6|se|Västra Frölunda
+Brännö Värdshus & Bageri|h||12||||134|1dd|o
+Blå Huset B&B|mh||4|Torgny Segerstedtsgatan 36|426 69||1d6|29d|o
+At Home|mh|||Göta Älvsgatan 13|426 76||1bt|22z|o
+Dockyard Hotel|h|||Skeppet Ärans Väg 23|||1fm|29m|o

@@ -1,0 +1,7 @@
+@se_koping|59.3|15.7|se|Köping
+Best Western Hotel Scheele|h|3||Hultgrensgatan 10|731 50||1mo|272|o
+Hotell Gillet|h||||||1mc|2b1|o
+Kohlswa Herrgård|h||||||2bt|10j|o
+Kungsörs torp|h||||||10e|30k|o
+Stationshusets hotell|h||||||1lj|2ci|o
+Vandrarhem Tre Knektar Köping|ah||||||1nd|26w|o

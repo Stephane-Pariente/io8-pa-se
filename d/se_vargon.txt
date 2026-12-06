@@ -1,0 +1,4 @@
+@se_vargon|58.2|12.2|se|Vargön
+Hotell Hehrne|h||||||12u|18j|o
+Hunnebergs Gård|ah|||Bergagårdsvägen 9|46831||15f|1mx|o
+Ronnums Herrgård|h||||||16u|1fq|o

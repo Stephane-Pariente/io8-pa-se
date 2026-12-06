@@ -1,0 +1,9 @@
+@se_ammarnas|65.8|16.0|se|Ammarnäs
+Ammarnäs Wärdshus|ah||||||18j|1my|o
+Ammarnäsgården|h||||||17p|1l6|o
+Ammarnäsgårdens Vandrarhem|ah||||||17s|1kl|o
+Fjällhästens vandrarhem|ah||||||17q|1k0|o
+Chalet (nom non renseigné)|ch||||||1a1|1hz|mo
+Grundströms Stugby|ch|||Blomsterdalsvägen 5|92495||1c2|1p8|mo
+Lillstugan|ch||||||19y|1i8|mo
+Vindelåforsens Stugby|ch||||||1c0|1ln|mo

@@ -1,0 +1,13 @@
+@se_molndal|57.3|11.8|se|Mölndal
+Brasserie X|h|||Göteborgsvägen 91|||2ua|1mh|o
+ET-Home|mh||||||1l5|2jc|o
+Good Morning Mölndal|h||||||2om|1i6|o
+Hotel Mölndals Bro|h|4||Nämndemansgatan 5|431 33||2r3|1p4|o
+Hotell Eken|h||||||2br|1ya|o
+Hotell Halland|h||||||1gj|254|o
+Hotell Nattmössan|h||||||1dd|275|o
+Kungsbacka vandrarhem|ah||||||1t5|2as|o
+Quality Hotel The Weaver|h|||Göteborgsvägen 91|||2u6|1mi|o
+Scandic Mölndal|h|||Barnhemsgatan 23|431 31||2q9|1nm|o
+Str Vandrahem Wendelsberg|ah||||||2t7|2h7|o
+Åby Hotel|h||||||2p0|1kj|o

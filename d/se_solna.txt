@@ -1,0 +1,21 @@
+@se_solna|59.2|17.8|se|Solna
+Quality Hotel Strawberry Arena|h||650|Råsta strandväg 1|169 56||1bt|1ke|o
+Comfort Hotel Solna|h||336|Evenemangsgatan 48|169 56||1c5|1iw|o
+AC Hotel Stockholm Ulriksdal|h||223|Kolonnvägen 41|170 67||1e9|1ju|o
+Grow Hotel|h||176|Landsvägen 30|171 54||17p|1cw|o
+2Home Hotel Solna|h||90|Råsundavägen 175|||19f|1ds|o
+Aiden|h|||Smidesvägen 1-3|171 41||18d|1er|o
+Asplund Hotel Apartments|h|||Gunnar Asplunds Allé 6|||16l|1m0|o
+Best Western Hotel Solna|h|||Bangatan 21|17163||16t|1j3|o
+Best Western Plus Park City Solna|h|||Hotellgatan 11|17125||18f|1jn|o
+Best Western Solna Business Park|h|||Englundavägen 2|171 41||18d|1d8|o
+Elite Hotel Carolina Tower|h||||||156|1sg|o
+Forenom|h|||Storgatan 64|||15l|1fv|o
+Hagastrand, Autograph Collection|h|4||Frösundaviks allé 15|||1b0|1s9|o
+Hotel Danderyd|h||||||1k8|1t5|o
+Hotel Giò|h|||Råsundavägen 1|16967||19a|1q0|o
+Scandic Järva Krog|h|||Vallgatan 2|||1dw|1mb|o
+Solna Park & Hotel|h|||Vallgatan 7|17067||1e5|1ll|o
+The Lab Hotel|h||||||16e|1m6|o
+The Winery Hotel|h|||Rosenborgsgatan 20|169 74||1da|1n1|o
+Biz Apt|ap||107||||16x|1iy|mo

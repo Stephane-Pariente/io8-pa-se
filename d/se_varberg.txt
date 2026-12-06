@@ -1,0 +1,45 @@
+@se_varberg|56.9|12.0|se|Varberg
+Hotell Gästis|h||70|Borgmästaregatan 1|432 41||1lj|1x9|o
+Anna’s Bed & Kitchen|mh||||||18z|2er|o
+Eja Märtas vandrarhem|ah||||||156|292|o
+Fästningens vandrarhem|ah||||||1lj|1ur|o
+Home Hotel Fregatten|h|||Skeppsgatan 6|432 44||1lq|1wg|o
+Hotel Blanka|h||||||1lp|1x7|o
+Hotell & Omklädning|h||||||19n|2p7|o
+Hotell & Restaurang|h||||||19h|2p9|o
+Hotell Havanna|h|||Krabbes väg 4|43252||1jr|1wi|o
+Johnssons Villa|mh||||||18o|2eu|o
+Moarnas Bed & Breakfast|ah||||||14p|2qz|o
+Pensionat havet|h||||||17c|23t|o
+STF Vandrarhem Vare|ah||||||18v|2ei|o
+Strandgården|h||||||1ob|1mp|o
+Varbergs Kusthotell|h|||Nils Kreugers väg 5|432 53||1gf|1vk|o
+Varbergs Stadshotell & Asia Spa|h||||||1l1|1xc|o
+Västervåg|ah||||||1oz|1jf|o
+ApelvikStrand|ap||||||1eb|212|mo
+Stuga 1|ch||||||1g3|1wt|mo
+Stuga 10|ch||||||1fv|1xl|mo
+Stuga 2|ch||||||1g4|1wt|mo
+Stuga 3|ch||||||1g4|1ws|mo
+Stuga 4|ch||||||1g5|1ws|mo
+Stuga 5|ch||||||1fr|1xl|mo
+Stuga 6|ch||||||1ft|1xl|mo
+Stuga 7|ch||||||1ft|1xl|mo
+Stuga 8|ch||||||1fu|1xl|mo
+Stuga 9|ch||||||1fu|1xl|mo
+Valen 41/42|ch||||||1ft|1wp|mo
+Valen 43/44|ch||||||1ft|1wo|mo
+Valen 45-46|ch||||||1fu|1wp|mo
+Valen 47/48|ch||||||1ft|1wq|mo
+Valen 49/50|ch||||||1fu|1wr|mo
+Valen 51/52|ch||||||1fv|1wp|mo
+Valen 53/54|ch||||||1fw|1wq|mo
+Valen 55/56|ch||||||1fv|1ws|mo
+Valen 57/58|ch||||||1fy|1ws|mo
+Valen 59/60|ch||||||1fy|1wq|mo
+Valen 61/62|ch||||||1fz|1wq|mo
+Valen 63/64|ch||||||1fz|1wr|mo
+Valen 65/66|ch||||||1g0|1wr|mo
+Valen 67/68|ch||||||1g0|1wq|mo
+Valen 69/70|ch||||||1g1|1wp|mo
+Valen 71/72|ch||||||1g1|1wr|mo

@@ -1,0 +1,11 @@
+@se_angelholm|56.0|12.7|se|Ängelholm
+Hotel Lilton|h|||Järnvägsgatan 29|262 32||1vm|17u|o
+Hotell Erikslund|h|3||Åstorpsvägen 15|262 96||1hw|17a|o
+Hus 57|h|||Östergatan 57|262 31||1wh|1a8|o
+Klitterhus|h|||Klittervägen 45|26263||21d|11s|o
+Restaurang Hotel Rosenberg|h||||||11j|1wt|o
+Turtles Hotel|h|||Svenskehögsgatan 17|||1x2|1c6|o
+Villa Rönne|h|||Västra Kyrkogatan 1|||1vg|17w|o
+Ängelholms Vandrarhem|ah|||Landshövdingevägen 2|262 52||1vb|17j|o
+Chalet (nom non renseigné)|ch|||Fridriksbergvägen|||yj|28e|mo
+Hôtel (nom non renseigné)|h||||||12l|1x7|mo

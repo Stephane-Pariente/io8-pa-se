@@ -1,0 +1,6 @@
+@se_skarhamn|57.8|11.4|se|Skärhamn
+Hotell Nordevik|h|||Hamngatan 60|47132||1fb|15l|o
+Hotell Port Sud|h|||Södra Hamnen 8|47132||1gf|12x|o
+Rovor och Rum|mh|||Toftenäsvägen 4|47131||1jb|16d|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1bd|16v|mo
+Chalet (nom non renseigné)|ch||||||1bk|16c|mo

@@ -1,0 +1,10 @@
+@se_ljungbyhed|55.9|13.1|se|Ljungbyhed
+Hunseröd's Bed & Breakfast|mh||||||1b6|2c4|o
+Jen's B&B|mh|||Riseberga 1122|26454||1dk|1k8|o
+Pensionat Söderåsen|h||||||13r|17p|o
+Röstånga Gästgiveri|h||||||sh|1gs|o
+Söderåsens Skafferi|mh||||||12h|16s|o
+Villa Söderåsen|mh||||||si|1g0|o
+Vuxenutbildningen Perstorp|h||||||1th|2as|o
+Chalet (nom non renseigné)|ch||||||18p|1cg|mo
+Liden|ch||||||111|16y|mo

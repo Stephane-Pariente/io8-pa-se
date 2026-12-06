@@ -1,0 +1,14 @@
+@se_hudiksvall|61.5|16.9|se|Hudiksvall
+Best Western Hotel Hudik|h|3||Norra Kyrkogatan 11|82430||1rn|1k4|o
+Hotell Glada Hudik|h|||Björnmyravägen|824 32||1ve|1dh|o
+Hotelstuga 1|ch||||||zj|46q|o
+Hotelstuga 2|ch||||||zj|46s|o
+Hotelstuga 3|ch||||||zj|46v|o
+Hotelstuga 4|ch||||||zj|46x|o
+Hotelstuga 5|ch||||||zj|46z|o
+Hotelstuga 6|ch||||||zi|470|o
+Hotelstuga 7|ch||||||zh|471|o
+Hotelstuga 8|ch||||||zh|473|o
+Hotelstuga 9|ch||||||zg|477|o
+Statt|h|4||Storgatan 36|||1r7|1mn|o
+Temperance|h||||||1ql|1l5|o

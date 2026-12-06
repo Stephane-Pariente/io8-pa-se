@@ -1,0 +1,8 @@
+@se_paarp|55.8|12.6|se|Påarp
+Hotel 1622|h||34||||1aq|18f|o
+Alberga herrgård|h||||||1tr|1ds|o
+Sundsgården folkhögskola|h||||||1g1|180|o
+Villa Maria Garden Cottages|h||||||1zv|1ut|o
+Appartement touristique (nom non renseigné)|ap||||||1dd|273|mo
+Appartement touristique (nom non renseigné)|ap|||Rausvägen 620|253 51||1sh|1ht|mo
+Stuga|ch||||||1df|277|mo

@@ -1,0 +1,14 @@
+@se_bromma|59.2|17.7|se|Bromma
+First Hotel Brommaplan|h||68|Kvarnbacksvägen 135|168 74||12w|1ux|o
+Best Western Plus Bromma|h||||||17v|1wv|o
+Biz Apartment Bromma|h||||||16p|1z9|o
+Brommavik Hotell|h|||Karlsbodavägen 45|168 67||18a|209|o
+Hesselby Slott Hotell|h||||||1a1|170|o
+Livington Hotel|h||||||1bd|18e|o
+Mornington Bromma|h|4||Norrbyvägen 30|168 53||14p|21s|o
+Scandic Alvik|h|4||Gustavslundsvägen|167 51||10i|26e|o
+The Nooq Alvik|h|||Vidängsvägen 9|||11a|25d|o
+The Nooq Bromma|h|||Voltavägen 2-4|||14e|233|o
+Ulfsunda Slott|h||||||135|21c|o
+Åkeshovs slott|h||||||133|1qf|o
+Appartement touristique (nom non renseigné)|ap||||||162|207|mo

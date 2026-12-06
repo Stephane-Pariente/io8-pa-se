@@ -1,0 +1,14 @@
+@se_lysekil|58.1|11.3|se|Lysekil
+Lokus Hotell|h||13|Landsvägsgatan 2A|45335||1cx|139|o
+Grand Hotel|h||||||1cc|11u|o
+Grundéns Hotell|h||||||v5|11b|o
+Hotel Lysekil|h||||||1c2|11z|o
+Kärlingesunds Gård|ah||||||150|1o0|o
+Lysekil|mh||||||1c4|106|o
+Scoutvandrarhemmet|ah|||110|453 91||1vj|1v9|o
+Strandflickornas Gula Villan|h||||||1b0|10g|o
+Strandflickornas Vandrarhem&Kusthotell|h|||Turistgatan 13|||1b2|10y|o
+Strandflickornas havshotell|h|||Turistgatan 13|453 30||1at|100|o
+Villa Lönndal|h||||||v9|xh|o
+Hôtel (nom non renseigné)|h||||||142|18b|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2kf|34g|mo

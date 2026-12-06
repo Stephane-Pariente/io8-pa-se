@@ -1,0 +1,10 @@
+@se_kristianstad|55.9|14.0|se|Kristianstad
+Home Hotel Christian IV|h||86|Västra Boulevarden 15|29131||10a|16k|o
+Annas Hotell|h|||Näsbychaussén 35|291 35||15w|178|o
+Charlottsborgs Vandrarhem|ah||||||xb|z9|o
+Hotel Anno 1937|h|||Västra Storgatan 17|29132||10r|16q|o
+Hotel Bishops Inn|h||||||10s|169|o
+Hotel Park Allé|h|||Västra Boulevarden 35|29131||zt|16y|o
+Kong Christian Hotell & Pub|h||||||zt|180|o
+Quality Hotel Grand|h|||Västra Storgatan 15|29132||10t|16r|o
+Stadshotellet Kristianstad|h|3|||||10f|173|o

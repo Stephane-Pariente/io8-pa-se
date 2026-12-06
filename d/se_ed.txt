@@ -1,0 +1,11 @@
+@se_ed|58.7|11.8|se|Ed
+Alcatraz|ah|||Bruksvägen 10-12|66693||3tf|2d7|o
+Gammelgården|ah||||||2j1|3do|o
+Henneviken bnb|mh|||160|66891||26x|29n|o
+Hotel Carl XII|h||||||1n3|zi|o
+Hotell Dalia|h||||||2jk|3c1|o
+Hotell Dalsland|h||||||1mv|yf|o
+Hotell Hemgården|h||||||2j2|3be|o
+Roynes Sjömagasin|h|||Bruksvägen 7|66693||3t1|2d3|o
+Stationshuset bed and breakfast i Ed|ah|||Norra Moränvägen 6|||1nd|10z|o
+Hålan|ch||||||1jc|w2|mo

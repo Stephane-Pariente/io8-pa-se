@@ -1,0 +1,17 @@
+@se_kristinehamn|59.2|13.9|se|Kristinehamn
+Hotell Bro|h||16|Spelmansgatan 20|681 31||u2|1me|o
+Hotell Marieberg|h||16|Mariebergsvägen 2|68137||y7|1hd|o
+Annexet City Hotel|h||||||ua|1lr|o
+Hotel Storfors|h||||||2lz|2x4|o
+Kristinehamns Golfklubb vandrarhem|ah||||||11z|1ry|o
+Krongården|ah||||||sl|1ap|o
+Lunedet|ah||||||1ka|40f|o
+Mariebergs Vandrarhem|ah||||||za|1hb|o
+Nancys B&B|mh||||||196|tp|o
+Park Hotell|h|||Floragatan 2|681 21||vz|1ln|o
+Pensionat Lungsund|mh||||||2hm|290|o
+Sockerslottet hotell|h||||||v6|1m6|o
+Stadshotellet|h||||||uk|1m2|o
+Strandgårdens Wärdshus|mh||||||12w|1es|o
+Chalet (nom non renseigné)|ch||||||1ue|31b|mo
+Chalet (nom non renseigné)|ch|||Käxsundet Fritid 7|68191||1et|3b6|mo

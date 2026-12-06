@@ -1,0 +1,15 @@
+@se_halmstad|56.5|12.6|se|Halmstad
+Hotell Mårtensson|h||137|Storgatan 52|30243||1d7|205|o
+Halmstad Gårdshotell|h||20|Gamla Tylösandsvägen 102|||1ac|1h1|o
+Best Western Plus Grand Hotel|h|4|||||1b5|216|o
+Birkagårdens Vandrarhem|ah||||||1v5|2s5|o
+Good Morning Hotel|h||||||17f|2do|o
+Halmstad Hotel Apartments|h|||Strandvallen 7|302 57||1cp|2ce|o
+Home Hotel Norre Park|h|||Norra Vägen 7|30231||1dj|1zt|o
+Hotel Continental|h|||Kungsgatan 5|||1bf|20q|o
+Hotel Tylebäck|h||||||17r|136|o
+Hotell Natti Natti|h|||Stationsgatan 34|30245||1bk|21d|o
+ProfilHotels Halmstad Plaza|h|||Anna Lindhs plats 1|302 66||1b9|226|o
+STF Vandrarhem Halmstad/Kaptenshamn|ah||||||1ao|20g|o
+Scandic Hallandia|h||||||1c0|1zn|o
+Tylosand|h|4|||||15a|10r|o

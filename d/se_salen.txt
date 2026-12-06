@@ -1,0 +1,18 @@
+@se_salen|60.9|12.7|se|Sälen
+Gammelgården Hotell & Restaurang|h||37|Hallonvägen 2|780 91||1zv|3ch|o
+STF Sälen/Gräsheden Vandrarhem|ah||19||||36a|27i|o
+Horrmundsgården|mh|||Horrmundsgården 1|780 67||34s|3kb|o
+Högfjällshotellet|h||||||1zc|37u|o
+Olarsgården|h|||Olarsvägen 20|||22h|3nk|o
+SkiStar Lodge Hundfjället|h||||||254|21h|o
+SkiStar Lodge Lindvallen|h||||||1zf|3vu|o
+Stöten Skihotel|h||||||2tp|1g9|o
+Appartement touristique (nom non renseigné)|ap|||Vasabyn 803|||1zu|3vp|mo
+Appartement touristique (nom non renseigné)|ap|||824|||204|3uq|mo
+Appartement touristique (nom non renseigné)|ap||||||1ys|3x0|mo
+Appartement touristique (nom non renseigné)|ap||||||1yr|3xu|mo
+Appartement touristique (nom non renseigné)|ap||||||1z4|3xg|mo
+Chalet (nom non renseigné)|ch||||||205|3gk|mo
+Chalet (nom non renseigné)|ch||||||17p|4vz|mo
+Hôtel (nom non renseigné)|h||||||1zv|3ci|mo
+Sälengodset|ch|||Snittvägen 7|||20l|3he|mo

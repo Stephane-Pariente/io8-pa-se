@@ -1,0 +1,10 @@
+@se_sala|59.8|16.4|se|Sala
+Hotell Tinget|h|3||Södra Esplanaden 6|73333||ws|1kt|o
+Möklintagården|ah||||||26m|149|o
+Pensionat Åsgården|ah||||||281|13t|o
+STF Sala Silvergruva|ah||||||tl|1d4|o
+Sala Stadshotell|h||||||x1|1ku|o
+Sofielund|ah||||||wi|1ds|o
+Svea Hotel|h||||||yo|1kt|o
+Åsgården|mh||||||286|13k|o
+Leas Källare|ch||||||1ix|23g|mo

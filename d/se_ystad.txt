@@ -1,0 +1,21 @@
+@se_ystad|55.2|13.4|se|Ystad
+Beach House Ystad|ah||||||1ry|3km|o
+By the sea|h||||||1i2|1k7|o
+Fritiden Hotell & Kongress|h|||Österleden 19|27142||1rg|3b8|o
+Gaffelgården|mh|||Gaffelgränd 16|27142||1rn|39v|o
+Hotel Continental|h|||Hamngatan 13|27122||1rb|399|o
+Hotell Prins Carl|h|||Hamngatan 8|27143||1rf|391|o
+Hotell Tornväktaren|h|||Stora Östergatan 33|271 34||1s1|3a6|o
+Hotell Vädergränd|h||||||1s5|3aa|o
+Kustgården|mh||||||1iq|1jh|o
+Mossbylund|h||||||1nq|1q6|o
+Our House|mh|||Eliassons väg 8|27145||1s2|3e5|o
+Sekelgården|h|||Långgatan 18|||1ri|37y|o
+Skivarps Gästgivaregård|h||||||1q0|1af|o
+Stora Herrestad Bed & Breakfast|mh||||||24d|3nm|o
+Turistlogi Stationen|mh|||Hamntorget 1 A|27139||1r2|39v|o
+Villa Strandvägen|h||||||1r5|3gx|o
+Ystad Saltsjöbad|h|||Saltsjöbadsvägen 15|27139||1ql|3gx|o
+Ystad Spa & Konferenshotell|h|||Björnstjernegatan 2|271 39||1sg|3e7|o
+Almlunden B & B|ch|||Gamla Lundavägen 492-12|27191||26q|2hp|mo
+Appartement touristique (nom non renseigné)|ap||||||1ud|23f|mo

@@ -1,0 +1,9 @@
+@se_vanersborg|58.2|12.2|se|Vänersborg
+Arena Hotell|h||||||1bu|y9|o
+Brålanda hotell & vandrarhem|ah||||||2rm|159|o
+Hotell 46:an|h|||Kyrkogatan 46|46230||1f2|zg|o
+Quality Hotel Vänersborg|h||||||19i|wq|o
+Strand hotell|h||||||1du|x7|o
+Vänersborgs Vandrarhem|ah||||||1da|zg|o
+Chalet (nom non renseigné)|ch||||||1n8|xy|mo
+Hôtel (nom non renseigné)|h||||||1ah|167|mo

@@ -1,0 +1,7 @@
+@se_landskrona|55.7|12.5|se|Landskrona
+Backafallsbyn|h||||||1o6|1if|o
+Hamnhotellet Kronan|h||||||1aa|2ig|o
+Hotel Öresund|h||||||1as|2ib|o
+Maryhill estate|h||||||1uv|25o|o
+STF Landskrona|ah|||Sankt Olovsgatan 15|||1db|2m0|o
+Turistgården|h||||||1lw|1hq|o

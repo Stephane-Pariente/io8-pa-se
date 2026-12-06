@@ -1,0 +1,5 @@
+@se_vegby|57.5|13.2|se|Vegby
+Ekeliden Bed & Breakfast|mh|||107|52362||1dl|1mb|o
+Villa Vegby|mh|||235|52362||1i5|1f1|o
+8|ch|||107|52362||1d7|1c9|mo
+Chalet (nom non renseigné)|ch|||106|52362||1d8|1ca|mo

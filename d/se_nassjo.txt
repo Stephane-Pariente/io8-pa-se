@@ -1,0 +1,10 @@
+@se_nassjo|57.5|14.4|se|Nässjö
+Hotel Ullinge|h|||Orrarp Ullinge 1|||xx|3lf|o
+Hotell Högland|h||||||16c|2a9|o
+Lilla Castellet|ah|||Lättarp 1|||1n1|xr|o
+Stuga 1|ch|||Lövhult 7|571 29||175|2sg|mo
+Stuga 2|ch|||Lövhult 7|571 29||174|2si|mo
+Stuga 3|ch|||Lövhult 7|571 29||174|2sk|mo
+Stuga 4|ch|||Lövhult 7|571 29||173|2sf|mo
+Stuga 5|ch|||Lövhult 7|571 29||173|2sh|mo
+Stuga 6|ch|||Lövhult 7|571 29||172|2sj|mo

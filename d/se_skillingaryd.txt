@@ -1,0 +1,10 @@
+@se_skillingaryd|57.1|13.8|se|Skillingaryd
+Villa Vilan B&B|mh||3|Galtås|56892||215|1uq|o
+Götaströms värdshus|h||||||2p9|2b9|o
+Hotel Småland|h|||Åkaregatan 2|568 92||1xo|2ao|o
+Kittlakull|ah||||||1gp|10l|o
+Stiftsgården Tallnäs|ah||||||2aq|2u4|o
+Svänö|ah||||||1o5|1bo|o
+Chalet (nom non renseigné)|ch||||||203|10b|mo
+Ekkulle Holiday Home|ch|||1|56892||20w|1u5|mo
+Äppellund Holiday Home|ch|||1|56892||213|1uy|mo

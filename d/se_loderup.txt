@@ -1,0 +1,13 @@
+@se_loderup|55.2|13.9|se|Löderup
+Ales BnB|mh|||Östra Kustvägen 861|27178||1h3|1d2|o
+B&B Vinkille|mh|||Vinkillevägen 54|27178||1i9|166|o
+Backåkra vandrarhem|ah||||||1hw|1st|o
+Borregården Bead & Breakfast|ah||||||1z2|1u2|o
+Kåseberga Gårdshotell & Spa|h||||||1fv|19q|o
+Löderups strandbad - hotell och restaurang|h||||||1fs|1mr|o
+Två hus på Österlen|h|||Österlenvägen 1067|||1rf|1xd|o
+Tygegården scoutgård|ah||||||1ga|1vb|o
+Villa Sandby B&B|h|||Sandbyvägen 90|||1se|23e|o
+Auberge de jeunesse (nom non renseigné)|ah|||Östra Kustvägen 1231|27177||1hw|1su|mo
+Kåseberga Byhus|ap|||Ales väg 15|||1fz|19w|mo
+Mälarhusen|ch||||||1nc|2bc|mo

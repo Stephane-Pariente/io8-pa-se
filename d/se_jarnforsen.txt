@@ -1,0 +1,6 @@
+@se_jarnforsen|57.2|15.5|se|Järnforsen
+Bed & Breakfast Järnforsen|ah|||Storgatan 2|57081||1n4|ws|o
+Hotell Moliljan|h||||||1h8|254|o
+Hotell Målilla|h||||||1gz|2i1|o
+Chalet (nom non renseigné)|ch|||Sockenvägen 6|||wd|2s1|mo
+Maison d'hôtes (nom non renseigné)|mh||||||16e|27v|mo

@@ -1,0 +1,11 @@
+@se_karlskoga|59.0|14.3|se|Karlskoga
+Hotell Alfred Nobel|h||72||||2iz|1qa|o
+Bofors Hotell|h||||||2ja|1vd|o
+Hallagårdens B&B|mh||||||1xf|420|o
+Hotell Grönfeltsgården|h|||Grönfeltsgatan 29|691 41||2hf|1se|o
+Hotell Krey|h|||Kanalvägen 1|69153||2k0|1w7|o
+Karlskoga Hotell|h||||||2ij|1ta|o
+Vandrarhem Udden|ah||||||2e7|1o2|o
+Äventyrslogi Boda Borg|ah||||||2i1|1ft|o
+Naturevents|ch||||||1ev|2pg|mo
+Stenbäcken|ch||||||1rw|3db|mo

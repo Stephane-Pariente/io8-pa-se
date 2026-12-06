@@ -1,0 +1,4 @@
+@se_storuman|64.9|17.0|se|Storuman
+Hotell Luspen|h|||Järnvägsgatan 13|92331||1if|uz|o
+Hotell Toppen|h|||Blåvägen 238|923 31||1i4|w5|o
+Maison d'hôtes (nom non renseigné)|mh||||||1b1|14u|mo

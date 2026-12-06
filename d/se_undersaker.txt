@@ -1,0 +1,10 @@
+@se_undersaker|63.0|12.9|se|Undersåker
+STF Södergården Vandrarhem Åre|ah||21|Fjällfararvägen 2|83796||2fs|2w4|o
+Gårdhuset Vandrarhem|ah||7|Byvägen 76|837 95||2fu|2li|o
+Hållandsgården|h||||||2hb|3k1|o
+Ottsjö Fjällhotell|h||||||1nv|170|o
+Per Olsgården|ah||||||17p|1be|o
+Trillevallens Högfjällshotell|h||||||20a|27i|o
+Vallbo fjällgård|ah||||||17m|1bk|o
+Vandrarhem Are|ah||||||2nt|2cu|o
+Åre Fjällsätra|h||||||2g5|2lm|o

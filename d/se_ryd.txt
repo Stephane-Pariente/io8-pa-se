@@ -1,0 +1,21 @@
+@se_ryd|56.3|14.5|se|Ryd
+Ryds Gästgiveri - Bed & Breakfast|h||6|Storgatan 4A|362 56||18z|1hu|o
+Motell Sjölunden|mo||||||1bg|1hv|o
+Toftahult Bed & Breakfast - Stugförmedling|mh|||Alshult|36010||1ro|1af|o
+Urshult Hotell Bed & Breakfast|h||||||1sm|2eo|o
+Abborrestugan|ch||||||271|1j7|mo
+Bosgard|ch||||||25k|1y2|mo
+Fågelstugan|ch||||||271|1jj|mo
+Gäddstugan|ch||||||270|1jk|mo
+Haren|ch||||||27e|1in|mo
+Hönshuset|ch||||||276|1i4|mo
+Idalla|ch||||||16h|1nc|mo
+Igelön|ch||||||27c|1pw|mo
+Kronhjorten|ch||||||275|1ie|mo
+Lunnatorp|ch||||||26v|1m9|mo
+Maison d'hôtes (nom non renseigné)|mh||||||271|26i|mo
+Rättarebostaden|ch||||||273|1ie|mo
+Räven|ch||||||27d|1iu|mo
+Rådjuret|ch||||||27b|1j3|mo
+Stommaretorpet|ch||||||2bv|1lr|mo
+Älgen|ch||||||278|1jb|mo
